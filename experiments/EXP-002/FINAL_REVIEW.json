@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/ca003_reviewer",
+  "mode": "independent read-only final diff review;not external peer review",
+  "reviewed_result_commit": "c612de0",
+  "checks": [
+    "All measurements and scientific scope agree with frozen raw evidence",
+    "Restricted primary256/256 and64/64pairedquery qualification,notgeneralrecall",
+    "Heldoutqueriedbindings0/78 andoverwrittenkey17/64 prominent;noaggregateconcealment",
+    "Calibration9COMPLETE+1censored,unchangedrule recovery disclosed",
+    "108/108rawmanifest hashes andall local links valid;gitdiffcheckclean",
+    "Posthoc fixture command/input/output/exit0 retained;scriptSHA matches",
+    "Causal attribution corrected to plausible explanation,no single factor isolated",
+    "HistoricalREADME status wording corrected"
+  ],
+  "quality_gates": {
+    "pre_freeze_tests": "67PASS41.75s;24newEXP-002tests",
+    "cpu_replay": "1280/1280PASS;frozenaudit4.903481s",
+    "protected_exp001": "70/70unchanged",
+    "posthoc_check": "PASS:partitionconservation andsyntheticfixture;POSTHOC_CHECK.json"
+  },
+  "known_limitations": [
+    "oneinitialization42",
+    "proceduralseal,nowconsumed",
+    "correlatedcontrols",
+    "nopush,hybrids ormultiseedtraining",
+    "futuregraceful-timeoutfixnotperformedinfrozenrun"
+  ]
+}

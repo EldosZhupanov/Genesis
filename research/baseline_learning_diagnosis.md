@@ -40,3 +40,28 @@ failed-step accounting и не пересчитывал все verdict/validatio
 проверка nonzero CLI exit, подмена validation-примера/вердикта и all-failed
 selection. Новые24 теста PASS (7.11s); повторная агентная ревизия PASS.
 Эти ошибки не являются объяснением старого EXP-001: его код не изменялся.
+
+
+## Наблюдения EXP-002 run001,2026-11-17 — после freeze
+
+[Полный результат](../experiments/EXP-002/RESULT.md), rawc612de0.
+Без изменения Transformer tiny16/16 на20steps; query pairs проходят, но
+value permutation0/16,overwrite0/16: одно запоминание не является обучением правила.
+Calibration9 COMPLETE из10, внешняя остановка365s/exit124; values history лишьдо800.
+Same-rule selection curriculum256/256; ошибка graceful persistence отражена в
+[INCIDENT_001](../experiments/EXP-002/INCIDENT_001.md), без продления/повтора.
+
+С нуля на fresh bank:1000steps,phase34.393125s,train peak99.106MiB;
+validation256/256. Весаfc8f54a сохранены до первого final scoring.
+Final primary256/256 иquery pairs64/64: узкая квалификация PASS.
+Но post-hoc разбор исходных labels показывает **0/78 unseen bindings** и
+**17/64 overwritten-key answers** (остальные64/64 в overwrite не изменялись).
+Все strata gate FAIL; all900/1280. CPU1280/1280 replay,independent parser и70
+protected hashes PASS.67 тестов до freeze; полная новая серия не запускалась.
+
+Установлен факт: неизменённый baseline способен обучаться query-dependent recall
+на restricted seen-binding K4/V4,T32,A2/A4. Не установлены: общий алгоритм копирования,
+latest-write-wins, large alphabets, устойчивость по seeds или причина EXP-001.
+Эти данные исключают грубое объяснение «модель вообще не может обучаться»;
+они не изолируют один фактор старого провала. Не выдавать parameter/data/compute
+matching за одно и то же. Финальный набор теперь consumed.

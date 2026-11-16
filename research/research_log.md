@@ -82,3 +82,26 @@ CORRECTION_001. Полной серии/новых seeds/push не было.
 [RESULT](../experiments/EXP-001/RESULT.md) содержит стоимость/strata/lesions,
 ограничения и оценки будущих запусков. Следующий вопрос: квалификация обучения
 Transformer на свежем простом key-dependent recall, прежде чем усложнять модель.
+
+
+## Запись006 — EXP-002 baseline learning,2026-11-17
+
+От clean69e1f8e,branchresearch/exp-002-baseline-learning;model неизменён.
+67tests PASS41.75s,sourcefreeze5e2738b,data/seal19c9206.
+Tiny16/16@20steps2.122516s,ноvalue permutation/overwrite0/16.
+Calibration9 COMPLETE,values censored внешним365s timeout/exit124;
+selection recovered same frozen rule,не новыйпоиск,см.INCIDENT_001.
+Curriculum,A2→A4,LR.001,1000steps:selectedvalidation256/256.
+
+Fresh initialization42/new24001data:1000steps,phase34.393125s,trainpeak99.106MiB.
+Weightsfc8f54a committed перед scoring. Final primary256/256,querypairs64/64;
+all900/1280. Posthoc critical partitions:held-out queried bindings0/78,
+overwrittenkeys17/64. Узкаяlearning qualification PASS;allstrata FAIL.
+Frozen audit +CPU1280/1280 replay PASS4.903481s;independent agent rawparser
+подтвердил hashes/counts/chronology,не внешний peerreview.70 EXP-001protected unchanged.
+Rawresultsc612de0;[RESULT](../experiments/EXP-002/RESULT.md).
+
+Finaltest consumed. Не установлена единственная причина EXP-001,не доказаны
+новаяархитектура/общееrecall/robustoverwrite. Следующийвопрос — влияние
+контрфактическихtrainingcases накомпозиционныйперенос,сновымтестом ипротоколом.
+Новыхseeds,hybrid/fulltraining,push или IsingEnginechangesнебыло.

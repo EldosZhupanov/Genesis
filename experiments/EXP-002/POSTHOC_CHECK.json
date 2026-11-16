@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "command": [
+    ".venv/bin/python",
+    "-"
+  ],
+  "stdin": "import runpy,json\nfrom pathlib import Path\nsummarize=runpy.run_path('scripts/exp002_controls.py')['summarize']\nr=Path('results/EXP-002/run001')\ng=summarize(json.loads((r/'final/predictions.json').read_text()))\nexpected=json.loads((r/'final/result.json').read_text())['metrics']['groups']\nfor tag,parts in [('overwrite',['overwrite_changed_key','overwrite_untouched_key']),('new_bindings',['new_bindings_held_binding','new_bindings_seen_binding']),('values',['values_held_binding','values_seen_binding'])]:\n assert sum(g[n]['correct'] for n in parts)==expected[tag]['correct']\n assert sum(g[n]['total'] for n in parts)==expected[tag]['total']\nfixture=[dict(example=dict(tag='overwrite',queries=[dict(overwritten=True,target=7),dict(overwritten=False,target=8)]),predictions=[6,8])]\nassert summarize(fixture)=={'overwrite_changed_key':{'correct':0,'total':1,'accuracy':0.0},'overwrite_untouched_key':{'correct':1,'total':1,'accuracy':1.0}}\nprint('PASS:three raw partition conservation checks and synthetic overwritten/untouched failure/success fixture')\n",
+  "stdout": "PASS:three raw partition conservation checks and synthetic overwritten/untouched failure/success fixture\n",
+  "stderr": "",
+  "returncode": 0,
+  "script_sha256": "73b6174c73f5313e4619729e4de85f4c8c03e81e85de5b7cf72f9d566cb663d9",
+  "scope": "Posthoc analysis verification only;no model training/evaluation or endpoint change"
+}

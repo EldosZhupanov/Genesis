@@ -1,54 +1,99 @@
-# GENESIS LAB — фактический статус, 2026-11-16
+# GENESIS LAB — фактический статус, 2026-11-17
 
-**MQAR-стенд реализован, пилот завершён и воспроизведён. Полезное обучение извлечению и преимущество GENESIS не показаны.**
+**EXP-002 завершён: существующий Transformer обучается извлечению по ключу на
+ограниченном распределении. Обобщённое правило памяти пока не освоено.**
 
-Итог: [EXP-001/RESULT.md](experiments/EXP-001/RESULT.md). Живой handoff: [NOW.md](NOW.md).
+[Результат EXP-002](experiments/EXP-002/RESULT.md),
+[диагностика](research/baseline_learning_diagnosis.md), [живое состояние](NOW.md).
 
-## Реализовано
+## Реализовано и проверено
 
-В /home/eldos/genesis_lab, ветка research/exp-001-memory: Transformer, DeltaNet, Gated DeltaNet и параллельный Local Attention + GDN, около1.10M активных параметров (разброс<0.4%). RMSNorm/SwiGLU, RoPE/causal SDPA, канонические delta-формулы, normalized keys, sigmoid gates; explicit matrix/conv/KV state и full/chunk/token API. Это reference-модели, а не официальные оптимизированные kernels.
+Ветка `research/exp-002-baseline-learning` создана от чистого `69e1f8e`.
+Transformer EXP-001 не менялся: 1 101 888 параметров, два слоя, ширина 192,
+четыре головы, FFN 608, RMSNorm, RoPE, causal SDPA, 275 выходов.
+Добавлены отдельные данные и runner EXP-002, проверки запросов и разметки,
+ограниченная калибровка обучения, фиксация весов до открытия final test,
+независимый parser и воспроизведение checkpoint на CPU.
 
-Генератор:4 разных query, overwrite/delayed recall, отдельные RNG-потоки по SHA namespaces train/validation/test, content hashes, отдельный grammar oracle. Runner сохраняет config/Git/source/checkpoint hashes, raw data/predictions/loss/accuracy, время, allocated/reserved CUDA memory, branch diagnostics; отдельно prefill/decode. Legacy GL0, single-query EXP-001, исходные снимки и результаты аудитов сохранены. Snapshot до реализации119c093, внешний backup описан в [intake](experiments/EXP-001/BUILDER_INTAKE.md). Канонические пути — [DEC-002](decisions/DEC-002-mqar-canonical-bench.md). Ising Engine не изменялся.
+**67 тестов прошли за 41,75 с до заморозки исходников**, включая 24 новых теста
+EXP-002 и CPU/CUDA smoke. Проверены положения query/target, loss mask и shift,
+RoPE, causal attention, отсутствие доступа к будущему, streaming, overwrite,
+разделение данных, запрет преждевременного final access и сохранение ошибок.
+Ошибки shift/mask/RoPE как объяснение EXP-001 не обнаружены.
 
-## Реально запущено
+## Реальные результаты
 
-- **43 tests PASS (39.12s)**: CPU/CUDA smoke, причинность, чанки, backward/finite, формула, orthogonal overwrite, oracle, train/save/replay/timeout contracts.
-- Калибровка2 шага/семейство + smoke128/2048:24.700s, все4 COMPLETE.
-- Seed42 pilot:100 шагов/модель; одинаковые51,200 train tokens/1,600 supervised queries. Тест:38 допустимых task cells,304 ответа/модель; все4 COMPLETE за580.570s <720s.
-- RTX4050 Laptop,6,438,780,928 байт VRAM, PyTorch2.13.0+cu130, float32. Серии новых seeds и полного обучения не было.
-- CPU checkpoint replay: **1216/1216** ответов точно совпали с GPU,72.576s. Read-only агентная ревизия своим parser подтвердила labels/counts/hashes/budgets. Это не внешний peer review.
+| Проверка | Результат |
+|---|---|
+| Tiny: 16 фиксированных примеров | 16/16 на 20-м шаге; 8/8 исходных пар запросов |
+| Tiny: перестановка значений / перезапись | 0/16 и 0/16: только запоминание |
+| Калибровка | 9 настроек завершены; последняя прервана лимитом времени |
+| Выбранная настройка | Curriculum: 2 → 4 ассоциации, LR 0.001, 1000 шагов |
+| Fresh validation после обучения с нуля | 256/256 |
+| Закрытый основной тест | 256/256; constant 57/256; random expectation 64/256 |
+| Парная смена query key | 64/64: оба ответа правильны и предсказание меняется |
+| Все условия final test вместе | 900/1280; общий критерий устойчивости не пройден |
+| Действительно невиданные связки | **0/78**; остальные запросы этой группы 49/50 |
+| Запросы к перезаписанному ключу | **17/64**; неизменённый ключ 64/64 |
+| CPU replay | Все **1280/1280** ответов совпали с GPU |
 
-| Модель | Test correct | Train s без validation |
-|---|---:|---:|
-| Transformer | 3/304 | 4.342 |
-| DeltaNet reference | 1/304 | 85.012 |
-| Gated DeltaNet reference | 4/304 | 88.777 |
-| Hybrid | 0/304 | 98.772 |
+Заранее заданные узкие критерии H1/H2 пройдены. Общий критерий по всем условиям —
+нет. Разделение ошибок по перезаписанным ключам и невиданным связкам сделано
+после scoring и обозначено как описательная диагностика: метрики, пороги и
+выбор модели не менялись.
 
-У всех0/76 sequence EM и0/38 overwritten-key correct. Угадывание value: ожидаемо0.78125%. Эти результаты не ранжируют архитектуры. Parameter matching не равен compute matching; sequential scan не fused GDN.
+## Стоимость и ограничения
 
-## Источники и проблемы
+Один seed инициализации 42. Python 3.12.13, PyTorch 2.13.0+cu130, CUDA 13,
+RTX 4050 Laptop с 6 438 780 928 байт VRAM, float32, TF32 выключен,
+детерминированный режим, два CPU-потока.
 
-Точный составной текст NotebookLM сохранён в [RPT-002](research/reports/RPT-002-notebooklm-user-message.txt) с SHA/provenance. Это один текст; не заявляем получение трёх отдельных документов. RPT-001 остаётся historical placeholder, live NotebookLM не читался и не изменялся.
+Tiny phase: 2,122516 с. Fresh training: 1000 шагов, 512 000 токенов,
+32 000 размеченных запросов; 34,393125 с всей фазы, из них 33,643081 с обучения
+без validation. Пик выделенной памяти при обучении — 99,106 MiB, reserved —
+112 MiB. Это счётчики PyTorch allocator, а не вся VRAM процесса.
+Final evaluation: 0,988111 с; CPU-аудит с replay: 4,903481 с. Преимущество
+по скорости или памяти над другими архитектурами не измерялось.
 
-[audit_001, раздел7](research/audit_001.md#7-дополнение-после-получения-отчёта-и-нового-задания-2026-11-16) разделяет первоисточники/авторские метрики/гипотезы: GDN, Mamba-2, Repeat After Me, SEA survey, ParaTTT; ранее также GKA/GDN2/MIRAS/MatMul-free. Impossibility Triangle отозвана автором: основной theorem не использовать. SEA State–Evidence–Access — обзор, другой источник, чем Sparse SEA. У проверенного repo ParaTTT пока обещание кода;32×inner-loop не сквозное ускорение. Core-1 теперь описан, эффективность не доказана. Его160M/1.3B/7B, Hyena/ParaTTT/MoE/BitLinear не реализовывались.
+Калибровка остановлена внешним timeout 365 с с exit124. Последний arm `values`
+имеет лишь журнал до 800-го шага; точные выполненные шаги, полный wall time и
+итоговый score неизвестны. Выбор восстановлен тем же правилом из девяти COMPLETE
+настроек, без продления или повторов. Это дефект корректного завершения
+инструмента; см. [INCIDENT_001](experiments/EXP-002/INCIDENT_001.md).
 
-Ограничения:
+Основная задача использует четыре ключа, четыре значения, длину 32 и 2/4
+ассоциации с исключёнными training bindings. Это не квалификация прежнего режима
+128 ключей / 128 значений. Контроли коррелированы; final seal процедурный,
+не криптографический. Один seed не оценивает разброс. Причина прежнего EXP-001
+не изолирована: несколько условий обучения изменились одновременно.
 
-- Устойчивого neural recall за100 шагов нет. Причина не установлена; недостаток данных/оптимизации не равен информационной невозможности.
-- Один seed; initialization variance и независимое подтверждение отсутствуют. Обучение толькоT128; T2048 проверено на inference.
-- Transformer prefill cache V view удерживает лишний QKV buffer:12MiB при2048 вместо компактных K+V6MiB. Оптимизированный вариант не измерен; memory superiority не заявляется.
-- Lesions при исходном0/304 не определяют полезность ветвей. Gate0.461 и ненулевые gradients не доказывают причинный вклад.
-- Прежний audit-файл получил additive section7. Старый текст сохранён; неточная фраза протокола уточнена в [CORRECTION_001](experiments/EXP-001/CORRECTION_001.md).
+## Сохранность и воспроизводимость
 
-## Дальше
+Все 70 защищённых файлов EXP-001 сохранили SHA-256. Коммиты `b5a106be…` и
+`f05cf817…`, их результаты и исходники не менялись. Старый отрицательный
+[пилот EXP-001](experiments/EXP-001/RESULT.md), GL0 и аудит NotebookLM сохранены.
+Известное удержание лишней памяти KV-кэшем не исправлялось в этом опыте.
 
-Квалифицировать **Transformer на key-dependent recall**: tiny overfit, затем отдельный bounded baseline-only опыт на свежих validation данных с query controls и заранее заданным бюджетом. Не тратить seeds на неподтверждённый режим обучения. До memory claims исправить KV storage. Новый test corpus нужен после изменений, подсказанных пилотом.
+EXP-002: исходники и анализ `5e2738b`, данные и seal `19c9206`, выбор `d979cc5`,
+веса **до final scoring** `fc8f54a`, сырые финальные результаты `c612de0`.
+[Manifest](results/EXP-002/raw_manifest.json),
+[команды](results/EXP-002/run001/execution_record.json),
+[CPU-аудит](results/EXP-002/run001/final_audit.json),
+[независимая агентная проверка](results/EXP-002/run001/independent_final_review.json).
+Отдельный read-only агент пересчитал метки, ошибки, exposure counts, хеши и
+хронологию; это не внешний peer review. Push, гибридного обучения и новых seeds
+не было. Ising Engine не изменялся.
 
-Измеренные расходы/оценки — в [RESULT](experiments/EXP-001/RESULT.md):100-step ×3 seeds ≈30–40min;1000-step ×3 seeds ≈2.5–3.5h для всех4 reference-моделей приT128. Это грубые оценки и требует отдельного утверждения; серии автоматически не запускались.
+## Дальше и передача GPT-6
 
-Git: evaluated b5a106b, raw results f05cf81. Push/публикации нет. Команды — [README](experiments/EXP-001/README.md); для повторения новый run ID, старые каталоги не перезаписывать.
+Ответ на вопрос «может ли baseline учиться?» — да, в указанном узком режиме.
+Следующий отдельный вопрос: можно ли изменением **обучающих данных** научить тот же
+Transformer переносу связок и правилу latest-write-wins? Нужен новый протокол,
+контрфактические training cases и новый закрытый тест; нынешний уже открыт.
+Сначала исправить graceful timeout вне замороженного EXP-002. Гибриды и
+дорогостоящие многосидовые серии автоматически не запускались.
 
-## Передача GPT-6
-
-Canonical src/genesis/memory_models.py; protocol/config/analysis frozen b5a106b. 43 tests PASS;4/4 pilot COMPLETE580.570s; CPU replay1216/1216 PASS. Test3/1/4/0 correct из304: no architecture advantage. Raw/checkpoints/audits f05cf81. Cache baseline overretention disclosed. Next: baseline learning qualification, new data/prospective budget; no auto multi-seed/full training/push. [12-section handoff](experiments/EXP-001/BUILDER_HANDOFF.md).
+Ключевые числа для GPT-6: 67 tests PASS; tiny 16/16 на 20 шагах; fresh training
+34,393125 с; primary 256/256, query pairs 64/64; **unseen bindings 0/78,
+overwritten key 17/64**; CPU replay 1280/1280 PASS. Узкая квалификация пройдена,
+общее правило не квалифицировано. [12-section handoff](experiments/EXP-002/BUILDER_HANDOFF.md).
