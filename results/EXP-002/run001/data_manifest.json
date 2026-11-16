@@ -1,0 +1,15 @@
+{
+  "data/calibration/k128_v4_l32_a2.json": "51cbe80654e1c0591a3c48715cb17358030df3a3e188c05e580df7ab51b9ab37",
+  "data/calibration/k4_v128_l32_a2.json": "5fa30be8d55b1de61350c4634dec1dcb89f13f94f40caa05017479edef5a4c9d",
+  "data/calibration/k4_v4_l32_a2.json": "8015e35dca1e318f05a1717a68f080937112ae0309001dcab9f162147e527ca4",
+  "data/calibration/k4_v4_l32_a4.json": "7140fa0eb8ffcdaf4168c53914386965c7a39069c1b2439998a809c5869e18c6",
+  "data/calibration/k4_v4_l64_a2.json": "703e12ea22d9fb7052b20858ac64fd4949954bfd40eb4f4a733b2b251a02ba1e",
+  "data/calibration_validation.json": "f02a533508dc9667c88658f5dc19e9a7de552b21f249aff46abfa6267f1e2685",
+  "data/fresh/k128_v4_l32_a2.json": "10c3c73c619c209f6b7571a52539ceef91f58c30f55af7068cb0131491f71a89",
+  "data/fresh/k4_v128_l32_a2.json": "e2cdde328e4857ac35865bad44cf2f24d696d95bc9b123c97fa13a27cc8d5189",
+  "data/fresh/k4_v4_l32_a2.json": "b35942c0bcfeaba0cc1a5579d3323c0b13014dd4c9e1d069c38afa1b5eebd24d",
+  "data/fresh/k4_v4_l32_a4.json": "8280655d7c7fa5aa8e4ba9592732f395f8f0142b7c139f071bff61a87a225c2f",
+  "data/fresh/k4_v4_l64_a2.json": "22885abfe4dc3d417a2223b3976a5cec33556d9f50ef4487400748dce881e51a",
+  "data/fresh_validation.json": "7446342edc9d53f158e8e90a60476ebdc00de67b433b7ff1b914758667194021",
+  "data/tiny.json": "dc2f70e6633bf07e4c3fde849266be7ec64c0fa220787f5da38f7a3bd89a5754"
+}

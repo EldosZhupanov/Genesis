@@ -1,0 +1,42 @@
+{
+  "git_commit": "5e2738ba8a85783a5fc2d3f203147fb6318ceb85",
+  "source_sha256": {
+    "src/genesis/__init__.py": "1994482f711e2a3ea689c372c139d9452ffabcff31626072331d06987e43b1bd",
+    "src/genesis/baseline_learning.py": "7f567b9fc9beb058f5054152cc54e6fe435e1d8d882f8f3bee241dea4bbef831",
+    "src/genesis/baseline_tasks.py": "394475591f400de5e4e2f825507ae17b36c1fc925ae3920375ccf4143a7864e9",
+    "src/genesis/data_mqar.py": "0ae5177a7426eb6176d6f6f1518e18a58ef6a481c5aeccdd32bccdbe9d7985b3",
+    "src/genesis/delta_memory.py": "21b6581124024a123ef0654dca5febce2e2e936205c0aa5287eca48698d1fdbc",
+    "src/genesis/exp001_models.py": "12e3a6efca806ccab83ca93d02288cd586d15e6393e56318ff3dc6a4b058dc35",
+    "src/genesis/experiment_metrics.py": "90411cc6e3bef852a29ef1768e7ce1aad62d3dc61cddfa9b03af4ff61e0019ff",
+    "src/genesis/gated_delta.py": "9a66f915966d359d7fe2be3137db3357a6f593eb65c440e934340d82649a518a",
+    "src/genesis/hybrid.py": "3ed278d6e807a1099f50c2c83c05aa333f6030a080e95847d01a07dac89de3b3",
+    "src/genesis/memory_experiment.py": "464b68e8dafd3689bd99bbac305c6887bff255fa4ed2e7cb99d87afa6412c3f6",
+    "src/genesis/memory_models.py": "fb7d1ff503e6cfc08565d944932e3e52049f8e7721d8ca9a9f4ceb7c64d657df",
+    "src/genesis/transformer.py": "fe31d4fbe058f2e717e67627ca49d9f3d49e757e5ca4cbd3f71f32806d4c6bef",
+    "experiments/EXP-002/audit.py": "aec135e49db1136e4a99f3e4e3b39928bea6f1668555414a417962469b5815e7",
+    "experiments/EXP-002/run.py": "39791e4aba5f0858c11799a2160d2aad82e93bfdfbe1aac450db4d3247fd9534",
+    "experiments/EXP-002/tests/test_baseline.py": "2f5c88b5c322d1cc6d590c1e991a4d10eced9092b2ddb536f9d440eabfb99f5b",
+    "experiments/EXP-002/PROTOCOL.md": "c29506a30a8d7b76a3982baac0ecdaaa5d78889e9345132c85723af6c67d0c05",
+    "experiments/EXP-002/config.json": "179d95062627f0cb71aececd9aafb3ee50f2ac123940a8efb661f1c9edbcdc5e",
+    "experiments/EXP-002/PROTECTED.json": "19c1b50a8811c7b49a4104b3cd075468297d8df544271565d6eed4025ef81376"
+  },
+  "python": "3.12.13",
+  "pytorch": "2.13.0+cu130",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "cpu": "",
+  "cpu_threads": 2,
+  "cuda_runtime": "13.0",
+  "model": {
+    "family": "transformer",
+    "vocab_size": 275,
+    "width": 192,
+    "layers": 2,
+    "heads": 4,
+    "ffn_hidden": 608,
+    "window": 32
+  },
+  "init_seed": 42,
+  "deterministic": true,
+  "tf32": false,
+  "device": "cpu"
+}
