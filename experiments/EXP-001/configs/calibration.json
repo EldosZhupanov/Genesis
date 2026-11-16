@@ -1,0 +1,68 @@
+{
+  "experiment_id": "EXP-001-MQAR-CALIBRATION-001",
+  "scope": "COST_CALIBRATION_ONLY",
+  "task": {
+    "keys": 128,
+    "values": 128,
+    "noise": 16,
+    "queries": 4
+  },
+  "families": [
+    "transformer",
+    "delta",
+    "gated_delta",
+    "hybrid"
+  ],
+  "target_parameters": 1100000,
+  "width": 192,
+  "layers": 2,
+  "heads": 4,
+  "window": 32,
+  "steps": 2,
+  "batch_size": 4,
+  "train_length": 128,
+  "train_associations": [
+    8,
+    16
+  ],
+  "seed": 7,
+  "data_seed": 120007,
+  "validation_examples": 2,
+  "validation_every": 2,
+  "eval_lengths": [
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "eval_associations": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "eval_examples_per_cell": 2,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "clip_grad_norm": 1.0,
+  "perf_lengths": [
+    128,
+    512,
+    2048
+  ],
+  "perf_repeats": 3,
+  "decode_tokens": 8,
+  "lesion_lengths": [
+    128,
+    512
+  ],
+  "wall_budget_seconds": 100,
+  "cpu_threads": 2,
+  "allocation_limit_bytes": 5368709120,
+  "require_source_freeze": true,
+  "probe_lengths": [
+    128,
+    2048
+  ]
+}

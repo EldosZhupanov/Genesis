@@ -1,0 +1,31 @@
+{
+  "stage": "PRE_RUN",
+  "recorded_utc": "2026-11-16T18:14:51.565668+00:00",
+  "tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "result": "43 passed in 39.12s",
+    "scope": "GL0 18 + legacy EXP-001 9 + new canonical memory bench 16 including CPU/CUDA invariants"
+  },
+  "git_diff_check": "PASS",
+  "local_document_links": "PASS",
+  "report_bytes": 50699,
+  "report_sha256": "b82a347c266f978c3a00073ec2218ef64e78ff78b7ca2e68c75aaa44d8d05eb4",
+  "independent_agent_review": {
+    "agent": "/root/ca003_reviewer",
+    "mode": "read-only; no training or GPU",
+    "verdict": "PASS; no blocking correctness issue",
+    "scope": [
+      "formulas and causality",
+      "independent label parsing and no answer input",
+      "parameter budget and 38 feasible cells",
+      "smoke cost probes separate from pilot test",
+      "bounded resource contract"
+    ],
+    "limitations": [
+      "Repository-recorded agent review, not external replication",
+      "Cost probes do not guarantee full pilot fits; retain any timeout",
+      "Source commit required before execution"
+    ]
+  },
+  "old_artifacts": "Preserved; pre-change snapshot119c093 and external backup recorded in BUILDER_INTAKE.md"
+}
