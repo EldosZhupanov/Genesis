@@ -1,0 +1,35 @@
+{
+  "purpose": "engineering_smoke",
+  "task": {
+    "keys": 16,
+    "values": 32,
+    "noise": 16,
+    "pairs": 4
+  },
+  "target_parameters": 20000,
+  "parameter_tolerance": 0.15,
+  "layers": 2,
+  "window": 32,
+  "seeds": [
+    101,
+    102,
+    103
+  ],
+  "data_seed": 44001,
+  "train_length": 32,
+  "steps": 32,
+  "batch_size": 4,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "eval_lengths": [
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "eval_examples": 8,
+  "budget_seconds": 900,
+  "ablation_diagnostics": false,
+  "save_checkpoints": true
+}

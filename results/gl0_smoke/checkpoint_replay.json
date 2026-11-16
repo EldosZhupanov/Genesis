@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "device": "cuda",
+  "checkpoints": 12,
+  "predictions": 480,
+  "checks": [
+    {
+      "family": "transformer",
+      "seed": 101,
+      "status": "PASS"
+    },
+    {
+      "family": "gru",
+      "seed": 101,
+      "status": "PASS"
+    },
+    {
+      "family": "selective_ssm",
+      "seed": 101,
+      "status": "PASS"
+    },
+    {
+      "family": "hgm",
+      "seed": 101,
+      "status": "PASS"
+    },
+    {
+      "family": "transformer",
+      "seed": 102,
+      "status": "PASS"
+    },
+    {
+      "family": "gru",
+      "seed": 102,
+      "status": "PASS"
+    },
+    {
+      "family": "selective_ssm",
+      "seed": 102,
+      "status": "PASS"
+    },
+    {
+      "family": "hgm",
+      "seed": 102,
+      "status": "PASS"
+    },
+    {
+      "family": "transformer",
+      "seed": 103,
+      "status": "PASS"
+    },
+    {
+      "family": "gru",
+      "seed": 103,
+      "status": "PASS"
+    },
+    {
+      "family": "selective_ssm",
+      "seed": 103,
+      "status": "PASS"
+    },
+    {
+      "family": "hgm",
+      "seed": 103,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Same-implementation checkpoint replay, not independent model validation or training replication"
+}

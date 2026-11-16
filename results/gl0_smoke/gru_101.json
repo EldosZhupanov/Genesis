@@ -1,0 +1,243 @@
+{
+  "family": "gru",
+  "seed": 101,
+  "status": "COMPLETE",
+  "parameters": 19760,
+  "width": 36,
+  "train_seconds": 0.5491056939999908,
+  "losses": [
+    3.4981484413146973,
+    3.6555535793304443,
+    3.844613790512085,
+    3.9117848873138428,
+    3.4810609817504883,
+    4.318833351135254,
+    3.594125747680664,
+    3.474041223526001,
+    3.617187023162842,
+    3.741771936416626,
+    4.090270519256592,
+    3.7935142517089844,
+    3.4283254146575928,
+    3.6791934967041016,
+    3.5270233154296875,
+    3.725306987762451,
+    3.3293614387512207,
+    3.989466905593872,
+    3.792046546936035,
+    3.414214611053467,
+    3.981133460998535,
+    3.3515920639038086,
+    3.3220486640930176,
+    3.38179349899292,
+    3.641932964324951,
+    3.218630313873291,
+    3.74263072013855,
+    3.4823455810546875,
+    3.493677854537964,
+    3.406402587890625,
+    3.7865164279937744,
+    3.5366711616516113
+  ],
+  "train_input_hashes": [
+    "7916133eeb1d31ac552553d2dc584ed4eb85a633159499b975e3121708705e5c",
+    "5f7538a173291e025b49a37773b44496b942dfcf67c0ab8f5f8250ce212782e5",
+    "695c5c49b9f2f0bd76747dc464c52602be85d59cf60197a85d8b65a4e5e149a0",
+    "97ecba92ff3c8a2071c3d5c7a6a3d96e91fd25010199d761fadbfb8478300abd",
+    "4efa5ebe82f42a75359dd3cdf0d4aed6c867dfb56b993949528188ea607f84ad",
+    "ec990e0477ceba49f645b63bd812be8b3d0d3767bd0c75c63f336b2003881c1d",
+    "054abdb7d47e9c8477b04aff951b71a22681e6ba8f57c941438f955b0d2e5940",
+    "27c1a75f0b2e94d2b11feef1d67835f2fb81ba7fb5b0c76161c1aecd402bab15",
+    "0873bd3457864550d71d1b899950a430013fc9b51a061c1294c9120b70188e8f",
+    "76c6e73619af6bed81966874a3a960880e4c8455269b90d47a5e36577d59ddb9",
+    "8642c28a93bffccc37cb49889b3b96712623568845977642bcb8ece1ed78ddb1",
+    "309fdf527d9612c0e026819c0a0c816f10119c6371a7da29bdc8567ccca67501",
+    "1d3bdd4a43160bc2268a5cabbcbc0a7eedba7310419dc706eebec3c2d2ba5f8b",
+    "07fde34ef989236639bdcd128aaa215a9980ae2cb63db1cd71666de4ff2f1fe1",
+    "aec869650b1a2e7d3f049cfbd7e14820f25061272e9e8546c53fddac8fc0cd6c",
+    "7e938f301ab0ef59762bdfe9bf6c6f04c2cc06edf9f98b126ad7a9378b1df22e",
+    "5e6608890275ef6ef58e666d8e7213b85bfb3b9482b166f914dcbaa0a3e9147e",
+    "7ea71e4da32e768b0685468136281f4594ffce02232f81263b1ec17354270784",
+    "6341a27ba01e83519f733c1b8c1822168ea8a67bf384536e3a5ffa537dd45837",
+    "9750d6eafe4f2809f5c4a3d735749874610e8b78e1f4938a8632b679cac687ae",
+    "6151077d273f22f7e221ef2364689acf46ea1586dbf1f838081282ab05fc4c16",
+    "6acc221a27289ad0ef0cf0970f152f682f4cd26e0191d2df758c29f979a7f852",
+    "7a08cb738134a68ea9be0666e8eb276dabc44342876374f3076d1bd29c83cad2",
+    "49668414bc6d6d9a95c2e6d49712258d48e32c97574ab26ae66fb0ff25efaf03",
+    "2dd23566165cde12078b748bcfc0ce2b8b84340372d3fd67d4f1d360dc8921d4",
+    "a0701869ad3dfc12962be1463759a61949b8080ce0428e839985aad67fcf3332",
+    "d83e33a245cdb2f29c73176f3277ce3a43619f241973490656a6545a9e4315f4",
+    "0d53a26a26ed7efc1b0f4216ade6a568ad300643778021aeb524302041774a48",
+    "f8937a0355a9580c1391319675745cad15fe1d329b21f39b2ffce2dd0a889d34",
+    "34ea84fd9d5709534f10724d1eb0251c9b2785a319bff3bf6acd801a213a6631",
+    "9be3f8d44e170039da4966261168e3468ee2406e4d2e1a8aa6d8dd6293e48d87",
+    "c050e06c146391785a27deeefb2516f21496343488b9c5b43fba6aedbf4f3459"
+  ],
+  "train_tokens": 4096,
+  "evaluation": [
+    {
+      "length": 128,
+      "predictions": [
+        20,
+        15,
+        16,
+        19,
+        15,
+        19,
+        1,
+        22
+      ],
+      "labels": [
+        14,
+        16,
+        12,
+        5,
+        24,
+        19,
+        9,
+        7
+      ],
+      "correct": 1,
+      "total": 8,
+      "accuracy": 0.125,
+      "input_hashes": [
+        "0b5a8c672d6491c8e21ba1c424d73633fe04014677818b7ae75f0128a7c06012",
+        "fcd0a69ce857d076f0b0d5897b106e6d0761cfc54406c49a1e73ceb91558a064"
+      ],
+      "forward_seconds": 0.009893081999962305,
+      "timing_scope": "forward only, no transfers/data generation; diagnostic, not benchmark"
+    },
+    {
+      "length": 256,
+      "predictions": [
+        20,
+        15,
+        16,
+        12,
+        15,
+        19,
+        1,
+        22
+      ],
+      "labels": [
+        14,
+        16,
+        12,
+        5,
+        24,
+        19,
+        9,
+        7
+      ],
+      "correct": 1,
+      "total": 8,
+      "accuracy": 0.125,
+      "input_hashes": [
+        "fb4e9f64dbef3927ac644b0347c8c0fd15ddcd0cf388f43fa32d67c722c4c0b1",
+        "c9170804d1c380eb8fdbfbbe4ea4549f3990834738ee80321f33d10fdd98bc77"
+      ],
+      "forward_seconds": 0.007458000000042375,
+      "timing_scope": "forward only, no transfers/data generation; diagnostic, not benchmark"
+    },
+    {
+      "length": 512,
+      "predictions": [
+        20,
+        31,
+        16,
+        19,
+        15,
+        19,
+        1,
+        22
+      ],
+      "labels": [
+        14,
+        16,
+        12,
+        5,
+        24,
+        19,
+        9,
+        7
+      ],
+      "correct": 1,
+      "total": 8,
+      "accuracy": 0.125,
+      "input_hashes": [
+        "b463f47eb173c02c67fdcd33674fda00a94485440719e6e542db5d3e6088b4e0",
+        "4a26f02976ca8e440cd82d7cb972154bd838517fa4b2f3d6e92276e5eb3642ae"
+      ],
+      "forward_seconds": 0.006013726000219322,
+      "timing_scope": "forward only, no transfers/data generation; diagnostic, not benchmark"
+    },
+    {
+      "length": 1024,
+      "predictions": [
+        20,
+        15,
+        16,
+        19,
+        15,
+        19,
+        1,
+        22
+      ],
+      "labels": [
+        14,
+        16,
+        12,
+        5,
+        24,
+        19,
+        9,
+        7
+      ],
+      "correct": 1,
+      "total": 8,
+      "accuracy": 0.125,
+      "input_hashes": [
+        "8a7dc6afa048e343d4fbeb7f5488bfb48c6d8c685d93b3eb8ab60b521b2a47fe",
+        "4e806f9720832ebda23361193e4b82c02b7af5cfaf11a87b8d8ad1c083469f1e"
+      ],
+      "forward_seconds": 0.008639236999897548,
+      "timing_scope": "forward only, no transfers/data generation; diagnostic, not benchmark"
+    },
+    {
+      "length": 2048,
+      "predictions": [
+        20,
+        26,
+        16,
+        19,
+        15,
+        19,
+        1,
+        22
+      ],
+      "labels": [
+        14,
+        16,
+        12,
+        5,
+        24,
+        19,
+        9,
+        7
+      ],
+      "correct": 1,
+      "total": 8,
+      "accuracy": 0.125,
+      "input_hashes": [
+        "b5909f06331f9c7a0df2915123c94b3f1abc622f784ce50e14beb06d58601448",
+        "086b86fb1f597579bac0f61bf15bfea9936af3b2c8b5545e548c121705e3d295"
+      ],
+      "forward_seconds": 0.009106607999456173,
+      "timing_scope": "forward only, no transfers/data generation; diagnostic, not benchmark"
+    }
+  ],
+  "cuda_peak_allocated_bytes": 101590016,
+  "cuda_peak_reserved_bytes": 121634816,
+  "checkpoint": "checkpoints/gru_101.pt",
+  "wall_seconds": 0.7029521280001063
+}

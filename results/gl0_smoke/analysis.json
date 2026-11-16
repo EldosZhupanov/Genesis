@@ -1,0 +1,61 @@
+{
+  "audit": "PASS",
+  "complete_runs": 12,
+  "failed": [],
+  "chance": 0.03125,
+  "table": [
+    {
+      "family": "transformer",
+      "runs": 3,
+      "parameters": 22376,
+      "mean_accuracy_by_length": {
+        "128": 0.0,
+        "256": 0.0,
+        "512": 0.0,
+        "1024": 0.041666666666666664,
+        "2048": 0.041666666666666664
+      },
+      "median_train_seconds": 0.8175397059999341
+    },
+    {
+      "family": "gru",
+      "runs": 3,
+      "parameters": 19760,
+      "mean_accuracy_by_length": {
+        "128": 0.041666666666666664,
+        "256": 0.041666666666666664,
+        "512": 0.041666666666666664,
+        "1024": 0.041666666666666664,
+        "2048": 0.041666666666666664
+      },
+      "median_train_seconds": 0.42343486799973107
+    },
+    {
+      "family": "selective_ssm",
+      "runs": 3,
+      "parameters": 20536,
+      "mean_accuracy_by_length": {
+        "128": 0.041666666666666664,
+        "256": 0.041666666666666664,
+        "512": 0.041666666666666664,
+        "1024": 0.041666666666666664,
+        "2048": 0.041666666666666664
+      },
+      "median_train_seconds": 2.180111687000135
+    },
+    {
+      "family": "hgm",
+      "runs": 3,
+      "parameters": 18992,
+      "mean_accuracy_by_length": {
+        "128": 0.041666666666666664,
+        "256": 0.08333333333333333,
+        "512": 0.08333333333333333,
+        "1024": 0.0,
+        "2048": 0.041666666666666664
+      },
+      "median_train_seconds": 1.0498954480003704
+    }
+  ],
+  "verdict": "Engineering evidence only; no architecture-superiority inference"
+}

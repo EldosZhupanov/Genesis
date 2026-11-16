@@ -1,0 +1,11 @@
+{
+  "scope": "Post-run verification artifacts; generated after observations, not preregistration",
+  "sha256": {
+    "tools/replay_checkpoints.py": "45e24e69e1db4133ebcbdee3a06723ddbb10d1a130226a5109ef5c2675774c72",
+    "results/gl0_smoke/process_receipt.json": "bfb5abe06f64e46f0b3272456c40686716f9ab23236a0280aeff8380fbba096f",
+    "results/gl0_smoke/process_stdout.txt": "ec23ff368d6fc66e2cfe100f15f7a0a7d7853e5aa6f889815df1380391b1255b",
+    "results/gl0_smoke/process_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/gl0_smoke/analysis.json": "956c7e0bc2958472724867b35713e089335c7ae2790aa900bf7e3fe46137073f",
+    "results/gl0_smoke/checkpoint_replay.json": "eb1b732ba247e99dca2c83f11ddec45419f2cd6e6a3d322447921777766d2ff2"
+  }
+}
