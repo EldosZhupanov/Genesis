@@ -1,0 +1,20 @@
+{
+  "purpose": "exploratory_qualification",
+  "task": {"keys": 32, "values": 64, "noise": 32, "pairs": 8},
+  "target_parameters": 1000000,
+  "parameter_tolerance": 0.03,
+  "layers": 2,
+  "window": 64,
+  "seeds": [201, 202, 203, 204, 205, 206, 207, 208, 209, 210],
+  "data_seed": 55001,
+  "train_length": 128,
+  "steps": 1000,
+  "batch_size": 8,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "eval_lengths": [128, 256, 512, 1024, 2048],
+  "eval_examples": 256,
+  "budget_seconds": 3600,
+  "ablation_diagnostics": true,
+  "save_checkpoints": true
+}
