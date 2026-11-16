@@ -1,15 +1,11 @@
-# Current state — 2026-11-16
+# Current state — 2026-11-17
 
-Owner task COMPLETE within bounded scope: four ~1.1M reference decoders + real four-query MQAR, tests, seed42 pilot, CPU replay and evidence handoff.
-Branch research/exp-001-memory. Snapshot119c093, instrument freezeb5a106b, raw resultsf05cf81. No push/publication. Ising Engine untouched.
+Active owner task EXP-002: qualify existing Transformer learning. Branch research/exp-002-baseline-learning from clean69e1f8e. No push; no hybrid/multi-seed training.
 
-Start: [GENESIS_STATUS](GENESIS_STATUS.md), [EXP-001 RESULT](experiments/EXP-001/RESULT.md), [handoff](experiments/EXP-001/BUILDER_HANDOFF.md).
-Canonical src/genesis/memory_models.py; runner experiments/EXP-001/run.py. Legacy GL0 and single-query EXP-001 remain historical evidence.
+Read experiments/EXP-002/PROTOCOL.md and README.md, research/baseline_learning_diagnosis.md. New src/genesis/{baseline_tasks,baseline_learning}.py reuse unchanged EXP-001 model and token IDs.
 
-43 tests PASS; all4 pilot COMPLETE580.570s, calibration24.700s.100 steps/51,200 train tokens each, same76 test examples/304 queries. Transformer3/304, Delta1/304, GatedDelta4/304, Hybrid0/304. No useful recall learning or quality advantage. All0/76 sequence EM,0/38 overwritten-key correct. CPU checkpoint replay1216/1216 PASS, separate raw agent review PASS.
+Pre-run:67 tests PASS (41.75s), including24 new focused tests. Independent reviewer PASS after correcting failed-job status propagation, validation integrity and verdict auditing. No research training yet; source/config freeze precedes data preparation.
 
-Full attention prefill V view retains QKV backing storage: actual12MiB@2048; compact K+V floor6MiB is not a measured optimized baseline. No memory superiority claim. Sequential PyTorch scans are not official fused GDN. Parameter matching != equal compute. Single seed gives no initialization variance. Current test is exposed. No source rescue/retry occurred.
+Next: freeze -> procedural final-test/data commitment -> tiny16 >=99% plus paired query dependence -> bounded one-factor calibration -> selection commit -> fresh training -> checkpoint commit -> sealed final evaluation and CPU audit. Budgets90/360/120/60s, init42 only, allocated cap2GiB. Tiny failure blocks progression. Preserve all negatives, do not extend conditions after outcomes.
 
-NotebookLM compound user report preserved exactly as RPT-002. Core-1 effectiveness unverified; Impossibility Triangle withdrawn; SEA survey != Sparse SEA. Scientific audit has additive section7; see EXP-001/CORRECTION_001.md.
-
-Next question (NOT automatically launched): can the Transformer learn reliable key-dependent recall in a baseline-only qualification? Tiny overfit, fresh validation/query controls and prospective budget before another series. Fix KV storage before a memory comparison. Resource estimates/limits in RESULT. No full training, multi-seed series or Core-1 expansion authorized automatically.
+EXP-001 remains immutable: evaluatedb5a106b, rawf05cf81,70 protected file hashes in EXP-002/PROTECTED.json. Old pilot3/1/4/0 of304 did not learn useful recall; all1216 CPU answers replayed. Old handoff/RESULT under EXP-001 for history. No Ising Engine changes.

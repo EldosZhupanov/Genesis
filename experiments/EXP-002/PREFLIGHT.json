@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-16T19:07:56.922677+00:00",
+  "full_test_command": ".venv/bin/python -m pytest -q",
+  "full_test_result": "67 passed in41.75s",
+  "focused_tests": 24,
+  "independent_reviewer": "/root/ca003_reviewer",
+  "review_verdict": "PASS after blocking issues fixed before any research training",
+  "corrected_preflight_defects": [
+    "Failure propagation and completed-step/exposure accounting",
+    "Handling failed tiny and all-failed calibration in auditor",
+    "Exact validation data and progress/result identity",
+    "Independent qualification thresholds and640-row final design checks",
+    "Tiny control-timeout retention"
+  ],
+  "protected_exp001_files_verified": 70,
+  "git_diff_check": "PASS",
+  "research_training_started": false,
+  "limits": "Single initialization42;90/360/120/60-second phase caps; procedural, not cryptographic final-test seal"
+}

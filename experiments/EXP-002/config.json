@@ -1,0 +1,11 @@
+{
+  "experiment_id": "EXP-002-BASELINE-LEARNING-001",
+  "init_seed": 42,
+  "tiny_data_seed": 22001,
+  "calibration_data_seed": 23001,
+  "fresh_data_seed": 24001,
+  "final_test_seed": 25001,
+  "budgets_seconds": {"tiny": 90, "calibrate": 360, "train-final": 120, "evaluate": 60},
+  "allocated_memory_cap_bytes": 2147483648,
+  "scope": "Single-initialization descriptive baseline qualification; no hybrid or architecture comparison"
+}
