@@ -1,0 +1,152 @@
+{
+  "audit": "PASS",
+  "protected_files": 70,
+  "development_examples_checked": 10512,
+  "jobs": {
+    "tiny": {
+      "status": "COMPLETE",
+      "correct": 16,
+      "total": 16,
+      "steps": 20
+    },
+    "base": {
+      "status": "COMPLETE",
+      "correct": 226,
+      "total": 256,
+      "steps": 1000
+    },
+    "curriculum": {
+      "status": "COMPLETE",
+      "correct": 256,
+      "total": 256,
+      "steps": 1000
+    },
+    "density": {
+      "status": "COMPLETE",
+      "correct": 207,
+      "total": 256,
+      "steps": 1000
+    },
+    "keys": {
+      "status": "COMPLETE",
+      "correct": 131,
+      "total": 256,
+      "steps": 1000
+    },
+    "length": {
+      "status": "COMPLETE",
+      "correct": 192,
+      "total": 256,
+      "steps": 1000
+    },
+    "lr_high": {
+      "status": "COMPLETE",
+      "correct": 160,
+      "total": 256,
+      "steps": 1000
+    },
+    "lr_low": {
+      "status": "COMPLETE",
+      "correct": 254,
+      "total": 256,
+      "steps": 1000
+    },
+    "pool": {
+      "status": "COMPLETE",
+      "correct": 173,
+      "total": 256,
+      "steps": 1000
+    },
+    "steps": {
+      "status": "COMPLETE",
+      "correct": 226,
+      "total": 256,
+      "steps": 2000
+    },
+    "fresh": {
+      "status": "COMPLETE",
+      "correct": 256,
+      "total": 256,
+      "steps": 1000
+    }
+  },
+  "tiny_gate_passed": true,
+  "selection": "VERIFIED",
+  "final": {
+    "groups": {
+      "all": [
+        900,
+        1280,
+        270,
+        305
+      ],
+      "primary_A2": [
+        128,
+        128,
+        30,
+        41
+      ],
+      "primary_A4": [
+        128,
+        128,
+        27,
+        38
+      ],
+      "query": [
+        128,
+        128,
+        28,
+        34
+      ],
+      "values": [
+        74,
+        128,
+        30,
+        29
+      ],
+      "order": [
+        128,
+        128,
+        30,
+        41
+      ],
+      "overwrite": [
+        81,
+        128,
+        29,
+        26
+      ],
+      "new_bindings": [
+        49,
+        128,
+        29,
+        18
+      ],
+      "long": [
+        115,
+        128,
+        29,
+        40
+      ],
+      "keys128": [
+        62,
+        128,
+        35,
+        35
+      ],
+      "values128": [
+        7,
+        128,
+        3,
+        3
+      ]
+    },
+    "query_pairs": {
+      "total": 64,
+      "both_correct": 64
+    },
+    "examples": 640
+  },
+  "cpu_replayed_predictions": 1280,
+  "seconds": 4.9034814379992895
+}

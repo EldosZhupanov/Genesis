@@ -1,0 +1,35 @@
+{
+  "scope": "EXP-002 run001 only;no retry/multi-seed/hybrid/push",
+  "source_freeze": "5e2738b",
+  "data_commit": "19c9206",
+  "selection_commit": "d979cc5",
+  "checkpoint_commit": "fc8f54a6028215843530065964aae5a2a3d94fca",
+  "commands": [
+    {
+      "phase": "prepare",
+      "command": ".venv/bin/python experiments/EXP-002/run.py --phase prepare --out results/EXP-002/run001 --device cpu",
+      "exit_code": 0
+    },
+    {
+      "phase": "tiny",
+      "command": "timeout --kill-after=5 95 .venv/bin/python experiments/EXP-002/run.py --phase tiny --out results/EXP-002/run001 --device cuda",
+      "exit_code": 0
+    },
+    {
+      "phase": "calibrate",
+      "command": "timeout --kill-after=5 365 .venv/bin/python experiments/EXP-002/run.py --phase calibrate --out results/EXP-002/run001 --device cuda",
+      "exit_code": 124
+    },
+    {
+      "phase": "train-final",
+      "command": "timeout --kill-after=5 125 .venv/bin/python experiments/EXP-002/run.py --phase train-final --out results/EXP-002/run001 --device cuda",
+      "exit_code": 0
+    },
+    {
+      "phase": "evaluate",
+      "command": "timeout --kill-after=5 65 .venv/bin/python experiments/EXP-002/run.py --phase evaluate --out results/EXP-002/run001 --device cuda",
+      "exit_code": 0
+    }
+  ],
+  "calibration_limitation": "Exit124 at configured parent365s;exact elapsed wall unknown.Nine COMPLETE arms;values partial saved history only.Selection recovered without new model computation,same frozen rule."
+}

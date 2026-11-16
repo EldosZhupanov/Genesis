@@ -1,0 +1,22 @@
+{
+  "status": "PASS_WITH_LIMITED_CLAIM",
+  "reviewer": "/root/ca003_reviewer",
+  "mode": "read-only independent agent; own serialized grammar/count recomputation; not external peer review",
+  "checks": [
+    "640 final examples exactly equal prediction rows;1280 labels independently parsed",
+    "900/1280 all correct;primary256/256;querycounterfactual64/64 both correct and prediction changed",
+    "new_bindings0/78 held queries;49/50 seen queries",
+    "overwrite17/64 changed queries;64/64 unchanged queries",
+    "long115/128 misses preregistered90% threshold;116 required",
+    "70 protected and13 data hashes match;seal19c9206,selectiond979cc5,weightsfc8f54a before evaluate",
+    "Fresh32000 actual label exposures;constant134,primary57/256 vs model256/256",
+    "Saved frozen CPU audit PASS,replayed1280 answers"
+  ],
+  "supported_claim": "Single seed42 unchanged Transformer learns query-dependent recall on restricted seen-binding four-key/four-value,T32,A2/A4 distribution. Not a compositional rule or robust overwrite learner.",
+  "limitations": [
+    "Final test now consumed",
+    "Controls correlated with primary",
+    "Posthoc disaggregation not a new primary endpoint",
+    "Calibration externally censored;one arm incomplete"
+  ]
+}

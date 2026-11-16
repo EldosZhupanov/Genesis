@@ -1,0 +1,37 @@
+{
+  "status": "POST_HOC_DESCRIPTIVE_NOT_NEW_PRIMARY_ENDPOINT",
+  "input_sha256": "321a95785843993ada4953af83122e87b78715c65a250c86c8a695743f27c3d7",
+  "script_sha256": "73b6174c73f5313e4619729e4de85f4c8c03e81e85de5b7cf72f9d566cb663d9",
+  "groups": {
+    "values_held_binding": {
+      "correct": 1,
+      "total": 52,
+      "accuracy": 0.019230769230769232
+    },
+    "values_seen_binding": {
+      "correct": 73,
+      "total": 76,
+      "accuracy": 0.9605263157894737
+    },
+    "overwrite_untouched_key": {
+      "correct": 64,
+      "total": 64,
+      "accuracy": 1.0
+    },
+    "overwrite_changed_key": {
+      "correct": 17,
+      "total": 64,
+      "accuracy": 0.265625
+    },
+    "new_bindings_held_binding": {
+      "correct": 0,
+      "total": 78,
+      "accuracy": 0.0
+    },
+    "new_bindings_seen_binding": {
+      "correct": 49,
+      "total": 50,
+      "accuracy": 0.98
+    }
+  }
+}

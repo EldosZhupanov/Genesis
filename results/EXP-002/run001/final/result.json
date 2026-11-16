@@ -1,0 +1,474 @@
+{
+  "status": "COMPLETE",
+  "metrics": {
+    "groups": {
+      "all": {
+        "correct": 900,
+        "total": 1280,
+        "constant_correct": 270,
+        "key_only_correct": 305,
+        "random_expected_correct": 289.0,
+        "sequence_correct": 350,
+        "sequences": 640,
+        "accuracy": 0.703125,
+        "dictionary_correct": 1280
+      },
+      "primary_A2": {
+        "correct": 128,
+        "total": 128,
+        "constant_correct": 30,
+        "key_only_correct": 41,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 64,
+        "sequences": 64,
+        "accuracy": 1.0,
+        "dictionary_correct": 128
+      },
+      "primary_A4": {
+        "correct": 128,
+        "total": 128,
+        "constant_correct": 27,
+        "key_only_correct": 38,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 64,
+        "sequences": 64,
+        "accuracy": 1.0,
+        "dictionary_correct": 128
+      },
+      "query": {
+        "correct": 128,
+        "total": 128,
+        "constant_correct": 28,
+        "key_only_correct": 34,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 64,
+        "sequences": 64,
+        "accuracy": 1.0,
+        "dictionary_correct": 128
+      },
+      "values": {
+        "correct": 74,
+        "total": 128,
+        "constant_correct": 30,
+        "key_only_correct": 29,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 21,
+        "sequences": 64,
+        "accuracy": 0.578125,
+        "dictionary_correct": 128
+      },
+      "order": {
+        "correct": 128,
+        "total": 128,
+        "constant_correct": 30,
+        "key_only_correct": 41,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 64,
+        "sequences": 64,
+        "accuracy": 1.0,
+        "dictionary_correct": 128
+      },
+      "overwrite": {
+        "correct": 81,
+        "total": 128,
+        "constant_correct": 29,
+        "key_only_correct": 26,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 17,
+        "sequences": 64,
+        "accuracy": 0.6328125,
+        "dictionary_correct": 128
+      },
+      "new_bindings": {
+        "correct": 49,
+        "total": 128,
+        "constant_correct": 29,
+        "key_only_correct": 18,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 0,
+        "sequences": 64,
+        "accuracy": 0.3828125,
+        "dictionary_correct": 128
+      },
+      "long": {
+        "correct": 115,
+        "total": 128,
+        "constant_correct": 29,
+        "key_only_correct": 40,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 51,
+        "sequences": 64,
+        "accuracy": 0.8984375,
+        "dictionary_correct": 128
+      },
+      "keys128": {
+        "correct": 62,
+        "total": 128,
+        "constant_correct": 35,
+        "key_only_correct": 35,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 4,
+        "sequences": 64,
+        "accuracy": 0.484375,
+        "dictionary_correct": 128
+      },
+      "values128": {
+        "correct": 7,
+        "total": 128,
+        "constant_correct": 3,
+        "key_only_correct": 3,
+        "random_expected_correct": 1.0,
+        "sequence_correct": 1,
+        "sequences": 64,
+        "accuracy": 0.0546875,
+        "dictionary_correct": 128
+      }
+    },
+    "constant_value": 134,
+    "query_pairs": {
+      "total": 64,
+      "both_correct": 64,
+      "prediction_changed": 64
+    },
+    "pair_rows": [
+      {
+        "parent_hash": "b617ee7163099838ee08657db6a4f1ccca810db8363381ab8a455007823776b6",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "d859c5ecb6b1c2a71d71851417228dca4c19be8fd5b1638915ed2264f9c83536",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "21432d151db6beb8de0cdc3c2a6a94d407ca0bdceb20fd7ab28f79c91662bfa3",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "6a4e6eb9a71e712d2f32a468067043500c0563e1dd5b2187c0b04172caecd088",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "9f81f733d7a7480598318ffa805f803fb6bb8f87a1f9d0cef3e1324b65a6ab37",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "cb172b37475be621119aa2a3410da05b29b8ecf522bb7405a7b0ec8333f0e3e6",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "c7e85f2b74ac0d8b6fae976b90e3a5d57390d2866329a1802b3fb92bc9ea002f",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "e280f19acbabe426427ffd6023e94f71ac465d9729f107c37b1588728ba7d15a",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "a0d9ac13f96a79dcf9964cfe0f8cd66c115f1285689d3e71c9e98450edbfc48b",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "095822635916cedf6b0d904c179ed71a479f61799762f8c9739c58b32ae71b4c",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "03a971e96cac7b684980f67df42866210b60a6a33f3bd237f7c8a84699819933",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "c88fbf549fc18c94e57736ff4e9ee1d96dd562e57f3dd1b6e6c2db93ebe5c4df",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "35db0889c2fa30a48a3c31d39961324a7d16bb2a008c61f5c751235da94161ad",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "a6bf93e161536c3845e16999a28c8408b1299676becc599e727f15aa5410d0c2",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "18b0b4889e09fd55b16abbb776931912cd2fb5860f448d137fad82644301ca32",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "ffb740bcb277e5ebc10a9c3a69fc53d03f075f68d600456c668e41123699551c",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "81331e54e4aa1942c2578b1b14396fde5e8be8906234afd421ba1982ed279e77",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "25eedfd51db19227444c930004df36d03ea12a212a99981653c8a301059ec2c4",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "d8138db36ff0b7b2cbc5adc32399fae26f69ef5a2e62f3193d504f98efb3fb4f",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "411b59cc52b0ec013742f0ca478842f9a897f94446bbc5cbb5ca10f441e1e739",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "58a40f227eb6f120a8fcc73174c09cd64b4ed03b83e0128d6acd277e47fbe508",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "6b0f00e1a75e6302eef11f392b2dbe18e2afcbaed2f61ad67663ef5f15513c62",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "42789b8cfb9488e91d54c4fa87a14c91482d53228a5ae15a07bbd2fc752e164e",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "2eabe5cfaf81f7e1984fbf953facfb179024b318711f9745dd8695bafb30028d",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "52c1436f4e84a719f86ab4e16e26fb8c0338fd86532dada0ded7243a6a8833e4",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "e4eefa4ca7ad57c3fb3569ebfd107602c67fadfb3a6bb89cd7b759e9acdd6074",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "3916462bda4832793fc99579ef4426aaf344bb8b13bb370d948dbab25d924b1c",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "0658cd01efbeada0526146b1ec9f589ef268da99c400bf9f5dd3245373e12fa6",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "7e66c12d7ea30d2d86ad93652c0ccbd61d9ffc334e32f1387f2aa547b33a577f",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "6305a4427635219dad06099e05f43f3d82f7065e62f432a3ab4cc0af49f8f42e",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "2a4fae290876482e4bb87fdae8216df0093b7575c8d326e70a7865df134caafc",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "5fcc6ddf83e143bac441363940063c9fca37b9d05f2d36ca2cbceab3bf14aca2",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "c88877e20234849727e50846377e6deefd251bc20b49e048d04e9d5a3e666363",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "b885c4125d23a780e5f8bdb1899681b33dd2930e3a6063c6007480fa3a60c06f",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "aa5c523fc239d78ad7c85037fe7e3a3bb86e4ab650fa1d4b96a5bc394e05569b",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "c0a647aec4f19878b821cc459b437c6d500ef7c4032d753e60986f3b668870ae",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "32695b05bab7646247a7fd613c98ef1d021043870ce4762814191c84e670ef38",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "1144bd31ebe0db256fb8bf88c96362a39785388764aba844ec13a98764ed9c16",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "9901e14b73488cdc9ad38fa22799062e2876024791833f8046a721123791fae4",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "1d58b587d693f3c9499c688f1a7ec4d9faba4a6be16263669567ef6ff7661a3f",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "1811171f02c9ac7c8d92c16685ca31ca4a80f20732ec6c19171f7e9467c359b3",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "7b2091852808be04a7bd460efddc0c11c39dee1858c67849d67aa087eed99884",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "f4d76ab6da5870a8041bb8e7347d33438427e0e36e09bf95fcf13f579a7d029f",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "29fe8675646652f3434afd36d6215d1a76cc9cc210e8139f4cce17ae55298194",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "c3e2ceeea864de9f6c10690b5484b55976150af1b06e278973df2c40a8156e0b",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "33946070c3212de00f9ac32f447c2b23bec104f8e437a64a1ff52c8c032ff884",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "3538a7990a1c88006a347eb8a14027dd345d1a0436010885367f68c72765ecaa",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "72a0fd4b592a318e79dce3bda37105ad6b7f7034ee499d3f43ab45759821bfd1",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "214ea4ee72915816b2d4b1af3267f5369e68015a3acd4dc186875bff26f81001",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "63e72e6d4cda34ca75ed6b206961abc0834de399533efcb7ae6455e0520d837d",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "41b6944d4f45d1e2e76903d637b1d672b2b4764082e89e22ddbe168b58e6d7bc",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "ea2f9090a743baf87ce7ad5eddba53f092de2c505aab2282264d6b3162e1cd7e",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "2817bbbce119e7ddb4363c82cf1a3ea7a1ce2896210a60cddfae4f55bafd0f0b",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "a4fc67084a4284a0c7ef86cb7267c7276671aae5e44b0e6f842bed9db5c7b04a",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "b86f8f77a05b431dfbb7ea96984bca2ee7a6b556ab52e8493bd5fd0511be6df0",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "e85b065b4bd9acf085db5cede88058e44c5b1781382e8cc6f02e4236318ef7c6",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "522e9a0d0081f1cd3e0f462e1732c938f69d4115d489b7eb75dc490126b3cf43",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "26d8b814c49a25d8450c573006a50be9e84e7681ce51374b4fab72eb85faa90f",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "447d33f5a29dca5f779d5ccfea6863179e81d06a5c3167b274c1f6174acc4850",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "defde7ae5a09ef18ced618e47f42251bad0ddf2d76ae0c714b4aef47d61130e7",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "2a7c59cdcbf2b4148dc5af0f6b7feb4528bc02c7e5cea10ef53876de7295d074",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "944d8d49fcdfbfcf48dcda7a1c021f32bd668a30caba0d966f5746376fdef33c",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "b5af3933ebb0ec2488ae63cb4e32c8fb7af26915372125a7bfc59ef9c58801af",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "fd8eb029fb657e34d4371778ea09be8114fc61a072771e06c14fb781562e623b",
+        "both_correct": true,
+        "prediction_changed": true
+      }
+    ]
+  },
+  "evaluation": {
+    "seconds": 0.988110611000593,
+    "memory": {
+      "allocated": 43507712,
+      "reserved": 113246208,
+      "peak_allocated": 83439616,
+      "peak_reserved": 113246208
+    }
+  },
+  "primary_accuracy": 1.0,
+  "paired_query_accuracy": 1.0,
+  "primary_constant_accuracy": 0.22265625,
+  "in_domain_qualified": true,
+  "all_strata_qualified": false,
+  "checkpoint_sha256": "ba1c899ec47644a929b974ebffdb6138803711318b352b7ec93f44aeeb14ef0c",
+  "model_frozen_at": "fc8f54a6028215843530065964aae5a2a3d94fca",
+  "seal_sha256": "0089b5daaab948970453d758428ff822c886925b20a82c12082b1079fd11aec3",
+  "limitation": "Single-seed descriptive qualification, not architecture superiority or general LLM memory"
+}
