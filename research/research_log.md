@@ -105,3 +105,23 @@ Finaltest consumed. Не установлена единственная при�
 новаяархитектура/общееrecall/robustoverwrite. Следующийвопрос — влияние
 контрфактическихtrainingcases накомпозиционныйперенос,сновымтестом ипротоколом.
 Новыхseeds,hybrid/fulltraining,push или IsingEnginechangesнебыло.
+
+## Запись007 — prior-art/novelty gate, 2026-11-17
+
+От clean068c33f создана research/prior-art-novelty-audit. Семь primary works
+прочитаны по основным текстам/методам с явными ограничениями доступа и версий;
+пять официальных code trees зафиксированы SHA, но не запускались. Дополнительно
+проверены ближайшие coverage/curriculum/stability/delta-skipping аналоги.
+[PRIOR_ART_AUDIT](PRIOR_ART_AUDIT.md) содержит Novelty Matrix и три вопроса.
+
+Broad GENESIS claims — KNOWN/REPLICATION; same-layer fusion INCREMENTAL;
+Core-1 и практическая certified skip экономия UNVERIFIED. POTENTIALLY_NEW не
+присвоен. Wu2025AppG уже исключает variable-number пары; GDN-H1/H2 уже SWAhybrids.
+Приоритетный следующий вопрос — degree-matched binding-support geometry,
+сначала проверка дизайна без training. При K=V=4, degree3 contrast невозможен
+с точностью до relabeling. Это не новый EXP-003 protocol.
+
+EXP-001/002 источники/результаты/checkpoints не изменены; новое обучение и push
+не выполнялись. Результаты чужих публикаций не воспроизведены. Подробная
+версионность, код, hashes и ограничения — research/literature registry;
+короткая передача — [PRIOR_ART_GPT6](PRIOR_ART_GPT6.md).

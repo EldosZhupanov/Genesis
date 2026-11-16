@@ -1,0 +1,858 @@
+{
+  "audit_id": "GENESIS-PRIOR-ART-001",
+  "date_local": "2026-11-17",
+  "timezone": "Asia/Qyzylorda",
+  "created_utc": "2026-11-16T20:01:48.955199+00:00",
+  "local_base_commit": "068c33fb0ecd32523fe774ddfd86b4a16689f0e6",
+  "branch": "research/prior-art-novelty-audit",
+  "kind": "static literature/code audit, not independent reproduction",
+  "primary_papers": {
+    "zoology": {
+      "paper_id": "P1",
+      "title": "Zoology: Measuring and Improving Recall in Efficient Language Models",
+      "authors": [
+        "Simran Arora",
+        "Sabri Eyuboglu",
+        "Aman Timalsina",
+        "Isys Johnson",
+        "Michael Poli",
+        "James Zou",
+        "Atri Rudra",
+        "Christopher Ré"
+      ],
+      "versions": [
+        "arXiv:2312.04927v1",
+        "ICLR 2024 final PDF"
+      ],
+      "read": [
+        "main text",
+        "Appendix E synthetic protocols",
+        "Appendix C hardware"
+      ],
+      "publication": "ICLR 2024 conference proceedings"
+    },
+    "composition": {
+      "paper_id": "P2",
+      "title": "Out-of-distribution Generalization via Composition",
+      "authors": [
+        "Jiajun Song",
+        "Zhuoyan Xu",
+        "Yiqiao Zhong"
+      ],
+      "versions": [
+        "DOI:10.1073/pnas.2417182122",
+        "arXiv:2408.09503v2"
+      ],
+      "read": [
+        "published main text via PMC",
+        "author Appendix B methods",
+        "official synthetic config/data"
+      ],
+      "publication": "PNAS 122(6), e2417182122, 2025-02-07",
+      "limitation": "publisher SI PDF not obtained; author appendix is not represented as publisher SI"
+    },
+    "recall_v2": {
+      "paper_id": "P3",
+      "requested_title": "When Recalling In-Context, Transformers Are Not SSMs",
+      "title": "Revisiting associative recall in modern recurrent models",
+      "authors": [
+        "Destiny Okpekpe",
+        "Antonio Orvieto"
+      ],
+      "versions": [
+        "OpenReview:YtsX7irxbq (access blocked)",
+        "arXiv:2508.19029v2, 2025-10-10"
+      ],
+      "read": [
+        "author v2 main text",
+        "Appendix A.2 protocols",
+        "reproducibility statement"
+      ],
+      "publication": "author preprint/submission; main-conference acceptance not verified",
+      "limitation": "author-version identity mapped from title/metadata; no byte-level identity to inaccessible OpenReview PDF asserted"
+    },
+    "gdn": {
+      "paper_id": "P4",
+      "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+      "authors": [
+        "Songlin Yang",
+        "Jan Kautz",
+        "Ali Hatamizadeh"
+      ],
+      "versions": [
+        "arXiv:2412.06464v3, 2025-03-06"
+      ],
+      "read": [
+        "main text, especially 3.4 and 5",
+        "Tables 3 and 4",
+        "Figure 3",
+        "Appendix C training/evaluation",
+        "official README/license"
+      ],
+      "publication": "ICLR 2025"
+    },
+    "qdelta": {
+      "paper_id": "P5",
+      "title": "Q-Delta: Beyond Key–Value Associative State Evolution",
+      "authors": [
+        "Sumin Park",
+        "Seojin Kim",
+        "Noseong Park"
+      ],
+      "versions": [
+        "arXiv:2606.08804v1",
+        "ICML 2026 PMLR306:96722-96739"
+      ],
+      "read": [
+        "main text, Eq17/19, Lemma3.1/Theorem3.2",
+        "Tables2-5",
+        "Appendix B/C",
+        "official config and lambda computation"
+      ],
+      "publication": "ICML 2026 proceedings"
+    },
+    "equivalence": {
+      "paper_id": "P6",
+      "title": "Evaluating Compositional Generalization in Transformers",
+      "authors": [
+        "Purva Pruthi",
+        "Andrew Yuan",
+        "Alexander D’Amour",
+        "David Jensen"
+      ],
+      "versions": [
+        "arXiv:2611.13498v2, 2026-11-11"
+      ],
+      "read": [
+        "main sections3-5",
+        "Table1",
+        "methods appendices",
+        "official equivalence-estimation code and training config"
+      ],
+      "publication": "arXiv preprint; title on NeurIPS2026 official download index; individual review decision/proceedings not independently verified",
+      "limitation": "do not equate approximate sampled equivalence with formal exhaustive equivalence"
+    },
+    "binding": {
+      "paper_id": "P7",
+      "title": "How Do Transformers Learn Variable Binding in Symbolic Programs?",
+      "authors": [
+        "Yiwei Wu",
+        "Atticus Geiger",
+        "Raphaël Millière"
+      ],
+      "versions": [
+        "arXiv:2505.20896v2",
+        "ICML2025 PMLR267:67284-67299"
+      ],
+      "read": [
+        "main text and intervention methods",
+        "Appendices E-J",
+        "publisher PDF",
+        "official project website"
+      ],
+      "publication": "ICML 2025 proceedings"
+    }
+  },
+  "followups": [
+    {
+      "id": "F1",
+      "url": "https://arxiv.org/html/2609.16183v1",
+      "read": "sections3-6 and9, reproduction appendix",
+      "publication": "preprint"
+    },
+    {
+      "id": "F2",
+      "url": "https://arxiv.org/html/2505.20278v3",
+      "read": "main text, Definition3.1/3.2, sample complexity assumptions, Appendix F",
+      "publication": "author version3"
+    },
+    {
+      "id": "F3",
+      "url": "https://arxiv.org/html/2502.10297",
+      "read": "Section4, spectral AppendixA; not a full independent audit",
+      "publication": "arXiv version as retrieved"
+    },
+    {
+      "id": "F4",
+      "url": "https://arxiv.org/html/2610.26825",
+      "read": "architecture overview and Appendix C stability; not full benchmark audit",
+      "publication": "preprint"
+    },
+    {
+      "id": "F5",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/file/69f5b860d6dc469ac6e52f03866b73c4-Paper-Conference.pdf",
+      "read": "main introduction/methods Section4.1 Eq5-7; not full benchmark audit",
+      "publication": "NeurIPS2024"
+    }
+  ],
+  "fetch_records": [
+    {
+      "id": "zoology",
+      "url": "https://arxiv.org/html/2312.04927v1",
+      "resolved": "https://arxiv.org/html/2312.04927v1",
+      "bytes": 1841327,
+      "sha256": "73e97ecaac92be217cba154fdf5d00479202889d62ffcac78e338d43c8ad2230",
+      "text_lines": 3640,
+      "status": "FETCHED",
+      "manifest_origin": "fetch_manifest.json"
+    },
+    {
+      "id": "composition",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11831214/",
+      "resolved": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11831214/",
+      "bytes": 265452,
+      "sha256": "725c4f823d05ebb37dbacce776c654fbb11326f1c52a0578cc1460fc8f01fb7f",
+      "text_lines": 512,
+      "status": "FETCHED",
+      "manifest_origin": "fetch_manifest.json"
+    },
+    {
+      "id": "recall_v2",
+      "url": "https://arxiv.org/html/2508.19029v2",
+      "resolved": "https://arxiv.org/html/2508.19029v2",
+      "bytes": 183340,
+      "sha256": "4f40c47c5304c9078cd9eff1ba6c11e05a5349b57821a69a17ebc2b35f4c38b5",
+      "text_lines": 591,
+      "status": "FETCHED",
+      "manifest_origin": "fetch_manifest.json"
+    },
+    {
+      "id": "gdn",
+      "url": "https://arxiv.org/html/2412.06464v3",
+      "resolved": "https://arxiv.org/html/2412.06464v3",
+      "bytes": 643534,
+      "sha256": "2bd3e89b7c234f61efe570b7cc7aa24bc56b0f8962d7cdd68fbad32c7fb9373b",
+      "text_lines": 1451,
+      "status": "FETCHED",
+      "manifest_origin": "fetch_manifest.json"
+    },
+    {
+      "id": "qdelta",
+      "url": "https://arxiv.org/html/2606.08804v1",
+      "resolved": "https://arxiv.org/html/2606.08804v1",
+      "bytes": 515140,
+      "sha256": "ea54ca5a392a521ae8e51b43acd32d57b4b3e44389269cf2f7db3d5884f283b7",
+      "text_lines": 1170,
+      "status": "FETCHED",
+      "manifest_origin": "fetch_manifest.json"
+    },
+    {
+      "id": "equivalence",
+      "url": "https://arxiv.org/html/2611.13498v2",
+      "resolved": "https://arxiv.org/html/2611.13498v2",
+      "bytes": 361310,
+      "sha256": "b0e13fb0d5129055f50d2bab7a3df46cdf7efc7907b8050176ef7ab150e5426a",
+      "text_lines": 737,
+      "status": "FETCHED",
+      "manifest_origin": "fetch_manifest.json"
+    },
+    {
+      "id": "binding",
+      "url": "https://arxiv.org/html/2505.20896v2",
+      "resolved": "https://arxiv.org/html/2505.20896v2",
+      "bytes": 162638,
+      "sha256": "a0cf226bb3a317c8e3f1566856a675bc94cdc53b9d906a19c748f2dca543bc73",
+      "text_lines": 497,
+      "status": "FETCHED",
+      "manifest_origin": "fetch_manifest.json"
+    },
+    {
+      "id": "zoology_final",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/448fc91f669c15d10364ee01d512cc10-Paper-Conference.pdf",
+      "bytes": 3381743,
+      "sha256": "d6605cb47e601ced89d562466e227e5adcc5f690111521cab4a9df2c89526ac6",
+      "pdf": true,
+      "manifest_origin": "pdf_manifest.json"
+    },
+    {
+      "id": "pnas_si",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11831214/bin/pnas.2417182122.sapp.pdf",
+      "bytes": 1816,
+      "sha256": "aa385258583c1336493e9d4c9370af2e50875c67d298ce70fb0a28b846b7e300",
+      "pdf": false,
+      "manifest_origin": "pdf_manifest.json"
+    },
+    {
+      "id": "recall_submitted",
+      "url": "https://openreview.net/pdf?id=YtsX7irxbq",
+      "error": "HTTP Error 403: Forbidden",
+      "manifest_origin": "pdf_manifest.json"
+    },
+    {
+      "id": "binding_final",
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wu25j/wu25j.pdf",
+      "bytes": 14417900,
+      "sha256": "d91b0578b83c6f65f806835bc42afdaf5aebd2e5a65bbdee871900a8bb80d481",
+      "pdf": true,
+      "manifest_origin": "pdf_manifest.json"
+    },
+    {
+      "id": "qdelta_final",
+      "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/park26f/park26f.pdf",
+      "bytes": 2007121,
+      "sha256": "57ed4a324286a4b1645f6aa9c197bcae85ad8ce5cf48f8612f97f991a754fbfe",
+      "pdf": true,
+      "manifest_origin": "pdf_manifest.json"
+    },
+    {
+      "id": "equivalence_pdf",
+      "url": "https://arxiv.org/pdf/2611.13498v2",
+      "bytes": 3816265,
+      "sha256": "424480ea527f8f31f9c0a4bd09b5918c1a414522e4a9daeb1ef34ed898d562b2",
+      "pdf": true,
+      "manifest_origin": "pdf_manifest.json"
+    },
+    {
+      "id": "composition_arxiv",
+      "url": "https://arxiv.org/html/2408.09503v2",
+      "bytes": 714314,
+      "status": "FETCHED",
+      "manifest_origin": "followup_fetch.json",
+      "sha256": "01a2d660be3a3d844b338253414d1d314b19f2d648ed4a0df0b4b5a09c98a37a"
+    },
+    {
+      "id": "coverage",
+      "url": "https://arxiv.org/html/2505.20278",
+      "bytes": 1320489,
+      "status": "FETCHED",
+      "manifest_origin": "followup_fetch.json",
+      "sha256": "3dc035e8510b940eaa8b0fa26ae488035cf5e99b88bb14f5d0ced9376aa4f137",
+      "served_version": "arXiv:2505.20278v3 [cs.LG] 02 Mar 2026"
+    },
+    {
+      "id": "memt",
+      "url": "https://arxiv.org/html/2610.26825",
+      "bytes": 870620,
+      "status": "FETCHED",
+      "manifest_origin": "followup_fetch.json",
+      "sha256": "7e7f4aaf4c50c1b363cf4e1670cc4f7827824cfb6d8305f216f8bc29bb25c90f",
+      "served_version": "arXiv:2610.26825v2 [cs.CL] 20 Oct 2026"
+    },
+    {
+      "id": "delta_product",
+      "url": "https://arxiv.org/html/2502.10297",
+      "bytes": 1003603,
+      "status": "FETCHED",
+      "manifest_origin": "followup_fetch.json",
+      "sha256": "1485239c3b02406af8de80e430e5f57beb90cb39b2de81f52118a707c4d25cf7",
+      "served_version": "arXiv:2502.10297v7 [cs.LG] 22 Oct 2025"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/psmiz/Q-Delta/4afe5b5146c02acab0e59eb44929e77cfe9c6cf9/configs/qdelta_340M.json",
+      "bytes": 532,
+      "sha256": "c07674e4d7d580db58242d08f4fd7c9d1bfde686974287ef137fb469920de465",
+      "manifest_origin": "supplement_fetch.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/psmiz/Q-Delta/4afe5b5146c02acab0e59eb44929e77cfe9c6cf9/configs/qdelta_1B.json",
+      "bytes": 532,
+      "sha256": "c0148c76cb2c94e2818415436d0b7c84ccf7b5875d3968c3248298171992ade9",
+      "manifest_origin": "supplement_fetch.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/psmiz/Q-Delta/4afe5b5146c02acab0e59eb44929e77cfe9c6cf9/qdelta/configuration_qdelta.py",
+      "bytes": 3932,
+      "sha256": "9f8d6c63c152b2c390df92ff79e99ccd144616b4bd99770e08b1747ef193ea06",
+      "manifest_origin": "supplement_fetch.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/psmiz/Q-Delta/4afe5b5146c02acab0e59eb44929e77cfe9c6cf9/qdelta/qdelta.py",
+      "bytes": 16059,
+      "sha256": "ec73f0536a1f7436922704e9fb77f64599d519bcc77d31c14f2f6b219813f381",
+      "manifest_origin": "supplement_fetch.json"
+    },
+    {
+      "url": "https://arxiv.org/html/2609.16183v1",
+      "bytes": 359133,
+      "sha256": "fc53bc0b8def2834ec14688aaef585730f6034ca8028c21bb12cf5cb6f791c90",
+      "manifest_origin": "supplement_fetch.json"
+    },
+    {
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/file/69f5b860d6dc469ac6e52f03866b73c4-Paper-Conference.pdf",
+      "bytes": 3064106,
+      "sha256": "e52e96b623de1b388f7da8f658f9735b0c78002de135e6b26dd90546fe7b3270",
+      "manifest_origin": "supplement_fetch.json"
+    }
+  ],
+  "official_repositories": [
+    {
+      "repo": "HazyResearch/zoology",
+      "commit": "1ad20d193b6113cae1e8f3c655c300d7b4b3f4bb",
+      "default_branch": "main",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "root_files": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "02a07d1c2d809a328ecb3cf23945ec5d2fa4e3c0120e24f365b4742aaa97c26b"
+        },
+        {
+          "path": "README.md",
+          "sha256": "69dbffc840a5f963fc15faecb0279b3cae1e3eac480fea2af2e3fa553adaeeed"
+        }
+      ],
+      "files": 218,
+      "truncated": false,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "JiajunSong629/ood-generalization-via-composition",
+      "commit": "caa991dd57286bb313370297bfbf4867bc4a9d9b",
+      "default_branch": "main",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "root_files": [
+        {
+          "path": "LICENSE",
+          "sha256": "5103c3e413407c4f28931beacc99549965b51b58cda97d2223bbd7aee0d59b01"
+        },
+        {
+          "path": "README.md",
+          "sha256": "6c2967df091ea412b91be3c1a1c99848f1c9a22c64ad16d2e99eafd369829a64"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "3573b344bb20e97a4078fae68f37538b3321d691e85b5eabaa085152f0743514"
+        }
+      ],
+      "files": 95,
+      "truncated": false,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "NVlabs/GatedDeltaNet",
+      "commit": "b53d6d3a161267432a79c1c04af69fa52bddc921",
+      "default_branch": "main",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "root_files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c5d7a204c10f9daa0991eb55cee7e434a34a59de379ffe6ceb29a2b10e413053"
+        },
+        {
+          "path": "README.md",
+          "sha256": "6ea2aa74c32e739c7b1d20d97f43569effb1eed848d811c2576cb608546a3029"
+        }
+      ],
+      "files": 29,
+      "truncated": false,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "psmiz/Q-Delta",
+      "commit": "4afe5b5146c02acab0e59eb44929e77cfe9c6cf9",
+      "default_branch": "main",
+      "license": null,
+      "root_files": [
+        {
+          "path": "README.md",
+          "sha256": "4182226c43afb7abb321cb5538d3e2bb4905fd42c36ab9e19846d4ad0d089c45"
+        }
+      ],
+      "files": 29,
+      "truncated": false,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "KDL-umass/compositional-generalization-transformers",
+      "commit": "657b86316466e9369f25a44b5a46d496ea393286",
+      "default_branch": "main",
+      "license": null,
+      "root_files": [
+        {
+          "path": "README.md",
+          "sha256": "c331e46eb1e60d8c3c36599a9bc7b7a7c65b685fb7dace4e5242bc7baa8ec03a"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "5f54bf7e4cb381173e718e4665457349f6bc8003cfd44ba348e257a89ae2e50b"
+        }
+      ],
+      "files": 89,
+      "truncated": false,
+      "status": "FETCHED"
+    }
+  ],
+  "static_source_reads": [
+    {
+      "repo": "HazyResearch/zoology",
+      "path": "zoology/data/multiquery_ar.py",
+      "url": "https://raw.githubusercontent.com/HazyResearch/zoology/1ad20d193b6113cae1e8f3c655c300d7b4b3f4bb/zoology/data/multiquery_ar.py",
+      "sha256": "c53c345895a1c153df5461a5f4a812f507d4f7f3894b391028e3a467e3fe6bf3",
+      "bytes": 5983,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "HazyResearch/zoology",
+      "path": "zoology/data/forgetting_mqar.py",
+      "url": "https://raw.githubusercontent.com/HazyResearch/zoology/1ad20d193b6113cae1e8f3c655c300d7b4b3f4bb/zoology/data/forgetting_mqar.py",
+      "sha256": "f5e9a9308dfbeeb3df92eb8b82b5738d7275f8e5c6beac19fac93c672cd83cce",
+      "bytes": 8445,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "HazyResearch/zoology",
+      "path": "zoology/data/compositional_mqar.py",
+      "url": "https://raw.githubusercontent.com/HazyResearch/zoology/1ad20d193b6113cae1e8f3c655c300d7b4b3f4bb/zoology/data/compositional_mqar.py",
+      "sha256": "bc2fd3b51b7f51d3b797aa187af34f36bff6d1fb6d50b44e385792aa671263ab",
+      "bytes": 9109,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "HazyResearch/zoology",
+      "path": "zoology/experiments/paper_configs/iclr24_zoology_figure2/configs.py",
+      "url": "https://raw.githubusercontent.com/HazyResearch/zoology/1ad20d193b6113cae1e8f3c655c300d7b4b3f4bb/zoology/experiments/paper_configs/iclr24_zoology_figure2/configs.py",
+      "sha256": "074e53f43b2be0235c4e55547db3c9be3919323fc5edf1cf5a851c384b051262",
+      "bytes": 5434,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "HazyResearch/zoology",
+      "path": "zoology/experiments/paper_configs/iclr24_zoology_figure2/README.md",
+      "url": "https://raw.githubusercontent.com/HazyResearch/zoology/1ad20d193b6113cae1e8f3c655c300d7b4b3f4bb/zoology/experiments/paper_configs/iclr24_zoology_figure2/README.md",
+      "sha256": "e028eb13f4d19a18ad2e60390623658729e5b833ef80f7340573a4926a05ef1e",
+      "bytes": 1542,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "HazyResearch/zoology",
+      "path": "zoology/experiments/mqar_example_configs/forgetting_configs.py",
+      "url": "https://raw.githubusercontent.com/HazyResearch/zoology/1ad20d193b6113cae1e8f3c655c300d7b4b3f4bb/zoology/experiments/mqar_example_configs/forgetting_configs.py",
+      "sha256": "bb6a26c903eb757efb9a638c2043dd786d72fb7927403e94ce2a8f9016c876af",
+      "bytes": 4285,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "JiajunSong629/ood-generalization-via-composition",
+      "path": "synthetic-experiments/config.yaml",
+      "url": "https://raw.githubusercontent.com/JiajunSong629/ood-generalization-via-composition/caa991dd57286bb313370297bfbf4867bc4a9d9b/synthetic-experiments/config.yaml",
+      "sha256": "11e8928a9cd9cd5b252e822f1c81fd721da231e434ac1771c7860312d4f8cd4a",
+      "bytes": 779,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "JiajunSong629/ood-generalization-via-composition",
+      "path": "synthetic-experiments/README.md",
+      "url": "https://raw.githubusercontent.com/JiajunSong629/ood-generalization-via-composition/caa991dd57286bb313370297bfbf4867bc4a9d9b/synthetic-experiments/README.md",
+      "sha256": "b6d65d18c66778b28841da8444c4f8400d016ac1ba77ba16066d0d49d861a80d",
+      "bytes": 166,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "JiajunSong629/ood-generalization-via-composition",
+      "path": "synthetic-experiments/data.py",
+      "url": "https://raw.githubusercontent.com/JiajunSong629/ood-generalization-via-composition/caa991dd57286bb313370297bfbf4867bc4a9d9b/synthetic-experiments/data.py",
+      "sha256": "ca30f02994c32ffb2ff0db2f6d29aa82507f3410f0408145197be42c347014f6",
+      "bytes": 36533,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "KDL-umass/compositional-generalization-transformers",
+      "path": "config/train/conf.yaml",
+      "url": "https://raw.githubusercontent.com/KDL-umass/compositional-generalization-transformers/657b86316466e9369f25a44b5a46d496ea393286/config/train/conf.yaml",
+      "sha256": "47ee30069960bfac0a9510a0a0d433cfeb5140063e52f86172c3bc91055bb8e7",
+      "bytes": 763,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "KDL-umass/compositional-generalization-transformers",
+      "path": "src/data/equivalence_classes/learn_equivalence_classes.py",
+      "url": "https://raw.githubusercontent.com/KDL-umass/compositional-generalization-transformers/657b86316466e9369f25a44b5a46d496ea393286/src/data/equivalence_classes/learn_equivalence_classes.py",
+      "sha256": "6540bb08420d336627b8085950d2dce54a7393b39645dc92ed144eec1e2193d8",
+      "bytes": 4954,
+      "status": "FETCHED"
+    },
+    {
+      "repo": "KDL-umass/compositional-generalization-transformers",
+      "path": "src/data/modules/randomFunctions.py",
+      "url": "https://raw.githubusercontent.com/KDL-umass/compositional-generalization-transformers/657b86316466e9369f25a44b5a46d496ea393286/src/data/modules/randomFunctions.py",
+      "sha256": "23a9a9757b3df9e2d76c9147056f69a54191870f5708194375965d6cd3f94e2d",
+      "bytes": 848,
+      "status": "FETCHED"
+    }
+  ],
+  "excluded_false_attribution": [
+    {
+      "repo": "magicproduct/hash-hop",
+      "commit": "2e635ae1ebfa23d9e45aac2b4a1ee4b873ee4e9c",
+      "default_branch": "main",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "root_files": [
+        {
+          "path": "LICENSE",
+          "sha256": "a17c5444973a6befaa1a1f26a75dc0288e687ff16e2ff96201660fac9a82cd92"
+        },
+        {
+          "path": "README.md",
+          "sha256": "d3cb3f65f706bf319bf9234102f1f65356f1f8d44073fe2911d0c83141070399"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "3508f0a192cfdf6e3654cf3b082983d0ca43899b87803c1b2f51fedcc4ba82af"
+        }
+      ],
+      "files": 16,
+      "truncated": false,
+      "status": "FETCHED",
+      "reason_excluded": "Cited related benchmark; not official implementation of Wu et al. variable-binding paper."
+    }
+  ],
+  "access_limitations": [
+    "OpenReview forum/PDF/API HTTP403; author v2 used instead",
+    "PNAS SI fetched HTML challenge, not PDF",
+    "No resolvable official author training repo verified for P3 or P7"
+  ],
+  "search_scope": {
+    "queries": [
+      "exact titles and identifiers on arXiv/PMLR/ICLR/PNAS/OpenReview",
+      "official code links from primary text or author site",
+      "associative recall overwrite compositional generalization binding graph coverage",
+      "Gated Delta certified skip updates; delta fixed-point computation skipping",
+      "QDelta query feedback whole-state stability Householder products"
+    ],
+    "cutoff_local": "2026-11-17",
+    "exhaustiveness": "targeted search, not exhaustive priority proof"
+  },
+  "execution": {
+    "new_training_runs": 0,
+    "scientific_external_code_executed": false,
+    "model_weights_downloaded": false,
+    "datasets_downloaded": false,
+    "paper_pdf_and_static_code_downloads_only": true,
+    "project_dependency_changes": false,
+    "pdf_extraction": "ephemeral uv --no-project pypdf7.1.0, not project env installation"
+  },
+  "novelty_awards": {
+    "POTENTIALLY_NEW": 0
+  },
+  "frozen_entry": {
+    "time_utc": "2026-11-16T19:56:57.240786+00:00",
+    "git_commit": "068c33fb0ecd32523fe774ddfd86b4a16689f0e6",
+    "branch": "research/prior-art-novelty-audit",
+    "entry_status": "",
+    "protected_exp001": 70,
+    "raw_exp002": 108,
+    "mismatches": [],
+    "frozen_paths_sha256": {
+      "experiments/EXP-001/AUDIT_AMENDMENT_001.md": "952aadcef9599f8deb9bd6fc0d8e256470256684c7732b1e9355999e4c133ef4",
+      "experiments/EXP-001/BUILDER_HANDOFF.md": "300a0dd9868fb79fa66c4a267d8d81e82114b6336126461cb6a048c572993c33",
+      "experiments/EXP-001/BUILDER_INTAKE.md": "ba7902905863e12b32d61b55770266b299e136408959f3a2b2b66aaa981f28f7",
+      "experiments/EXP-001/CORRECTION_001.md": "2dd536ada28e88d7f9f8b7e419040d1e71d54523d1ec6d05ee4829c3c50ccfe9",
+      "experiments/EXP-001/FINAL_REVIEW.json": "061930153ef353cc2ed67556d503931e9db530e6761ba8064e9dee73ce72ace3",
+      "experiments/EXP-001/PILOT_PROTOCOL.md": "0535a624f372f93542a82dcda005b767c5391255180b1def3ba9a6b5541688d4",
+      "experiments/EXP-001/PREFLIGHT.json": "1454ae13ff2017821945a47aa18a8ec8dfd1368fc51858227147fc38abee7f3a",
+      "experiments/EXP-001/PROTOCOL.md": "4ac7c197029e9f0e9d3a3d35951aec202fbf26e5c1bc597d74d2d9ac54cb30d0",
+      "experiments/EXP-001/README.md": "c8c2f4da73eb238c979ba223f341438bdb8de1c8369abd4a6a03eedd14aeb3ab",
+      "experiments/EXP-001/RESULT.md": "0e0cbdc8702647ea899d6d8d2d66b6cb2636fae2a5e3abab6ff4e302018cbb9b",
+      "experiments/EXP-001/config_audit001.json": "3fc04d05582cc0d487030d4c8ac0a36c444194956e70f945345d07f411781a5f",
+      "experiments/EXP-001/config_exp001.json": "705cbb10ba9d84aebc1893a780091478c9be50a53ee36cfd91faaca8604b8f45",
+      "experiments/EXP-001/configs/calibration.json": "362811621368d54ed542f39b3229eccf4c1f8155e29bbd54381b27594b6a6a36",
+      "experiments/EXP-001/configs/pilot_seed42.json": "e34869f07a52473e43d6decfe6dab760f3a8d52f61d21261d6ce7278feb0b9c1",
+      "experiments/EXP-001/evaluate.py": "5fce671b48e06aebc1895a58b2778bd410b933715a912b64ac16a52b863b3666",
+      "experiments/EXP-001/results/README.md": "b4d10738c48f0c370698b0fc644f7ddb2b5fa3a2e63729ae2d19f92c452db36b",
+      "experiments/EXP-001/run.py": "afc925f64ea9437a4a51a654417c67352d9bdcb327a5479d95b4c8baf4a85e2f",
+      "experiments/EXP-001/test_exp001_minimal.py": "2b4c43edee77ddca2b81011e2b61f73cd63f0880fdd7a57dbf5d576015f9edb6",
+      "experiments/EXP-001/tests/test_memory.py": "0cb5e1d5cd8e031555aee21adcd72a269a372a2e03472a119c26fa07f60b3ee8",
+      "experiments/EXP-002/BUILDER_HANDOFF.md": "9994b1e2aae586e5b2a2e5e2f4278de4d0941fea81622fae12d23ab91dfb2968",
+      "experiments/EXP-002/BUILDER_INTAKE.md": "752468e6d6716b765882dd24f3ee0b6683dcf7bb7374b742528b67ce3063af5d",
+      "experiments/EXP-002/FINAL_REVIEW.json": "722afc09a175e4f41aaeac3c45afa863324510abc982aec9600dd886f66bdee4",
+      "experiments/EXP-002/INCIDENT_001.md": "d34b84706994d265ee820c3a8196e8e22720bf82bd3e531f21ea4416c3dc4646",
+      "experiments/EXP-002/POSTHOC_CHECK.json": "ff6b5f7aa1c47d34551add07a2bc8160fc85c297d17f84fb08354d8b2e302ea0",
+      "experiments/EXP-002/PREFLIGHT.json": "dad0b544882b005a3520348cb6d92992cc80e16f1d0e967aa3dae911c500a5b8",
+      "experiments/EXP-002/PROTECTED.json": "19c1b50a8811c7b49a4104b3cd075468297d8df544271565d6eed4025ef81376",
+      "experiments/EXP-002/PROTOCOL.md": "c29506a30a8d7b76a3982baac0ecdaaa5d78889e9345132c85723af6c67d0c05",
+      "experiments/EXP-002/README.md": "08764eb6ba3b13282f1cc6359657113d75aa6c2408547ed79fe054a9cb8c66f4",
+      "experiments/EXP-002/RESULT.md": "05c17978f996d2040ffbf48d0c1c28d60ebbed1cd888bded41dbb0d35cfa7161",
+      "experiments/EXP-002/audit.py": "aec135e49db1136e4a99f3e4e3b39928bea6f1668555414a417962469b5815e7",
+      "experiments/EXP-002/config.json": "179d95062627f0cb71aececd9aafb3ee50f2ac123940a8efb661f1c9edbcdc5e",
+      "experiments/EXP-002/run.py": "39791e4aba5f0858c11799a2160d2aad82e93bfdfbe1aac450db4d3247fd9534",
+      "experiments/EXP-002/tests/test_baseline.py": "2f5c88b5c322d1cc6d590c1e991a4d10eced9092b2ddb536f9d440eabfb99f5b",
+      "results/EXP-001/calibration_001.stdout.log": "684c2c51bbe1ce63db76cf6ab759f28b383ec1e0ad5f3ced5af8715638e4c2d7",
+      "results/EXP-001/calibration_001/delta.pt": "9e866139c2fa0b49b20269c1ae3fcddde08cc8d7bfd7b8b6fea1c6d3b0f94bce",
+      "results/EXP-001/calibration_001/delta_history.json": "2bc66d6a476205cbc59f3e3c4dd13bef833e2e28dfab77ec31581fd4399aac30",
+      "results/EXP-001/calibration_001/development_data.json": "98e1a1c7651ced318caeb87ba5c95c88164c7120fd6e779a14b1c06eec1a170d",
+      "results/EXP-001/calibration_001/gated_delta.pt": "b981bf2ebaf01d589e29c1c6596fcbc31574bd10b417e0e7644e0ffa26e1413d",
+      "results/EXP-001/calibration_001/gated_delta_history.json": "bf852bf925554307598d0948756d04a31f6b1e79c1c0ee2791138ca372e2f9a9",
+      "results/EXP-001/calibration_001/hybrid.pt": "49bfacab14d3697c72abd3ec5af23eada788beb900769e897faa57bc4ac7c57c",
+      "results/EXP-001/calibration_001/hybrid_history.json": "d7f201c8f66c587a7609175d2dc736a96aa514d2590640573662d76b73987d4a",
+      "results/EXP-001/calibration_001/metadata.json": "b7238cbd8564d4e4df8ed9f2aae78bcea91a0b996ff3d6e587835fd50d9273b2",
+      "results/EXP-001/calibration_001/model_configs.json": "5675109a46b04d0b89e1fcdc7a626db8a8ac1c0dd734443b339fa69069da130e",
+      "results/EXP-001/calibration_001/progress.json": "c8485cdc31b199f35e1d7ccdd61db7ab5ed6fa724c2a9661c15f965aa137780a",
+      "results/EXP-001/calibration_001/result.json": "a336c012f09d569762884817ef069ceb397f57f4901e0b64b561c7eb5a9949b9",
+      "results/EXP-001/calibration_001/transformer.pt": "b7f1bedbe2ae2fe80e94fe59829e166ce2dfdd1546565e68af967242834a345e",
+      "results/EXP-001/calibration_001/transformer_history.json": "0c88ad3068929a29ddaa1fc07dff6285326c7d7ee8793263438286a5c6ccd452",
+      "results/EXP-001/independent_review.json": "74fcc65afcd7ff262c2553498bc03d3149f51c260931cc66b8901dd94d4bafa2",
+      "results/EXP-001/pilot_001.stdout.log": "298a2f0a1b793f02f69b47644b1deb7b89e13e0e8db0d0e8d96c1aba10a63c7b",
+      "results/EXP-001/pilot_001/corpus.json": "a02105724a3ff775027634e060c34cf2f4dc9d16c74176ac7ee65062439266fc",
+      "results/EXP-001/pilot_001/cpu_replay_audit.json": "b5cfb2e014aed471a221184b06d26361616af9a2b6ebdd2e07b85a5713d845ef",
+      "results/EXP-001/pilot_001/cpu_replay_audit.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "results/EXP-001/pilot_001/delta.pt": "fedf175af7498219e67f2a47e900c349b3676787185ee9fe7c8c63c119b59562",
+      "results/EXP-001/pilot_001/delta_history.json": "35c7ce49540ce1eac7e4721e1cb85f45a7560c718d14a9236a54124e99b52ef9",
+      "results/EXP-001/pilot_001/delta_predictions.json": "9fb8307fdc7175ef5a4b28a0d3ca8163690f8d3ddbb95a7859cb8d8a9c0fce2e",
+      "results/EXP-001/pilot_001/development_data.json": "a4980525f07bf5822b5e017f274aa36b94cc8779e62ab606b94e44726dd99864",
+      "results/EXP-001/pilot_001/gated_delta.pt": "48caf6956dc8af082268bc643c1b52b455a15d8e4677b096500571b6c280ad5a",
+      "results/EXP-001/pilot_001/gated_delta_history.json": "0c173ea94b25671b597d870bd155d3ae1475ba27b2e2189ddc57d7ea4a8f2846",
+      "results/EXP-001/pilot_001/gated_delta_predictions.json": "41e5e4c24855b11b6d87f542a7f0fa70ed2f49f76bb523d4c9525aaae8df47fe",
+      "results/EXP-001/pilot_001/hybrid.pt": "b66562eee58678aa75ed1e51dfddc57e8895b10e7839ad7b6582507a07289bcf",
+      "results/EXP-001/pilot_001/hybrid_history.json": "69552b784697453128b681d178a6ed71502d32a0b3907ae2b7ad7dd413d564df",
+      "results/EXP-001/pilot_001/hybrid_lesion_attention_only.json": "c0a57d1019c4123eb6884a14722e367d1c248ad86a693fe78adf9b84e843474b",
+      "results/EXP-001/pilot_001/hybrid_lesion_fixed_half.json": "fa846e823bd15a677f4f301d30e996ffcc277583ea95617a1e91e6d9a574ebe2",
+      "results/EXP-001/pilot_001/hybrid_lesion_memory_only.json": "d3a7258710ddec9c6b3ce02de3689f795d561890a5166be2fe905ff32eb38161",
+      "results/EXP-001/pilot_001/hybrid_lesion_no_delta_rule.json": "ef9f02201f73e118f49e44efe44d8461bb6ddfc7216f69c627abb378fae7c16b",
+      "results/EXP-001/pilot_001/hybrid_predictions.json": "c3795704cec490e3ce4b255c7bb134f72ad65c1a752e1a6fc8f112b910c8c768",
+      "results/EXP-001/pilot_001/metadata.json": "d497964156346a30b3d629aacec91f06b0a0837937d06d260bcdf212e0b26ae7",
+      "results/EXP-001/pilot_001/model_configs.json": "5675109a46b04d0b89e1fcdc7a626db8a8ac1c0dd734443b339fa69069da130e",
+      "results/EXP-001/pilot_001/progress.json": "a8dc7576febf1ff165b0e9806e54bff3f37f2df15e950728c594843a6587f95e",
+      "results/EXP-001/pilot_001/result.json": "d72cad42f286d02dd844e824a33c9a5fec1eb5ff48135d31e8e413e0fcc5a5c3",
+      "results/EXP-001/pilot_001/transformer.pt": "21e2abab0f248731fd6b65311967657d8baf31a3b602c98efc19091e1e9de8ea",
+      "results/EXP-001/pilot_001/transformer_history.json": "accba1f7cb802f8cfdf55850f2c2e8b1e5682d9e78884bb2f08dcb224b94e2c2",
+      "results/EXP-001/pilot_001/transformer_predictions.json": "4e55ab8916bc348ff79411151bf240200e89b717f0903053f73a01578ddd440d",
+      "results/EXP-001/raw_manifest.json": "7566c65e6a22513778b467022bc30fad35edc6f6e4d3de10e93b5e56ce0586a7",
+      "results/EXP-002/raw_manifest.json": "430e2de398aac00bf49b45ab959391092e4cc4a2df61e9149283886e7b777182",
+      "results/EXP-002/run001/calibrate.stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "results/EXP-002/run001/calibrate_metadata.json": "be937fd6204912c3f6540b68bb7b42a9cc54c008fbf62fb0b70867b6ed393edf",
+      "results/EXP-002/run001/calibration/base/batch_indices.json": "a7a3ca97c0181f3e1c36ff9c8b715e2b6517b033639e865ad069cde54385d135",
+      "results/EXP-002/run001/calibration/base/history.json": "d5961f0ee70f46e8bacef5d07ed31f5eca4c396472cc9fefe177bf57c73511b2",
+      "results/EXP-002/run001/calibration/base/model.pt": "c83786596c156ef758019236b6d48a68bc3c664df09e14ae4d095e40268077ac",
+      "results/EXP-002/run001/calibration/base/predictions.json": "1cc0322ba7cef1ad318b82457ea38f5ecb9643b4d2a0ca8bc8287900877a37ac",
+      "results/EXP-002/run001/calibration/base/result.json": "e6b9f8f3ef9e19dbfc8137c5612de6fd4f78167ab2430b837f505739f2d2ff18",
+      "results/EXP-002/run001/calibration/base/training_counts.json": "93257dac5279b5786dbd8aa916ea38eacc5087107876155c2dd824e775680c2b",
+      "results/EXP-002/run001/calibration/curriculum/batch_indices.json": "26dbce3e1c8d2f8c8f5e657aa0c873020c4b29b557f53f66bad1f5c68f703100",
+      "results/EXP-002/run001/calibration/curriculum/history.json": "c734e42a46ffbf9a6b9fa6f012317243230e5518df87c7c79272edd2d9fb8265",
+      "results/EXP-002/run001/calibration/curriculum/model.pt": "367656e82885e30a950f696109dc0ece80ffc8711ccfe97064497557633cb1b6",
+      "results/EXP-002/run001/calibration/curriculum/predictions.json": "6bdfbbc2da94751a53e530a8a16810a7218bbce1aea26f808a3e1c1ddcbf211f",
+      "results/EXP-002/run001/calibration/curriculum/result.json": "5f0281f291759b4ccee9bd6131cdc3f72445a36549d1f47528586dcfa0eb3c39",
+      "results/EXP-002/run001/calibration/curriculum/training_counts.json": "71a58f82003acad7738e6340d27f97728384d4ecf202be81f0e8efcf7be3860e",
+      "results/EXP-002/run001/calibration/density/batch_indices.json": "a7a3ca97c0181f3e1c36ff9c8b715e2b6517b033639e865ad069cde54385d135",
+      "results/EXP-002/run001/calibration/density/history.json": "820d4d9e8be180dec03aba5e60f2649f258a6a7e5d246c23322ddf38ab1d9ea1",
+      "results/EXP-002/run001/calibration/density/model.pt": "2672d415bb4db33fefde3b43c58b0ae8cf09bcef02c390e85a773e5a110912d2",
+      "results/EXP-002/run001/calibration/density/predictions.json": "bd931744cfc5f686c016896d12a3930617f0f437b0025679de584697facfebf4",
+      "results/EXP-002/run001/calibration/density/result.json": "85c1fafecca84ce43000b466db39e12ac084ea305e46357732baa1034f13a1a6",
+      "results/EXP-002/run001/calibration/density/training_counts.json": "78ab07286f544b873bace2897ce416896dc75dfb9e9a6c3f87cf3c1e1b396170",
+      "results/EXP-002/run001/calibration/keys/batch_indices.json": "a7a3ca97c0181f3e1c36ff9c8b715e2b6517b033639e865ad069cde54385d135",
+      "results/EXP-002/run001/calibration/keys/history.json": "b0872f295b5a84eeb4fe9b0528d14a12d877dcc6b45e90f74cd58a9f7684815e",
+      "results/EXP-002/run001/calibration/keys/model.pt": "126926861d621e2390b16aa471aca465728da6830dcaba180e4c22a6a27a6e98",
+      "results/EXP-002/run001/calibration/keys/predictions.json": "9ba79737286ab32fb67b2960f14313a855665f970c8d94a6f1c0bdf2365ac1bf",
+      "results/EXP-002/run001/calibration/keys/result.json": "cbfd4016b19accd3d38e23bae2c43bcc1a2af9dae3063e4ca49bfeb4e878aa51",
+      "results/EXP-002/run001/calibration/keys/training_counts.json": "3d607ba61cea53216136de90137f47b6eb757f256901fa458d8298ee6c1b884b",
+      "results/EXP-002/run001/calibration/length/batch_indices.json": "a7a3ca97c0181f3e1c36ff9c8b715e2b6517b033639e865ad069cde54385d135",
+      "results/EXP-002/run001/calibration/length/history.json": "9b90f1456adb6a158aa072480c19eea50a27ae3f72f4ceab196802277fa57209",
+      "results/EXP-002/run001/calibration/length/model.pt": "27e62dfbe33af3d41f57dbfe241dfc937e93a545939cc34d2ef517b309a6f344",
+      "results/EXP-002/run001/calibration/length/predictions.json": "50787bffd1acce6fa49837d74bf803ffef65bb568f20ef22b6901bbd102bd933",
+      "results/EXP-002/run001/calibration/length/result.json": "5212c375a67160f3aa11ad904b22cb8ada1d32cd0a0752cd626bc934330786be",
+      "results/EXP-002/run001/calibration/length/training_counts.json": "93257dac5279b5786dbd8aa916ea38eacc5087107876155c2dd824e775680c2b",
+      "results/EXP-002/run001/calibration/lr_high/batch_indices.json": "a7a3ca97c0181f3e1c36ff9c8b715e2b6517b033639e865ad069cde54385d135",
+      "results/EXP-002/run001/calibration/lr_high/history.json": "80cf7619a87245046331604a8bfd9346837996f83863e62f913925e8a1167316",
+      "results/EXP-002/run001/calibration/lr_high/model.pt": "5ca164397ee97f5b006d1f22115964efa4773d17abad5469ae9aa55826d2dd44",
+      "results/EXP-002/run001/calibration/lr_high/predictions.json": "9b98c208f1f7aa9e46d5767acad006a323339b29fb5984b26be535695202b002",
+      "results/EXP-002/run001/calibration/lr_high/result.json": "abcfd76f7f57d92fc66200545b2237068f12340df48d77bc7b8da6ac4249c1f8",
+      "results/EXP-002/run001/calibration/lr_high/training_counts.json": "93257dac5279b5786dbd8aa916ea38eacc5087107876155c2dd824e775680c2b",
+      "results/EXP-002/run001/calibration/lr_low/batch_indices.json": "a7a3ca97c0181f3e1c36ff9c8b715e2b6517b033639e865ad069cde54385d135",
+      "results/EXP-002/run001/calibration/lr_low/history.json": "b4a57da9a2b9a9eb82b8f0d5fc6e4c920226ed1b80c970331b43b3627817ac2d",
+      "results/EXP-002/run001/calibration/lr_low/model.pt": "48a2d30e03abef7d20bf4ef87d8b77ac66017ee4c308ac688374e684b8aa7219",
+      "results/EXP-002/run001/calibration/lr_low/predictions.json": "46392dda50a28904db9fbbfdcc4a8af0c619db34e3ceb02ba5750c299aca17d2",
+      "results/EXP-002/run001/calibration/lr_low/result.json": "df2f4e6d2c30cda57d4d643023876fc9c249533870f1e9e547df8dac7dcb89d2",
+      "results/EXP-002/run001/calibration/lr_low/training_counts.json": "93257dac5279b5786dbd8aa916ea38eacc5087107876155c2dd824e775680c2b",
+      "results/EXP-002/run001/calibration/pool/batch_indices.json": "d9916f25625f5b12214f55c7aedbfbb7a34a04cc12543030d6d10a07641b1c6f",
+      "results/EXP-002/run001/calibration/pool/history.json": "bcf5231fdab887992c4ccd853a4936414c7238d76d297a98768fd7915cb791a8",
+      "results/EXP-002/run001/calibration/pool/model.pt": "3b90401a8a20c66988d1eb0f8202c901a4e7d4f7697698e858c2b3838b258fc4",
+      "results/EXP-002/run001/calibration/pool/predictions.json": "c07b3fa6d5881e3c9d07b05b765a0b8c2f574986486d183c6cc2d21e913880c0",
+      "results/EXP-002/run001/calibration/pool/result.json": "b43afddecb65f0090fd0002c94f9e3fe1c134ade518d68590500fc13f2b5f4de",
+      "results/EXP-002/run001/calibration/pool/training_counts.json": "fa91ee6a1b6a062025a344e6e4b64d29e8242f0998ad313ca3dd5fe3f2ecc7f1",
+      "results/EXP-002/run001/calibration/progress.json": "5b5cb0c409c3350976d5702a0bab302bfbe54571ef6dbfcfb63a615e778e8c85",
+      "results/EXP-002/run001/calibration/steps/batch_indices.json": "2f5380facbd42af44a5dfbb3acf14a008252b8325b621aed44d93537343a0281",
+      "results/EXP-002/run001/calibration/steps/history.json": "05fadd2c7d459fdbe77f4654f1c6a8be2184d06a3b86c49af53ece484b44e9f9",
+      "results/EXP-002/run001/calibration/steps/model.pt": "4cd22cb54ef6f6974f8fc2ae240d7f2569bacbaf453a3e81c148fc605c846882",
+      "results/EXP-002/run001/calibration/steps/predictions.json": "71884b2b792f406dd84d2cf5d5ce8c8cd432d98b43c18a677d533b7996443156",
+      "results/EXP-002/run001/calibration/steps/result.json": "0c1a2ecba8c1484cae0cd77da3f7e4230bb9a69e267f932f6ffca2a39a96572c",
+      "results/EXP-002/run001/calibration/steps/training_counts.json": "f1bd12bebc942c254298fd72cadb06694f75926900e980f367d2619a6e7e3cff",
+      "results/EXP-002/run001/calibration/values/history.json": "3020d02af06adc7a2b2eeac91e6fa655de678e424ed97068412c46f8d34f0402",
+      "results/EXP-002/run001/calibration_audit.json": "8fc5f49e0f3c0bd2fbcbbbc2e8afa0fb77b30b5bf083c963c39ce1490ad3e4c1",
+      "results/EXP-002/run001/calibration_audit.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "results/EXP-002/run001/calibration_censoring.json": "9582a549895610b32d887dfda6e70c77e1e501f74acae663453a797e5b7b5fac",
+      "results/EXP-002/run001/calibration_review.json": "8d3850fc59fbf616e22a665858b1a0936fd55eaaa0890e053f5e6ad24162243f",
+      "results/EXP-002/run001/data/calibration/k128_v4_l32_a2.json": "51cbe80654e1c0591a3c48715cb17358030df3a3e188c05e580df7ab51b9ab37",
+      "results/EXP-002/run001/data/calibration/k4_v128_l32_a2.json": "5fa30be8d55b1de61350c4634dec1dcb89f13f94f40caa05017479edef5a4c9d",
+      "results/EXP-002/run001/data/calibration/k4_v4_l32_a2.json": "8015e35dca1e318f05a1717a68f080937112ae0309001dcab9f162147e527ca4",
+      "results/EXP-002/run001/data/calibration/k4_v4_l32_a4.json": "7140fa0eb8ffcdaf4168c53914386965c7a39069c1b2439998a809c5869e18c6",
+      "results/EXP-002/run001/data/calibration/k4_v4_l64_a2.json": "703e12ea22d9fb7052b20858ac64fd4949954bfd40eb4f4a733b2b251a02ba1e",
+      "results/EXP-002/run001/data/calibration_validation.json": "f02a533508dc9667c88658f5dc19e9a7de552b21f249aff46abfa6267f1e2685",
+      "results/EXP-002/run001/data/fresh/k128_v4_l32_a2.json": "10c3c73c619c209f6b7571a52539ceef91f58c30f55af7068cb0131491f71a89",
+      "results/EXP-002/run001/data/fresh/k4_v128_l32_a2.json": "e2cdde328e4857ac35865bad44cf2f24d696d95bc9b123c97fa13a27cc8d5189",
+      "results/EXP-002/run001/data/fresh/k4_v4_l32_a2.json": "b35942c0bcfeaba0cc1a5579d3323c0b13014dd4c9e1d069c38afa1b5eebd24d",
+      "results/EXP-002/run001/data/fresh/k4_v4_l32_a4.json": "8280655d7c7fa5aa8e4ba9592732f395f8f0142b7c139f071bff61a87a225c2f",
+      "results/EXP-002/run001/data/fresh/k4_v4_l64_a2.json": "22885abfe4dc3d417a2223b3976a5cec33556d9f50ef4487400748dce881e51a",
+      "results/EXP-002/run001/data/fresh_validation.json": "7446342edc9d53f158e8e90a60476ebdc00de67b433b7ff1b914758667194021",
+      "results/EXP-002/run001/data/tiny.json": "dc2f70e6633bf07e4c3fde849266be7ec64c0fa220787f5da38f7a3bd89a5754",
+      "results/EXP-002/run001/data_manifest.json": "9383fe9ee8120f5f3ce3e6db9598dae319609403c1d1bc4d4422d2611eeb8da5",
+      "results/EXP-002/run001/evaluate.stdout.log": "d3ae0cf38e3b52e2b1f0892d85c8af04dfc8cd8cc576e868c86a373f2f7d2c86",
+      "results/EXP-002/run001/evaluate_metadata.json": "89bfaaea91a96d7f2540b83f94c49cc9960816571a02add93ec47d64547a9faf",
+      "results/EXP-002/run001/execution_record.json": "9ab8fcba87190a57cc93b4c30ed034498a740392da4e7b8d31454cb8142a0cd5",
+      "results/EXP-002/run001/final/predictions.json": "321a95785843993ada4953af83122e87b78715c65a250c86c8a695743f27c3d7",
+      "results/EXP-002/run001/final/result.json": "fcc885e09bb14a37231bfe1149b5f2c6db6e1d5366c6645534220f648ca8bcbe",
+      "results/EXP-002/run001/final_audit.json": "99305b9d5e04979bedb2945e60f6658fd6df6f1af209fad4c48f54ded05c1cf2",
+      "results/EXP-002/run001/final_audit.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "results/EXP-002/run001/final_control_diagnostics.json": "9af1edaf1964327b9a903a1d6a96c93d38fb5f0f13fb8f6211735fb7f187a2bc",
+      "results/EXP-002/run001/fresh/batch_indices.json": "26dbce3e1c8d2f8c8f5e657aa0c873020c4b29b557f53f66bad1f5c68f703100",
+      "results/EXP-002/run001/fresh/history.json": "e019576a10e3cfc5936c6f3b7f9372e925e6a3422d836af407f564aa4bbeafa3",
+      "results/EXP-002/run001/fresh/model.pt": "ba1c899ec47644a929b974ebffdb6138803711318b352b7ec93f44aeeb14ef0c",
+      "results/EXP-002/run001/fresh/predictions.json": "94477abb1620e3ed4d36dd26a47929aee0299b0d919d76b01175a8110af791dc",
+      "results/EXP-002/run001/fresh/result.json": "a2e953ffa7b90e131ce6b44cc441d95e2f7b76339bbfb2f0b596b4ba16004c18",
+      "results/EXP-002/run001/fresh/training_counts.json": "4144db1e975f7a71456f36b7b8256b00f25f4920328d2addef9e4b41304f8bee",
+      "results/EXP-002/run001/independent_final_review.json": "e299a15af36bc2852a41191190845c5a9f82bcaf3c52d365c92f776f622913d0",
+      "results/EXP-002/run001/prepare_metadata.json": "49fe490328ee9f5ccc6dab590f819e94d947f99cd4cb4cc18ce7f5ae244a1d37",
+      "results/EXP-002/run001/seal.json": "a56b5c192fdc6c2d359c2ec243a19ac110cbb97a4cc6f01031be4e2b3368f2f2",
+      "results/EXP-002/run001/sealed_final.json": "0089b5daaab948970453d758428ff822c886925b20a82c12082b1079fd11aec3",
+      "results/EXP-002/run001/selection.json": "14f6823bb6a9f81be4a7d9ab5eeb815364224cbfbb94943e746709c96e893272",
+      "results/EXP-002/run001/tiny.stdout.log": "83f10eb8f2473fbabd0c9c056a37f6e2c03bbebf87824df921c0c10a9d4ea150",
+      "results/EXP-002/run001/tiny/batch_indices.json": "7c9f64a952815e629287c6cffb22f820d93b4cb1d04d4ce053684e9b43645d47",
+      "results/EXP-002/run001/tiny/controls.json": "45ae837fee9fbacd30a2087718f1f16220c5b9f68b3d5cf0edf3bd2bf2d164ea",
+      "results/EXP-002/run001/tiny/history.json": "75ec292f6b4b0c61233f668606ae7d8958fc38764c50c5eb2267f1ccce2eee27",
+      "results/EXP-002/run001/tiny/model.pt": "862c8e4662ed2088de34264381f5838aa481fa3e6ef67cca130118f83ad85836",
+      "results/EXP-002/run001/tiny/phase_result.json": "f94dcca3177a145e7f8d0b7cf604dcdf6ebfb29b42c397b643179cf36d2d8a78",
+      "results/EXP-002/run001/tiny/predictions.json": "ccd6d674c3e3e34bd3b21170240d752c4d1029c13e6e96acfc63dd341270bd20",
+      "results/EXP-002/run001/tiny/result.json": "bbe20b23c4d7a816f74532ffaaf767bb4eb9b486a87b4352fdfddc9054a653d4",
+      "results/EXP-002/run001/tiny/training_counts.json": "386c55be0fd957ea4caeb8d7f1cd4a68ef979fc223b8a1df0a3a6a8bd07c8d32",
+      "results/EXP-002/run001/tiny_audit.json": "80af0bb64da8c3d726bd42c92722ab412718b22170597aa393b12bd73fb3a148",
+      "results/EXP-002/run001/tiny_metadata.json": "839374144fa4f01a507e8bd6d75ec57108d4e3c62485f0e8a48adf8d2c9daa0b",
+      "results/EXP-002/run001/train-final_metadata.json": "7d6b01e3cb9dca1f3fcdf3a15f282d3391078feedd92afba90162d0ccfd2cb02",
+      "results/EXP-002/run001/train_final.stdout.log": "928ae001b082dfd9fa199a2858b71ca162e4267b81a624e87d547961e97156d5"
+    }
+  },
+  "crossref_record": {
+    "doi": "10.1073/pnas.2417182122",
+    "url": "https://api.crossref.org/works/10.1073/pnas.2417182122",
+    "bytes": 28785,
+    "sha256": "a91881bdf60f429d935e0a1d8245777974bdad15ff1d829c1bcaa1f022ced3b9",
+    "checked": "DOI identity, publication date, authors, no update-to relation found; not an exhaustive corrections search"
+  },
+  "explicit_nonclaims": [
+    "No world-exhaustive literature search",
+    "No independent reproduction of external numerical results",
+    "No new architecture or training",
+    "No whole-LM certificate from Q3 bound",
+    "No unconditional instability theorem or refutation of QDelta paper from Q2 single-step example"
+  ]
+}

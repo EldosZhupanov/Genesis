@@ -1,5 +1,23 @@
 # GENESIS LAB — фактический статус, 2026-11-17
 
+## Prior-art gate перед EXP-003
+
+Ветка `research/prior-art-novelty-audit` от чистого `068c33f`.
+[Полный аудит](research/PRIOR_ART_AUDIT.md) проверяет семь первоисточников,
+методы и доступность официального кода; [передача GPT-6](research/PRIOR_ART_GPT6.md).
+MQAR, GDN+SWA, query-feedback и held-out variable–value bindings уже опубликованы.
+Простое продолжение counterfactual/overwrite EXP-003 — `REPLICATION`, а не
+новая архитектура. Ни одна гипотеза не получила `POTENTIALLY_NEW`.
+
+Предложены три отдельные проверки: geometry of binding support; contraction
+versus retention в query-feedback; certified skipping с учётом полной стоимости.
+Приоритет — сначала выполнимость matched graph design, без обучения. Прежний
+four-key support не позволяет требуемого topology contrast. Протокола EXP-003
+пока нет. Новые архитектуры, training runs и push не выполнялись.
+Семь текстов проверены с оговорками доступа/версий: OpenReview403, PNAS publisher
+SI не получен, использовано авторское приложение. Внешние результаты не
+воспроизводились. Ниже сохранены факты завершённого EXP-002.
+
 **EXP-002 завершён: существующий Transformer обучается извлечению по ключу на
 ограниченном распределении. Обобщённое правило памяти пока не освоено.**
 
