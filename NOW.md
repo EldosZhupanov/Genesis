@@ -1,31 +1,15 @@
 # Current state — 2026-11-16
 
-Active owner task: build four ~1.1M models and real MQAR, run only a bounded
-seed42 pilot, no multi-seed series/push/publication. Branch research/exp-001-memory.
-Pre-work snapshot119c093; external98-file/Git backup recorded in
-[Builder intake](experiments/EXP-001/BUILDER_INTAKE.md).
+Owner task COMPLETE within bounded scope: four ~1.1M reference decoders + real four-query MQAR, tests, seed42 pilot, CPU replay and evidence handoff.
+Branch research/exp-001-memory. Snapshot119c093, instrument freezeb5a106b, raw resultsf05cf81. No push/publication. Ising Engine untouched.
 
-Canonical new bench: [EXP-001 README](experiments/EXP-001/README.md),
-[prospective protocol](experiments/EXP-001/PILOT_PROTOCOL.md),
-[src/genesis/memory_models.py](src/genesis/memory_models.py).
-Transformer/Delta/GatedDelta/Hybrid, RMSNorm/SwiGLU, RoPE attention, explicit
-matrix+convolution+KV cache; independent grammar oracle, train/eval/replay CLI.
-Parameter counts1101888/1097672/1099216/1099600; not equal compute.
+Start: [GENESIS_STATUS](GENESIS_STATUS.md), [EXP-001 RESULT](experiments/EXP-001/RESULT.md), [handoff](experiments/EXP-001/BUILDER_HANDOFF.md).
+Canonical src/genesis/memory_models.py; runner experiments/EXP-001/run.py. Legacy GL0 and single-query EXP-001 remain historical evidence.
 
-Exact NotebookLM user message is now preserved in research/reports/RPT-002,
-not reconstructed. See [updated scientific audit](research/audit_001.md#7-дополнение-после-получения-отчёта-и-нового-задания-2026-11-16).
-SEA is State–Evidence–Access SURVEY. Impossibility Triangle remains withdrawn.
-Core-1 now has a description, but no effectiveness evidence. Its ParaTTT/Hyena/
-MoE/BitLinear scale-up is excluded from this owner's bounded pilot.
+43 tests PASS; all4 pilot COMPLETE580.570s, calibration24.700s.100 steps/51,200 train tokens each, same76 test examples/304 queries. Transformer3/304, Delta1/304, GatedDelta4/304, Hybrid0/304. No useful recall learning or quality advantage. All0/76 sequence EM,0/38 overwritten-key correct. CPU checkpoint replay1216/1216 PASS, separate raw agent review PASS.
 
-Current stage: full preflight tests, independent review, then source/config
-freeze before cost calibration and seed42 pilot. No pilot outcomes yet.
-Calibrate2steps per family and smoke eval cost; no quality-based tuning.
-Pilot100steps, shared MQAR,38 valid task cells; caps100s calibration/720s pilot.
-A chance-level result cannot support architectural superiority.
+Full attention prefill V view retains QKV backing storage: actual12MiB@2048; compact K+V floor6MiB is not a measured optimized baseline. No memory superiority claim. Sequential PyTorch scans are not official fused GDN. Parameter matching != equal compute. Single seed gives no initialization variance. Current test is exposed. No source rescue/retry occurred.
 
-Preserve all old GL0, SG-GDN and single-query EXP-001 evidence. Their original
-protocols remain historical; new user-directed design is PILOT_PROTOCOL.md.
-No Ising Engine source changes. Next after pilot: independent raw/checkpoint
-audit, factual status/handoff and measured estimate for a future owner-approved
-series. Do not automatically run additional seeds or alter failed conditions.
+NotebookLM compound user report preserved exactly as RPT-002. Core-1 effectiveness unverified; Impossibility Triangle withdrawn; SEA survey != Sparse SEA. Scientific audit has additive section7; see EXP-001/CORRECTION_001.md.
+
+Next question (NOT automatically launched): can the Transformer learn reliable key-dependent recall in a baseline-only qualification? Tiny overfit, fresh validation/query controls and prospective budget before another series. Fix KV storage before a memory comparison. Resource estimates/limits in RESULT. No full training, multi-seed series or Core-1 expansion authorized automatically.

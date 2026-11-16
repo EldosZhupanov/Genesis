@@ -6,6 +6,12 @@ single-query design in PROTOCOL.md / AUDIT_AMENDMENT_001.md. Those files and
 separate. The current source of experiment conditions is
 [PILOT_PROTOCOL.md](PILOT_PROTOCOL.md).
 
+Completed pilot: [RESULT.md](RESULT.md); integrity/CPU replay PASS,
+no useful recall learning or hybrid advantage. Frozen evaluated source b5a106b,
+raw results f05cf81. See [handoff](BUILDER_HANDOFF.md) and
+[documentation correction](CORRECTION_001.md). Full-attention prefill cache
+overretains QKV backing storage; do not claim optimized-cache superiority.
+
 Canonical implementation: `src/genesis/{transformer,delta_memory,gated_delta,
 hybrid,memory_models,data_mqar,memory_experiment,experiment_metrics}.py`.
 `run.py` is a thin entry point; `evaluate.py` checks raw labels, metrics,
@@ -23,7 +29,9 @@ timeout --kill-after=5 725 .venv/bin/python experiments/EXP-001/run.py \
 .venv/bin/python experiments/EXP-001/evaluate.py results/EXP-001/pilot_001 --replay-device cpu
 ```
 
-Run directories must be new. Do not rerun these names or overwrite negative
+The commands above record the executed paths; both names already exist.
+For a newly authorized repetition, choose a new output ID. Audit/replay alone
+is read-only and may be repeated. Run directories must be new. Do not overwrite negative
 results. Freeze sources/config and independent preflight before a pilot.
 `results/EXP-001/` owns raw evidence; this directory's `results/` contains only
 navigation/interpretation. A future multi-seed series needs owner approval.

@@ -7,7 +7,12 @@
 Он использует Transformer / DeltaNet / Gated DeltaNet / Hybrid, явные caches и
 четыре query на пример. Разделы GL0 ниже описывают прежний отдельный стенд.
 
-## Быстрый запуск
+Пилот завершён: [результаты и ограничения](experiments/EXP-001/RESULT.md),
+[фактический статус](GENESIS_STATUS.md),
+[пакет независимой проверки](experiments/EXP-001/BUILDER_HANDOFF.md).
+Преимущество гибрида не установлено: 0/304 correct при100 шагах.
+
+## Прежний GL0: команды воспроизведения
 
 Python3.12, локальная `.venv`, PyTorch с CUDA. Зависимости окружения сохранены в
 `requirements-lock.txt`. В этой среде установка выполнена из uv cache.

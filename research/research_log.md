@@ -57,3 +57,28 @@ diagnostic examples, независимое матричное тождеств�
 Подготовлен перспективный AMENDMENT-001 с отдельной overwrite-метрикой,
 согласованными controls и exploratory статусом. Для исполнения ещё нужен runner,
 его независимая ревизия и source/config freeze. Оценки секунд и VRAM не измерены.
+
+## Запись 005 — четырёхмодельный MQAR, bounded seed42 pilot, 2026-11-16
+
+Новый явный запрос владельца: реальный MQAR, Transformer/DeltaNet/GDN/Hybrid
+по1.10M, причинность/chunk/cache, короткий GPU pilot. Точный полный составной
+текст NotebookLM сохранён в RPT-002; это один текст, не три разных отчёта.
+Научный аудит дополнен разделом7. Старые записи выше описывают прежние стадии.
+
+Snapshot119c093; source/config/analysis freezeb5a106b; raw resultsf05cf81.
+43 теста PASS, калибровка24.700s, все4 pilot COMPLETE580.570s. По100 шагов,
+51,200 train tokens, одинаковые76 test sequences/304 query answers.
+Correct: Transformer3, Delta1, GDN4, Hybrid0; все0/38 overwritten-key correct.
+Никакого архитектурного преимущества или полезного recall learning не показано.
+CPU checkpoint replay1216/1216 PASS за72.576s; отдельный stdlib agent-review
+подтвердил labels/hashes/counts/budget. Не внешний peer review.
+
+Обнаружено лишнее удержание QKV storage через V view у полного attention:
+12MiB prefill cache при2048 вместо компактных K+V6MiB. Замер сохранён;
+коэффициент memory superiority не заявляется. Frozen source не переписывался.
+Документальная неточность сохранности прежнего audit исправлена отдельной
+CORRECTION_001. Полной серии/новых seeds/push не было.
+
+[RESULT](../experiments/EXP-001/RESULT.md) содержит стоимость/strata/lesions,
+ограничения и оценки будущих запусков. Следующий вопрос: квалификация обучения
+Transformer на свежем простом key-dependent recall, прежде чем усложнять модель.
