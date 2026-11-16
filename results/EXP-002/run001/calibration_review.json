@@ -1,0 +1,15 @@
+{
+  "status": "PASS_WITH_CENSORING",
+  "reviewer": "/root/ca003_reviewer",
+  "mode": "independent read-only agent, stdlib raw recomputation, not external peer review",
+  "checks": [
+    "Nine progress records equal per-arm results and all are COMPLETE",
+    "Nine checkpoint hashes match",
+    "Validation rows equal fixed 128-example corpus and all query counts recomputed",
+    "Frozen rule selects curriculum, index6,256/256; all_complete=false",
+    "values history has800 persisted steps, no result/checkpoint/counts; no final score",
+    "Recovery with separate incident is admissible; no new training or calibration retry",
+    "Final sealed corpus not opened"
+  ],
+  "limitation": "Frozen audit does not audit interrupted arm completion. External exit124 and parent limit365s are recorded by root; exact elapsed and unpersisted steps unknown."
+}

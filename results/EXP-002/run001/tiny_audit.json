@@ -1,0 +1,15 @@
+{
+  "audit": "PASS",
+  "protected_files": 70,
+  "development_examples_checked": 10512,
+  "jobs": {
+    "tiny": {
+      "status": "COMPLETE",
+      "correct": 16,
+      "total": 16,
+      "steps": 20
+    }
+  },
+  "tiny_gate_passed": true,
+  "seconds": 0.3507103960000677
+}

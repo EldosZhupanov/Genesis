@@ -1,0 +1,107 @@
+{
+  "status": "COMPLETE",
+  "config": {
+    "id": "lr_low",
+    "lr": 0.0003,
+    "steps": 1000,
+    "pool_size": 1024,
+    "supervision": 2,
+    "curriculum": false,
+    "length": 32,
+    "keys": 4,
+    "values": 4
+  },
+  "completed_steps": 1000,
+  "parameters": 1101888,
+  "train_seconds_excluding_validation": 31.794968965001317,
+  "train_memory_segments": [
+    {
+      "allocated": 84754944,
+      "reserved": 115343360,
+      "peak_allocated": 103920640,
+      "peak_reserved": 115343360
+    },
+    {
+      "allocated": 84754944,
+      "reserved": 117440512,
+      "peak_allocated": 103920640,
+      "peak_reserved": 117440512
+    },
+    {
+      "allocated": 84754944,
+      "reserved": 117440512,
+      "peak_allocated": 103920640,
+      "peak_reserved": 117440512
+    },
+    {
+      "allocated": 84754944,
+      "reserved": 117440512,
+      "peak_allocated": 103920640,
+      "peak_reserved": 117440512
+    },
+    {
+      "allocated": 84754944,
+      "reserved": 117440512,
+      "peak_allocated": 103920640,
+      "peak_reserved": 117440512
+    }
+  ],
+  "tokens": 512000,
+  "supervised_queries": 32000,
+  "checkpoint_sha256": "48a2d30e03abef7d20bf4ef87d8b77ac66017ee4c308ac688374e684b8aa7219",
+  "metrics": {
+    "groups": {
+      "all": {
+        "correct": 254,
+        "total": 256,
+        "constant_correct": 71,
+        "key_only_correct": 98,
+        "random_expected_correct": 64.0,
+        "sequence_correct": 126,
+        "sequences": 128,
+        "accuracy": 0.9921875,
+        "dictionary_correct": 256
+      },
+      "primary_A2": {
+        "correct": 128,
+        "total": 128,
+        "constant_correct": 34,
+        "key_only_correct": 50,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 64,
+        "sequences": 64,
+        "accuracy": 1.0,
+        "dictionary_correct": 128
+      },
+      "primary_A4": {
+        "correct": 126,
+        "total": 128,
+        "constant_correct": 37,
+        "key_only_correct": 48,
+        "random_expected_correct": 32.0,
+        "sequence_correct": 62,
+        "sequences": 64,
+        "accuracy": 0.984375,
+        "dictionary_correct": 128
+      }
+    },
+    "constant_value": 132,
+    "query_pairs": {
+      "total": 0,
+      "both_correct": 0,
+      "prediction_changed": 0
+    },
+    "pair_rows": []
+  },
+  "evaluation": {
+    "seconds": 0.07463643200026127,
+    "memory": {
+      "allocated": 85889536,
+      "reserved": 117440512,
+      "peak_allocated": 105288192,
+      "peak_reserved": 117440512
+    }
+  },
+  "tiny_gate_passed": false,
+  "wall_seconds": 32.42007408099926
+}

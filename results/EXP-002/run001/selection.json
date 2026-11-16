@@ -1,0 +1,18 @@
+{
+  "config": {
+    "id": "curriculum",
+    "lr": 0.001,
+    "steps": 1000,
+    "pool_size": 1024,
+    "supervision": 2,
+    "curriculum": true,
+    "length": 32,
+    "keys": 4,
+    "values": 4
+  },
+  "candidate_index": 6,
+  "metric": "calibration validation query accuracy; earliest-ID tie break",
+  "calibration_records": 9,
+  "all_complete": false,
+  "validation_accuracy": 1.0
+}

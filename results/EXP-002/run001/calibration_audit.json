@@ -1,0 +1,70 @@
+{
+  "audit": "PASS",
+  "protected_files": 70,
+  "development_examples_checked": 10512,
+  "jobs": {
+    "tiny": {
+      "status": "COMPLETE",
+      "correct": 16,
+      "total": 16,
+      "steps": 20
+    },
+    "base": {
+      "status": "COMPLETE",
+      "correct": 226,
+      "total": 256,
+      "steps": 1000
+    },
+    "curriculum": {
+      "status": "COMPLETE",
+      "correct": 256,
+      "total": 256,
+      "steps": 1000
+    },
+    "density": {
+      "status": "COMPLETE",
+      "correct": 207,
+      "total": 256,
+      "steps": 1000
+    },
+    "keys": {
+      "status": "COMPLETE",
+      "correct": 131,
+      "total": 256,
+      "steps": 1000
+    },
+    "length": {
+      "status": "COMPLETE",
+      "correct": 192,
+      "total": 256,
+      "steps": 1000
+    },
+    "lr_high": {
+      "status": "COMPLETE",
+      "correct": 160,
+      "total": 256,
+      "steps": 1000
+    },
+    "lr_low": {
+      "status": "COMPLETE",
+      "correct": 254,
+      "total": 256,
+      "steps": 1000
+    },
+    "pool": {
+      "status": "COMPLETE",
+      "correct": 173,
+      "total": 256,
+      "steps": 1000
+    },
+    "steps": {
+      "status": "COMPLETE",
+      "correct": 226,
+      "total": 256,
+      "steps": 2000
+    }
+  },
+  "tiny_gate_passed": true,
+  "selection": "VERIFIED",
+  "seconds": 0.8188296320004156
+}

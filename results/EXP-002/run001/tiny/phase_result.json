@@ -1,0 +1,120 @@
+{
+  "status": "COMPLETE",
+  "config": {
+    "lr": 0.001,
+    "steps": 600,
+    "supervision": 1,
+    "curriculum": false
+  },
+  "completed_steps": 20,
+  "parameters": 1101888,
+  "train_seconds_excluding_validation": 1.8876874449997558,
+  "train_memory_segments": [
+    {
+      "allocated": 84754944,
+      "reserved": 115343360,
+      "peak_allocated": 103920640,
+      "peak_reserved": 115343360
+    }
+  ],
+  "tokens": 10240,
+  "supervised_queries": 320,
+  "checkpoint_sha256": "862c8e4662ed2088de34264381f5838aa481fa3e6ef67cca130118f83ad85836",
+  "metrics": {
+    "groups": {
+      "all": {
+        "correct": 16,
+        "total": 16,
+        "constant_correct": 4,
+        "key_only_correct": 4,
+        "random_expected_correct": 4.0,
+        "sequence_correct": 16,
+        "sequences": 16,
+        "accuracy": 1.0,
+        "dictionary_correct": 16
+      },
+      "tiny": {
+        "correct": 8,
+        "total": 8,
+        "constant_correct": 2,
+        "key_only_correct": 2,
+        "random_expected_correct": 2.0,
+        "sequence_correct": 8,
+        "sequences": 8,
+        "accuracy": 1.0,
+        "dictionary_correct": 8
+      },
+      "query": {
+        "correct": 8,
+        "total": 8,
+        "constant_correct": 2,
+        "key_only_correct": 2,
+        "random_expected_correct": 2.0,
+        "sequence_correct": 8,
+        "sequences": 8,
+        "accuracy": 1.0,
+        "dictionary_correct": 8
+      }
+    },
+    "constant_value": 131,
+    "query_pairs": {
+      "total": 8,
+      "both_correct": 8,
+      "prediction_changed": 8
+    },
+    "pair_rows": [
+      {
+        "parent_hash": "16b49ef01e9852ea0edbb13e93010b331736144ad162194707a15cc96c2cceca",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "212e3914e858202644add49d7d9027ead6ec5a317a50e4fbe40f9c70c49c07f3",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "a2531697eb4d6d8d7345c53cc9a32473aad3a22bcbf46b00a9d943972cae4b99",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "f8cd68b94fa0d432c24e8db18cb7bc5f01e9c50fb596ad777934cc870179e8b4",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "ac2adcb18d7163f18eb5a9081db13b64ab3611b98a40793cf7047ddf2b3ba208",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "c357b55620bf570bddde980408ae76826fda931ead4e82a8a5853656b971cdb8",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "de5970f41988b75bee050071844bfb5e3411d1995d2e0697fb04c1d8c5d4675d",
+        "both_correct": true,
+        "prediction_changed": true
+      },
+      {
+        "parent_hash": "1f4fe2b5bc4fd5c843b4a6a837366637bd9c765f36fa3f75ba05923c3a9ac8c3",
+        "both_correct": true,
+        "prediction_changed": true
+      }
+    ]
+  },
+  "evaluation": {
+    "seconds": 0.01551061300051515,
+    "memory": {
+      "allocated": 85322240,
+      "reserved": 115343360,
+      "peak_allocated": 94458368,
+      "peak_reserved": 115343360
+    }
+  },
+  "tiny_gate_passed": true,
+  "wall_seconds": 2.035660392999489,
+  "controls_status": "COMPLETE"
+}

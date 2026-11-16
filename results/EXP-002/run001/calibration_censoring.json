@@ -1,0 +1,23 @@
+{
+  "status": "EXTERNALLY_CENSORED",
+  "recorded_utc": "2026-11-16T19:16:42.961155+00:00",
+  "phase": "calibrate",
+  "tool_session": 98120,
+  "parent_exit_code": 124,
+  "parent_timeout_seconds": 365,
+  "parent_kill_grace_seconds": 5,
+  "internal_budget_seconds": 360,
+  "terminal_command": "timeout --kill-after=5 365 .venv/bin/python experiments/EXP-002/run.py --phase calibrate --out results/EXP-002/run001 --device cuda",
+  "completed_arms": 9,
+  "incomplete_arm": "values",
+  "last_persisted_step": 800,
+  "last_persisted_step_is_lower_bound": true,
+  "checkpoint_available": false,
+  "exact_executed_steps": null,
+  "exact_elapsed_wall_seconds": null,
+  "history_sha256": "3020d02af06adc7a2b2eeac91e6fa655de678e424ed97068412c46f8d34f0402",
+  "progress_sha256": "5b5cb0c409c3350976d5702a0bab302bfbe54571ef6dbfcfb63a615e778e8c85",
+  "selection_sha256": "14f6823bb6a9f81be4a7d9ab5eeb815364224cbfbb94943e746709c96e893272",
+  "selection_recovery": "Same frozen rule applied to persisted COMPLETE records only; no training/evaluation, retuning, or extension. Values arm not assigned final accuracy; no change to original metadata/progress/history.",
+  "limitation": "Original calibrate metadata has no completion status because the process was terminated. The frozen auditor covers nine completed arms, not the interrupted arm. Additional independent review must cover censoring."
+}
