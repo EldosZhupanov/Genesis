@@ -1,0 +1,35 @@
+{
+  "reviewer": "/root/ca003_reviewer",
+  "mode": "separate read-only agent context; stdlib only; no model imports, training or GPU",
+  "verdict": "PASS_FOR_INTEGRITY_NO_ARCHITECTURE_QUALITY_CONCLUSION",
+  "evaluated_commit": "b5a106be66b6c49482d5fafe8fbb2ef810fdb3e6",
+  "checks": {
+    "independent_grammar_labels_distances_overwrites_hashes": "400 train +4 validation +76 test examples checked",
+    "split_content_overlap": 0,
+    "query_keys": "4 distinct per example; no answer tokens in query suffix",
+    "valid_task_cells": 38,
+    "infeasible_task_cells": 2,
+    "completed_steps_per_family": 100,
+    "training_tokens_per_family": 51200,
+    "supervised_training_queries_per_family": 1600,
+    "test_queries_per_family": 304,
+    "correct": {
+      "transformer": 3,
+      "delta": 1,
+      "gated_delta": 4,
+      "hybrid": 0
+    },
+    "exact_sequence_matches_per_family": "0/76",
+    "source_hashes": 13,
+    "source_checkpoint_config_integrity": "PASS",
+    "sources_match_frozen_git_blobs": "PASS",
+    "pilot_wall_seconds": 580.5704347640003,
+    "pilot_budget_seconds": 720
+  },
+  "limitations": [
+    "Repository-recorded agent review, not external peer review",
+    "Single seed and no useful recall learning; no architecture ranking",
+    "Transformer prefill cache retains QKV backing storage via V view: measured12MiB at T2048, compact K+V floor6MiB is not a measured optimized baseline",
+    "Prior scientific audit has additive section7; see CORRECTION_001.md"
+  ]
+}

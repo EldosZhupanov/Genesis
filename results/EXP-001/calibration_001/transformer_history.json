@@ -1,0 +1,34 @@
+[
+  {
+    "step": 1,
+    "loss": 5.670367240905762,
+    "gradient_norm_before_clip": 3.7025954723358154,
+    "query_accuracy": 0.0,
+    "hybrid": {}
+  },
+  {
+    "step": 2,
+    "loss": 5.601881980895996,
+    "gradient_norm_before_clip": 3.685441255569458,
+    "query_accuracy": 0.0,
+    "hybrid": {},
+    "validation": {
+      "seconds": 0.054909888000111096,
+      "loss": 5.911015033721924,
+      "memory_before": {
+        "allocated": 84754944,
+        "reserved": 115343360,
+        "peak_allocated": 84754944,
+        "peak_reserved": 115343360
+      },
+      "memory": {
+        "allocated": 84756992,
+        "reserved": 115343360,
+        "peak_allocated": 87181824,
+        "peak_reserved": 115343360
+      },
+      "examples": 2,
+      "accuracy": 0.0
+    }
+  }
+]

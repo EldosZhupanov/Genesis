@@ -1,0 +1,132 @@
+{
+  "git_commit": "b5a106be66b6c49482d5fafe8fbb2ef810fdb3e6",
+  "tracked_dirty": false,
+  "sources_match_git_commit": true,
+  "config_sha256_canonical": "11219877d215fe9f48ed021c5771546b53b74db8cdcd6aa8bdb7bf0d68e19b53",
+  "config": {
+    "experiment_id": "EXP-001-MQAR-PILOT-001",
+    "scope": "SINGLE_SEED_TECHNICAL_PILOT",
+    "task": {
+      "keys": 128,
+      "values": 128,
+      "noise": 16,
+      "queries": 4
+    },
+    "families": [
+      "transformer",
+      "delta",
+      "gated_delta",
+      "hybrid"
+    ],
+    "target_parameters": 1100000,
+    "width": 192,
+    "layers": 2,
+    "heads": 4,
+    "window": 32,
+    "steps": 100,
+    "batch_size": 4,
+    "train_length": 128,
+    "train_associations": [
+      8,
+      16
+    ],
+    "seed": 42,
+    "data_seed": 120001,
+    "validation_examples": 4,
+    "validation_every": 25,
+    "eval_lengths": [
+      128,
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "eval_associations": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "eval_examples_per_cell": 2,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "clip_grad_norm": 1.0,
+    "perf_lengths": [
+      128,
+      512,
+      2048
+    ],
+    "perf_repeats": 3,
+    "decode_tokens": 8,
+    "lesion_lengths": [
+      128,
+      512
+    ],
+    "wall_budget_seconds": 720,
+    "cpu_threads": 2,
+    "allocation_limit_bytes": 5368709120,
+    "require_source_freeze": true
+  },
+  "python": "3.12.13",
+  "pytorch": "2.13.0+cu130",
+  "cuda_runtime": "13.0",
+  "device": "cuda",
+  "cpu": "",
+  "threads": 2,
+  "source_sha256": {
+    "src/genesis/__init__.py": "1994482f711e2a3ea689c372c139d9452ffabcff31626072331d06987e43b1bd",
+    "src/genesis/data_mqar.py": "0ae5177a7426eb6176d6f6f1518e18a58ef6a481c5aeccdd32bccdbe9d7985b3",
+    "src/genesis/delta_memory.py": "21b6581124024a123ef0654dca5febce2e2e936205c0aa5287eca48698d1fdbc",
+    "src/genesis/exp001_models.py": "12e3a6efca806ccab83ca93d02288cd586d15e6393e56318ff3dc6a4b058dc35",
+    "src/genesis/experiment_metrics.py": "90411cc6e3bef852a29ef1768e7ce1aad62d3dc61cddfa9b03af4ff61e0019ff",
+    "src/genesis/gated_delta.py": "9a66f915966d359d7fe2be3137db3357a6f593eb65c440e934340d82649a518a",
+    "src/genesis/hybrid.py": "3ed278d6e807a1099f50c2c83c05aa333f6030a080e95847d01a07dac89de3b3",
+    "src/genesis/memory_experiment.py": "464b68e8dafd3689bd99bbac305c6887bff255fa4ed2e7cb99d87afa6412c3f6",
+    "src/genesis/memory_models.py": "fb7d1ff503e6cfc08565d944932e3e52049f8e7721d8ca9a9f4ceb7c64d657df",
+    "src/genesis/transformer.py": "fe31d4fbe058f2e717e67627ca49d9f3d49e757e5ca4cbd3f71f32806d4c6bef",
+    "experiments/EXP-001/evaluate.py": "5fce671b48e06aebc1895a58b2778bd410b933715a912b64ac16a52b863b3666",
+    "experiments/EXP-001/run.py": "afc925f64ea9437a4a51a654417c67352d9bdcb327a5479d95b4c8baf4a85e2f",
+    "experiments/EXP-001/test_exp001_minimal.py": "2b4c43edee77ddca2b81011e2b61f73cd63f0880fdd7a57dbf5d576015f9edb6"
+  },
+  "deterministic_algorithms": true,
+  "tf32": false,
+  "scope": "Single-seed pipeline pilot; no architecture superiority or seed variance inference",
+  "preflight": {
+    "stage": "PRE_RUN",
+    "recorded_utc": "2026-11-16T18:14:51.565668+00:00",
+    "tests": {
+      "command": ".venv/bin/python -m pytest -q",
+      "result": "43 passed in 39.12s",
+      "scope": "GL0 18 + legacy EXP-001 9 + new canonical memory bench 16 including CPU/CUDA invariants"
+    },
+    "git_diff_check": "PASS",
+    "local_document_links": "PASS",
+    "report_bytes": 50699,
+    "report_sha256": "b82a347c266f978c3a00073ec2218ef64e78ff78b7ca2e68c75aaa44d8d05eb4",
+    "independent_agent_review": {
+      "agent": "/root/ca003_reviewer",
+      "mode": "read-only; no training or GPU",
+      "verdict": "PASS; no blocking correctness issue",
+      "scope": [
+        "formulas and causality",
+        "independent label parsing and no answer input",
+        "parameter budget and 38 feasible cells",
+        "smoke cost probes separate from pilot test",
+        "bounded resource contract"
+      ],
+      "limitations": [
+        "Repository-recorded agent review, not external replication",
+        "Cost probes do not guarantee full pilot fits; retain any timeout",
+        "Source commit required before execution"
+      ]
+    },
+    "old_artifacts": "Preserved; pre-change snapshot119c093 and external backup recorded in BUILDER_INTAKE.md"
+  },
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "vram_bytes": 6438780928,
+  "free_total_vram": [
+    5318377472,
+    6438780928
+  ],
+  "driver": "591.62"
+}

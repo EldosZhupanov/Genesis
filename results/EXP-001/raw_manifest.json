@@ -1,0 +1,166 @@
+{
+  "evaluated_commit": "b5a106be66b6c49482d5fafe8fbb2ef810fdb3e6",
+  "scope": "Raw calibration/pilot/checkpoint/audit outputs; no external data",
+  "files": {
+    "results/EXP-001/calibration_001/delta.pt": {
+      "bytes": 4398308,
+      "sha256": "9e866139c2fa0b49b20269c1ae3fcddde08cc8d7bfd7b8b6fea1c6d3b0f94bce"
+    },
+    "results/EXP-001/calibration_001/delta_history.json": {
+      "bytes": 772,
+      "sha256": "2bc66d6a476205cbc59f3e3c4dd13bef833e2e28dfab77ec31581fd4399aac30"
+    },
+    "results/EXP-001/calibration_001/development_data.json": {
+      "bytes": 25567,
+      "sha256": "98e1a1c7651ced318caeb87ba5c95c88164c7120fd6e779a14b1c06eec1a170d"
+    },
+    "results/EXP-001/calibration_001/gated_delta.pt": {
+      "bytes": 4405970,
+      "sha256": "b981bf2ebaf01d589e29c1c6596fcbc31574bd10b417e0e7644e0ffa26e1413d"
+    },
+    "results/EXP-001/calibration_001/gated_delta_history.json": {
+      "bytes": 773,
+      "sha256": "bf852bf925554307598d0948756d04a31f6b1e79c1c0ee2791138ca372e2f9a9"
+    },
+    "results/EXP-001/calibration_001/hybrid.pt": {
+      "bytes": 4408737,
+      "sha256": "49bfacab14d3697c72abd3ec5af23eada788beb900769e897faa57bc4ac7c57c"
+    },
+    "results/EXP-001/calibration_001/hybrid_history.json": {
+      "bytes": 1528,
+      "sha256": "d7f201c8f66c587a7609175d2dc736a96aa514d2590640573662d76b73987d4a"
+    },
+    "results/EXP-001/calibration_001/metadata.json": {
+      "bytes": 4537,
+      "sha256": "b7238cbd8564d4e4df8ed9f2aae78bcea91a0b996ff3d6e587835fd50d9273b2"
+    },
+    "results/EXP-001/calibration_001/model_configs.json": {
+      "bytes": 863,
+      "sha256": "5675109a46b04d0b89e1fcdc7a626db8a8ac1c0dd734443b339fa69069da130e"
+    },
+    "results/EXP-001/calibration_001/progress.json": {
+      "bytes": 5735,
+      "sha256": "c8485cdc31b199f35e1d7ccdd61db7ab5ed6fa724c2a9661c15f965aa137780a"
+    },
+    "results/EXP-001/calibration_001/result.json": {
+      "bytes": 6336,
+      "sha256": "a336c012f09d569762884817ef069ceb397f57f4901e0b64b561c7eb5a9949b9"
+    },
+    "results/EXP-001/calibration_001/transformer.pt": {
+      "bytes": 4414090,
+      "sha256": "b7f1bedbe2ae2fe80e94fe59829e166ce2dfdd1546565e68af967242834a345e"
+    },
+    "results/EXP-001/calibration_001/transformer_history.json": {
+      "bytes": 775,
+      "sha256": "0c88ad3068929a29ddaa1fc07dff6285326c7d7ee8793263438286a5c6ccd452"
+    },
+    "results/EXP-001/calibration_001.stdout.log": {
+      "bytes": 59,
+      "sha256": "684c2c51bbe1ce63db76cf6ab759f28b383ec1e0ad5f3ced5af8715638e4c2d7"
+    },
+    "results/EXP-001/independent_review.json": {
+      "bytes": 1492,
+      "sha256": "74fcc65afcd7ff262c2553498bc03d3149f51c260931cc66b8901dd94d4bafa2"
+    },
+    "results/EXP-001/pilot_001/corpus.json": {
+      "bytes": 1913209,
+      "sha256": "a02105724a3ff775027634e060c34cf2f4dc9d16c74176ac7ee65062439266fc"
+    },
+    "results/EXP-001/pilot_001/cpu_replay_audit.json": {
+      "bytes": 28137,
+      "sha256": "b5cfb2e014aed471a221184b06d26361616af9a2b6ebdd2e07b85a5713d845ef"
+    },
+    "results/EXP-001/pilot_001/cpu_replay_audit.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/EXP-001/pilot_001/delta.pt": {
+      "bytes": 4398308,
+      "sha256": "fedf175af7498219e67f2a47e900c349b3676787185ee9fe7c8c63c119b59562"
+    },
+    "results/EXP-001/pilot_001/delta_history.json": {
+      "bytes": 17124,
+      "sha256": "35c7ce49540ce1eac7e4721e1cb85f45a7560c718d14a9236a54124e99b52ef9"
+    },
+    "results/EXP-001/pilot_001/delta_predictions.json": {
+      "bytes": 892663,
+      "sha256": "9fb8307fdc7175ef5a4b28a0d3ca8163690f8d3ddbb95a7859cb8d8a9c0fce2e"
+    },
+    "results/EXP-001/pilot_001/development_data.json": {
+      "bytes": 1030425,
+      "sha256": "a4980525f07bf5822b5e017f274aa36b94cc8779e62ab606b94e44726dd99864"
+    },
+    "results/EXP-001/pilot_001/gated_delta.pt": {
+      "bytes": 4405970,
+      "sha256": "48caf6956dc8af082268bc643c1b52b455a15d8e4677b096500571b6c280ad5a"
+    },
+    "results/EXP-001/pilot_001/gated_delta_history.json": {
+      "bytes": 17110,
+      "sha256": "0c173ea94b25671b597d870bd155d3ae1475ba27b2e2189ddc57d7ea4a8f2846"
+    },
+    "results/EXP-001/pilot_001/gated_delta_predictions.json": {
+      "bytes": 892663,
+      "sha256": "41e5e4c24855b11b6d87f542a7f0fa70ed2f49f76bb523d4c9525aaae8df47fe"
+    },
+    "results/EXP-001/pilot_001/hybrid.pt": {
+      "bytes": 4408737,
+      "sha256": "b66562eee58678aa75ed1e51dfddc57e8895b10e7839ad7b6582507a07289bcf"
+    },
+    "results/EXP-001/pilot_001/hybrid_history.json": {
+      "bytes": 42714,
+      "sha256": "69552b784697453128b681d178a6ed71502d32a0b3907ae2b7ad7dd413d564df"
+    },
+    "results/EXP-001/pilot_001/hybrid_lesion_attention_only.json": {
+      "bytes": 43532,
+      "sha256": "c0a57d1019c4123eb6884a14722e367d1c248ad86a693fe78adf9b84e843474b"
+    },
+    "results/EXP-001/pilot_001/hybrid_lesion_fixed_half.json": {
+      "bytes": 43535,
+      "sha256": "fa846e823bd15a677f4f301d30e996ffcc277583ea95617a1e91e6d9a574ebe2"
+    },
+    "results/EXP-001/pilot_001/hybrid_lesion_memory_only.json": {
+      "bytes": 43529,
+      "sha256": "d3a7258710ddec9c6b3ce02de3689f795d561890a5166be2fe905ff32eb38161"
+    },
+    "results/EXP-001/pilot_001/hybrid_lesion_no_delta_rule.json": {
+      "bytes": 43534,
+      "sha256": "ef9f02201f73e118f49e44efe44d8461bb6ddfc7216f69c627abb378fae7c16b"
+    },
+    "results/EXP-001/pilot_001/hybrid_predictions.json": {
+      "bytes": 912113,
+      "sha256": "c3795704cec490e3ce4b255c7bb134f72ad65c1a752e1a6fc8f112b910c8c768"
+    },
+    "results/EXP-001/pilot_001/metadata.json": {
+      "bytes": 4489,
+      "sha256": "d497964156346a30b3d629aacec91f06b0a0837937d06d260bcdf212e0b26ae7"
+    },
+    "results/EXP-001/pilot_001/model_configs.json": {
+      "bytes": 863,
+      "sha256": "5675109a46b04d0b89e1fcdc7a626db8a8ac1c0dd734443b339fa69069da130e"
+    },
+    "results/EXP-001/pilot_001/progress.json": {
+      "bytes": 86949,
+      "sha256": "a8dc7576febf1ff165b0e9806e54bff3f37f2df15e950728c594843a6587f95e"
+    },
+    "results/EXP-001/pilot_001/result.json": {
+      "bytes": 93578,
+      "sha256": "d72cad42f286d02dd844e824a33c9a5fec1eb5ff48135d31e8e413e0fcc5a5c3"
+    },
+    "results/EXP-001/pilot_001/transformer.pt": {
+      "bytes": 4414090,
+      "sha256": "21e2abab0f248731fd6b65311967657d8baf31a3b602c98efc19091e1e9de8ea"
+    },
+    "results/EXP-001/pilot_001/transformer_history.json": {
+      "bytes": 17137,
+      "sha256": "accba1f7cb802f8cfdf55850f2c2e8b1e5682d9e78884bb2f08dcb224b94e2c2"
+    },
+    "results/EXP-001/pilot_001/transformer_predictions.json": {
+      "bytes": 892819,
+      "sha256": "4e55ab8916bc348ff79411151bf240200e89b717f0903053f73a01578ddd440d"
+    },
+    "results/EXP-001/pilot_001.stdout.log": {
+      "bytes": 58,
+      "sha256": "298a2f0a1b793f02f69b47644b1deb7b89e13e0e8db0d0e8d96c1aba10a63c7b"
+    }
+  }
+}

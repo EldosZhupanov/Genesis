@@ -1,0 +1,210 @@
+{
+  "transformer": {
+    "status": "CALIBRATION_COMPLETE",
+    "parameters": 1101888,
+    "seed": 7,
+    "setup_seconds": 0.0400482210006885,
+    "train_memory_before": {
+      "allocated": 4409344,
+      "reserved": 6291456,
+      "peak_allocated": 4409344,
+      "peak_reserved": 6291456
+    },
+    "completed_steps": 2,
+    "train_segments": [
+      {
+        "seconds": 1.5360824629988201,
+        "memory": {
+          "allocated": 84754944,
+          "reserved": 115343360,
+          "peak_allocated": 103994368,
+          "peak_reserved": 115343360
+        }
+      }
+    ],
+    "train_seconds_excluding_validation": 1.5360824629988201,
+    "train_tokens": 1024,
+    "supervised_queries": 32,
+    "train_tokens_per_second": 666.6308773559551,
+    "checkpoint_sha256": "b7f1bedbe2ae2fe80e94fe59829e166ce2dfdd1546565e68af967242834a345e",
+    "training_phase_wall_seconds": 1.6767210060006619,
+    "eval_cost_probes": [
+      {
+        "length": 128,
+        "seconds": 0.01558151000062935,
+        "memory": {
+          "allocated": 84756992,
+          "reserved": 115343360,
+          "peak_allocated": 87181824,
+          "peak_reserved": 115343360
+        }
+      },
+      {
+        "length": 2048,
+        "seconds": 0.01988708400131145,
+        "memory": {
+          "allocated": 84787712,
+          "reserved": 136314880,
+          "peak_allocated": 125157888,
+          "peak_reserved": 136314880
+        }
+      }
+    ]
+  },
+  "delta": {
+    "status": "CALIBRATION_COMPLETE",
+    "parameters": 1097672,
+    "seed": 7,
+    "setup_seconds": 0.017139513000074658,
+    "train_memory_before": {
+      "allocated": 71511552,
+      "reserved": 73400320,
+      "peak_allocated": 71511552,
+      "peak_reserved": 73400320
+    },
+    "completed_steps": 2,
+    "train_segments": [
+      {
+        "seconds": 2.6477709880000475,
+        "memory": {
+          "allocated": 84693504,
+          "reserved": 157286400,
+          "peak_allocated": 150108160,
+          "peak_reserved": 157286400
+        }
+      }
+    ],
+    "train_seconds_excluding_validation": 2.6477709880000475,
+    "train_tokens": 1024,
+    "supervised_queries": 32,
+    "train_tokens_per_second": 386.7403958427169,
+    "checkpoint_sha256": "9e866139c2fa0b49b20269c1ae3fcddde08cc8d7bfd7b8b6fea1c6d3b0f94bce",
+    "training_phase_wall_seconds": 3.043733530001191,
+    "eval_cost_probes": [
+      {
+        "length": 128,
+        "seconds": 0.13974631000019144,
+        "memory": {
+          "allocated": 84695552,
+          "reserved": 157286400,
+          "peak_allocated": 86491136,
+          "peak_reserved": 157286400
+        }
+      },
+      {
+        "length": 2048,
+        "seconds": 2.7050762839990057,
+        "memory": {
+          "allocated": 84726272,
+          "reserved": 178257920,
+          "peak_allocated": 112662016,
+          "peak_reserved": 178257920
+        }
+      }
+    ]
+  },
+  "gated_delta": {
+    "status": "CALIBRATION_COMPLETE",
+    "parameters": 1099216,
+    "seed": 7,
+    "setup_seconds": 0.015862584001297364,
+    "train_memory_before": {
+      "allocated": 71517696,
+      "reserved": 73400320,
+      "peak_allocated": 71517696,
+      "peak_reserved": 73400320
+    },
+    "completed_steps": 2,
+    "train_segments": [
+      {
+        "seconds": 2.1243452259986952,
+        "memory": {
+          "allocated": 84718080,
+          "reserved": 195035136,
+          "peak_allocated": 187891712,
+          "peak_reserved": 195035136
+        }
+      }
+    ],
+    "train_seconds_excluding_validation": 2.1243452259986952,
+    "train_tokens": 1024,
+    "supervised_queries": 32,
+    "train_tokens_per_second": 482.030880606328,
+    "checkpoint_sha256": "b981bf2ebaf01d589e29c1c6596fcbc31574bd10b417e0e7644e0ffa26e1413d",
+    "training_phase_wall_seconds": 2.524529934999009,
+    "eval_cost_probes": [
+      {
+        "length": 128,
+        "seconds": 0.176589802998933,
+        "memory": {
+          "allocated": 84720128,
+          "reserved": 195035136,
+          "peak_allocated": 86519808,
+          "peak_reserved": 195035136
+        }
+      },
+      {
+        "length": 2048,
+        "seconds": 2.485911355999633,
+        "memory": {
+          "allocated": 84750848,
+          "reserved": 216006656,
+          "peak_allocated": 112752128,
+          "peak_reserved": 216006656
+        }
+      }
+    ]
+  },
+  "hybrid": {
+    "status": "CALIBRATION_COMPLETE",
+    "parameters": 1099600,
+    "seed": 7,
+    "setup_seconds": 0.020024596000439487,
+    "train_memory_before": {
+      "allocated": 71519744,
+      "reserved": 73400320,
+      "peak_allocated": 71519744,
+      "peak_reserved": 73400320
+    },
+    "completed_steps": 2,
+    "train_segments": [
+      {
+        "seconds": 2.02507749400138,
+        "memory": {
+          "allocated": 84728320,
+          "reserved": 205520896,
+          "peak_allocated": 191169536,
+          "peak_reserved": 205520896
+        }
+      }
+    ],
+    "train_seconds_excluding_validation": 2.02507749400138,
+    "train_tokens": 1024,
+    "supervised_queries": 32,
+    "train_tokens_per_second": 505.6596614367896,
+    "checkpoint_sha256": "49bfacab14d3697c72abd3ec5af23eada788beb900769e897faa57bc4ac7c57c",
+    "training_phase_wall_seconds": 2.431599075000122,
+    "eval_cost_probes": [
+      {
+        "length": 128,
+        "seconds": 0.1763216069994087,
+        "memory": {
+          "allocated": 84732928,
+          "reserved": 205520896,
+          "peak_allocated": 86727168,
+          "peak_reserved": 205520896
+        }
+      },
+      {
+        "length": 2048,
+        "seconds": 2.3130217580001045,
+        "memory": {
+          "allocated": 84763648,
+          "reserved": 260046848,
+          "peak_allocated": 151994880,
+          "peak_reserved": 260046848
+        }
+      }
+    ]
+  }
+}

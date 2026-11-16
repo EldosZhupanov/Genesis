@@ -1,0 +1,46 @@
+{
+  "configs": {
+    "transformer": {
+      "family": "transformer",
+      "vocab_size": 275,
+      "width": 192,
+      "layers": 2,
+      "heads": 4,
+      "ffn_hidden": 608,
+      "window": 32
+    },
+    "delta": {
+      "family": "delta",
+      "vocab_size": 275,
+      "width": 192,
+      "layers": 2,
+      "heads": 4,
+      "ffn_hidden": 536,
+      "window": 32
+    },
+    "gated_delta": {
+      "family": "gated_delta",
+      "vocab_size": 275,
+      "width": 192,
+      "layers": 2,
+      "heads": 4,
+      "ffn_hidden": 536,
+      "window": 32
+    },
+    "hybrid": {
+      "family": "hybrid",
+      "vocab_size": 275,
+      "width": 192,
+      "layers": 2,
+      "heads": 4,
+      "ffn_hidden": 152,
+      "window": 32
+    }
+  },
+  "parameters": {
+    "transformer": 1101888,
+    "delta": 1097672,
+    "gated_delta": 1099216,
+    "hybrid": 1099600
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "step": 1,
+    "loss": 5.805281639099121,
+    "gradient_norm_before_clip": 3.7418413162231445,
+    "query_accuracy": 0.0,
+    "hybrid": {
+      "memory_gate_mean": 0.49946242570877075,
+      "weighted_attention_norm": 0.058953069150447845,
+      "weighted_memory_norm": 0.09042209386825562,
+      "memory_gate_below_0_1": 0.0,
+      "memory_gate_above_0_9": 0.0
+    },
+    "attention_gradient_norm": 0.09047678112983704,
+    "memory_gradient_norm": 0.28600019216537476,
+    "fuse_gradient_norm": 0.009970476850867271
+  },
+  {
+    "step": 2,
+    "loss": 5.839112281799316,
+    "gradient_norm_before_clip": 3.717182159423828,
+    "query_accuracy": 0.0,
+    "hybrid": {
+      "memory_gate_mean": 0.4990786015987396,
+      "weighted_attention_norm": 0.06011684983968735,
+      "weighted_memory_norm": 0.09088785201311111,
+      "memory_gate_below_0_1": 0.0,
+      "memory_gate_above_0_9": 0.0
+    },
+    "attention_gradient_norm": 0.09637365490198135,
+    "memory_gradient_norm": 0.26693323254585266,
+    "fuse_gradient_norm": 0.008375724777579308,
+    "validation": {
+      "seconds": 0.3256113389998063,
+      "loss": 5.3697638511657715,
+      "memory_before": {
+        "allocated": 84728320,
+        "reserved": 205520896,
+        "peak_allocated": 84728320,
+        "peak_reserved": 205520896
+      },
+      "memory": {
+        "allocated": 84732928,
+        "reserved": 205520896,
+        "peak_allocated": 86729728,
+        "peak_reserved": 205520896
+      },
+      "examples": 2,
+      "accuracy": 0.0
+    }
+  }
+]

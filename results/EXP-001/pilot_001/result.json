@@ -1,0 +1,3231 @@
+{
+  "records": {
+    "transformer": {
+      "status": "COMPLETE",
+      "parameters": 1101888,
+      "seed": 42,
+      "setup_seconds": 0.04400710699883348,
+      "train_memory_before": {
+        "allocated": 4409344,
+        "reserved": 6291456,
+        "peak_allocated": 4409344,
+        "peak_reserved": 6291456
+      },
+      "completed_steps": 100,
+      "train_segments": [
+        {
+          "seconds": 2.1988003549995483,
+          "memory": {
+            "allocated": 84754944,
+            "reserved": 115343360,
+            "peak_allocated": 103994368,
+            "peak_reserved": 115343360
+          }
+        },
+        {
+          "seconds": 0.8893904349988588,
+          "memory": {
+            "allocated": 84754944,
+            "reserved": 115343360,
+            "peak_allocated": 103994368,
+            "peak_reserved": 115343360
+          }
+        },
+        {
+          "seconds": 0.6316134579992649,
+          "memory": {
+            "allocated": 84754944,
+            "reserved": 115343360,
+            "peak_allocated": 103994368,
+            "peak_reserved": 115343360
+          }
+        },
+        {
+          "seconds": 0.6226473210008407,
+          "memory": {
+            "allocated": 84754944,
+            "reserved": 115343360,
+            "peak_allocated": 103994368,
+            "peak_reserved": 115343360
+          }
+        }
+      ],
+      "train_seconds_excluding_validation": 4.342451568998513,
+      "train_tokens": 51200,
+      "supervised_queries": 1600,
+      "train_tokens_per_second": 11790.574790868217,
+      "checkpoint_sha256": "21e2abab0f248731fd6b65311967657d8baf31a3b602c98efc19091e1e9de8ea",
+      "training_phase_wall_seconds": 4.629603948000295,
+      "evaluation": {
+        "seconds": 0.8841841449993808,
+        "loss": 5.013741901046352,
+        "memory_before": {
+          "allocated": 71528960,
+          "reserved": 205520896,
+          "peak_allocated": 71528960,
+          "peak_reserved": 205520896
+        },
+        "memory": {
+          "allocated": 71561728,
+          "reserved": 226492416,
+          "peak_allocated": 111931904,
+          "peak_reserved": 226492416
+        },
+        "examples": 76
+      },
+      "metrics": {
+        "groups": {
+          "all": {
+            "correct": 3,
+            "total": 304,
+            "accuracy": 0.009868421052631578
+          },
+          "associations:16": {
+            "correct": 1,
+            "total": 80,
+            "accuracy": 0.0125
+          },
+          "associations:32": {
+            "correct": 2,
+            "total": 80,
+            "accuracy": 0.025
+          },
+          "associations:64": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "associations:8": {
+            "correct": 0,
+            "total": 80,
+            "accuracy": 0.0
+          },
+          "cell:1024:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:16:overwrite": {
+            "correct": 1,
+            "total": 8,
+            "accuracy": 0.125
+          },
+          "cell:128:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:32:overwrite": {
+            "correct": 1,
+            "total": 8,
+            "accuracy": 0.125
+          },
+          "cell:128:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:32:overwrite": {
+            "correct": 1,
+            "total": 8,
+            "accuracy": 0.125
+          },
+          "cell:256:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "distance:128-511": {
+            "correct": 1,
+            "total": 122,
+            "accuracy": 0.00819672131147541
+          },
+          "distance:512-1023": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "distance:<128": {
+            "correct": 2,
+            "total": 54,
+            "accuracy": 0.037037037037037035
+          },
+          "distance:>=1024": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:1024": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:128": {
+            "correct": 2,
+            "total": 48,
+            "accuracy": 0.041666666666666664
+          },
+          "length:2048": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:256": {
+            "correct": 1,
+            "total": 64,
+            "accuracy": 0.015625
+          },
+          "length:512": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "overwritten:False": {
+            "correct": 3,
+            "total": 266,
+            "accuracy": 0.011278195488721804
+          },
+          "overwritten:True": {
+            "correct": 0,
+            "total": 38,
+            "accuracy": 0.0
+          },
+          "task:delay": {
+            "correct": 0,
+            "total": 152,
+            "accuracy": 0.0
+          },
+          "task:overwrite": {
+            "correct": 3,
+            "total": 152,
+            "accuracy": 0.019736842105263157
+          }
+        },
+        "sequence_exact_match": {
+          "correct": 0,
+          "total": 76,
+          "accuracy": 0.0
+        },
+        "controls": {
+          "dictionary_oracle_label_agreement": {
+            "correct": 304,
+            "total": 304,
+            "accuracy": 1.0
+          },
+          "first_write_accuracy": 0.875,
+          "recent_write_value_accuracy": 0.14473684210526316,
+          "random_value_guess_expected": 0.0078125
+        }
+      },
+      "performance": [
+        {
+          "length": 128,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 0.006465427000875934,
+              "prefill_tokens_per_second": 19797.60965248832,
+              "decode_seconds": 0.05745180600024469,
+              "decode_tokens_per_second": 139.24714568530584,
+              "cache_bytes_after_prefill": 786432,
+              "cache_bytes_after_decode": 417792,
+              "memory_before": {
+                "allocated": 71530496,
+                "reserved": 226492416,
+                "peak_allocated": 71530496,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71953408,
+                "reserved": 226492416,
+                "peak_allocated": 73955328,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 0.007237988000269979,
+              "prefill_tokens_per_second": 17684.472535078196,
+              "decode_seconds": 0.0611462990000291,
+              "decode_tokens_per_second": 130.83375659410217,
+              "cache_bytes_after_prefill": 786432,
+              "cache_bytes_after_decode": 417792,
+              "memory_before": {
+                "allocated": 71530496,
+                "reserved": 226492416,
+                "peak_allocated": 71530496,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71953408,
+                "reserved": 226492416,
+                "peak_allocated": 73955328,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 0.007894005000707693,
+              "prefill_tokens_per_second": 16214.836447218473,
+              "decode_seconds": 0.05305706100079988,
+              "decode_tokens_per_second": 150.7810619189667,
+              "cache_bytes_after_prefill": 786432,
+              "cache_bytes_after_decode": 417792,
+              "memory_before": {
+                "allocated": 71530496,
+                "reserved": 226492416,
+                "peak_allocated": 71530496,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71953408,
+                "reserved": 226492416,
+                "peak_allocated": 73955328,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "length": 512,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 0.006658112999502919,
+              "prefill_tokens_per_second": 76898.66483765369,
+              "decode_seconds": 0.05891655499908666,
+              "decode_tokens_per_second": 135.7852644324506,
+              "cache_bytes_after_prefill": 3145728,
+              "cache_bytes_after_decode": 1597440,
+              "memory_before": {
+                "allocated": 71533568,
+                "reserved": 226492416,
+                "peak_allocated": 71533568,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 73136128,
+                "reserved": 226492416,
+                "peak_allocated": 81232896,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  163,
+                  163,
+                  163,
+                  163,
+                  163,
+                  163,
+                  163,
+                  163
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 0.006826573999205721,
+              "prefill_tokens_per_second": 75001.01808895235,
+              "decode_seconds": 0.05664209499991557,
+              "decode_tokens_per_second": 141.23771375355952,
+              "cache_bytes_after_prefill": 3145728,
+              "cache_bytes_after_decode": 1597440,
+              "memory_before": {
+                "allocated": 71533568,
+                "reserved": 226492416,
+                "peak_allocated": 71533568,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 73136128,
+                "reserved": 226492416,
+                "peak_allocated": 81232896,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  163,
+                  163,
+                  163,
+                  163,
+                  163,
+                  163,
+                  163,
+                  163
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 0.007808192000084091,
+              "prefill_tokens_per_second": 65572.15806098083,
+              "decode_seconds": 0.05697565999980725,
+              "decode_tokens_per_second": 140.41083508338585,
+              "cache_bytes_after_prefill": 3145728,
+              "cache_bytes_after_decode": 1597440,
+              "memory_before": {
+                "allocated": 71533568,
+                "reserved": 226492416,
+                "peak_allocated": 71533568,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 73136128,
+                "reserved": 226492416,
+                "peak_allocated": 81232896,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  163,
+                  163,
+                  163,
+                  163,
+                  163,
+                  163,
+                  163,
+                  163
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "length": 2048,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 0.011769869001000188,
+              "prefill_tokens_per_second": 174003.63587954664,
+              "decode_seconds": 0.09127841299959982,
+              "decode_tokens_per_second": 87.64394271441894,
+              "cache_bytes_after_prefill": 12582912,
+              "cache_bytes_after_decode": 6316032,
+              "memory_before": {
+                "allocated": 71545856,
+                "reserved": 226492416,
+                "peak_allocated": 71545856,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 78326272,
+                "reserved": 226492416,
+                "peak_allocated": 111916032,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 0.010835134000444668,
+              "prefill_tokens_per_second": 189014.73668124003,
+              "decode_seconds": 0.05902187500032596,
+              "decode_tokens_per_second": 135.54296606056346,
+              "cache_bytes_after_prefill": 12582912,
+              "cache_bytes_after_decode": 6316032,
+              "memory_before": {
+                "allocated": 71545856,
+                "reserved": 226492416,
+                "peak_allocated": 71545856,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 78326272,
+                "reserved": 226492416,
+                "peak_allocated": 111916032,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 0.01085662500008766,
+              "prefill_tokens_per_second": 188640.5766049268,
+              "decode_seconds": 0.07676246300070488,
+              "decode_tokens_per_second": 104.21760437684938,
+              "cache_bytes_after_prefill": 12582912,
+              "cache_bytes_after_decode": 6316032,
+              "memory_before": {
+                "allocated": 71545856,
+                "reserved": 226492416,
+                "peak_allocated": 71545856,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 78326272,
+                "reserved": 226492416,
+                "peak_allocated": 111916032,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "evaluation_phase_wall_seconds": 1.896347625000999
+    },
+    "delta": {
+      "status": "COMPLETE",
+      "parameters": 1097672,
+      "seed": 42,
+      "setup_seconds": 0.015918596000119578,
+      "train_memory_before": {
+        "allocated": 71511552,
+        "reserved": 73400320,
+        "peak_allocated": 71511552,
+        "peak_reserved": 73400320
+      },
+      "completed_steps": 100,
+      "train_segments": [
+        {
+          "seconds": 22.492889528999513,
+          "memory": {
+            "allocated": 84693504,
+            "reserved": 157286400,
+            "peak_allocated": 150108160,
+            "peak_reserved": 157286400
+          }
+        },
+        {
+          "seconds": 21.54635716499979,
+          "memory": {
+            "allocated": 84693504,
+            "reserved": 157286400,
+            "peak_allocated": 150108160,
+            "peak_reserved": 157286400
+          }
+        },
+        {
+          "seconds": 20.18184555699918,
+          "memory": {
+            "allocated": 84693504,
+            "reserved": 157286400,
+            "peak_allocated": 150108160,
+            "peak_reserved": 157286400
+          }
+        },
+        {
+          "seconds": 20.791175465999913,
+          "memory": {
+            "allocated": 84693504,
+            "reserved": 157286400,
+            "peak_allocated": 150108160,
+            "peak_reserved": 157286400
+          }
+        }
+      ],
+      "train_seconds_excluding_validation": 85.0122677169984,
+      "train_tokens": 51200,
+      "supervised_queries": 1600,
+      "train_tokens_per_second": 602.2660184815002,
+      "checkpoint_sha256": "fedf175af7498219e67f2a47e900c349b3676787185ee9fe7c8c63c119b59562",
+      "training_phase_wall_seconds": 87.78816352899958,
+      "evaluation": {
+        "seconds": 66.77150226499907,
+        "loss": 5.046172970219662,
+        "memory_before": {
+          "allocated": 71513600,
+          "reserved": 226492416,
+          "peak_allocated": 71513600,
+          "peak_reserved": 226492416
+        },
+        "memory": {
+          "allocated": 71546368,
+          "reserved": 226492416,
+          "peak_allocated": 99482112,
+          "peak_reserved": 226492416
+        },
+        "examples": 76
+      },
+      "metrics": {
+        "groups": {
+          "all": {
+            "correct": 1,
+            "total": 304,
+            "accuracy": 0.003289473684210526
+          },
+          "associations:16": {
+            "correct": 0,
+            "total": 80,
+            "accuracy": 0.0
+          },
+          "associations:32": {
+            "correct": 0,
+            "total": 80,
+            "accuracy": 0.0
+          },
+          "associations:64": {
+            "correct": 1,
+            "total": 64,
+            "accuracy": 0.015625
+          },
+          "associations:8": {
+            "correct": 0,
+            "total": 80,
+            "accuracy": 0.0
+          },
+          "cell:1024:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:64:overwrite": {
+            "correct": 1,
+            "total": 8,
+            "accuracy": 0.125
+          },
+          "cell:1024:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "distance:128-511": {
+            "correct": 0,
+            "total": 122,
+            "accuracy": 0.0
+          },
+          "distance:512-1023": {
+            "correct": 1,
+            "total": 64,
+            "accuracy": 0.015625
+          },
+          "distance:<128": {
+            "correct": 0,
+            "total": 54,
+            "accuracy": 0.0
+          },
+          "distance:>=1024": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:1024": {
+            "correct": 1,
+            "total": 64,
+            "accuracy": 0.015625
+          },
+          "length:128": {
+            "correct": 0,
+            "total": 48,
+            "accuracy": 0.0
+          },
+          "length:2048": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:256": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:512": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "overwritten:False": {
+            "correct": 1,
+            "total": 266,
+            "accuracy": 0.0037593984962406013
+          },
+          "overwritten:True": {
+            "correct": 0,
+            "total": 38,
+            "accuracy": 0.0
+          },
+          "task:delay": {
+            "correct": 0,
+            "total": 152,
+            "accuracy": 0.0
+          },
+          "task:overwrite": {
+            "correct": 1,
+            "total": 152,
+            "accuracy": 0.006578947368421052
+          }
+        },
+        "sequence_exact_match": {
+          "correct": 0,
+          "total": 76,
+          "accuracy": 0.0
+        },
+        "controls": {
+          "dictionary_oracle_label_agreement": {
+            "correct": 304,
+            "total": 304,
+            "accuracy": 1.0
+          },
+          "first_write_accuracy": 0.875,
+          "recent_write_value_accuracy": 0.14473684210526316,
+          "random_value_guess_expected": 0.0078125
+        }
+      },
+      "performance": [
+        {
+          "length": 128,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 0.18126869699881354,
+              "prefill_tokens_per_second": 706.1340546891988,
+              "decode_seconds": 0.05374993099940184,
+              "decode_tokens_per_second": 148.837400369668,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71515136,
+                "reserved": 226492416,
+                "peak_allocated": 71515136,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71603200,
+                "reserved": 226492416,
+                "peak_allocated": 73310720,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  189,
+                  98,
+                  186,
+                  183,
+                  231,
+                  153,
+                  213,
+                  254
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 0.1805466850000812,
+              "prefill_tokens_per_second": 708.9579074794003,
+              "decode_seconds": 0.055431205000786576,
+              "decode_tokens_per_second": 144.32303970094966,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71515136,
+                "reserved": 226492416,
+                "peak_allocated": 71515136,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71603200,
+                "reserved": 226492416,
+                "peak_allocated": 73310720,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  189,
+                  98,
+                  186,
+                  183,
+                  231,
+                  153,
+                  213,
+                  254
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 0.1532974239999021,
+              "prefill_tokens_per_second": 834.978153319013,
+              "decode_seconds": 0.05418899600044824,
+              "decode_tokens_per_second": 147.63144901104693,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71515136,
+                "reserved": 226492416,
+                "peak_allocated": 71515136,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71603200,
+                "reserved": 226492416,
+                "peak_allocated": 73310720,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  189,
+                  98,
+                  186,
+                  183,
+                  231,
+                  153,
+                  213,
+                  254
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "length": 512,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 0.6470810970004095,
+              "prefill_tokens_per_second": 791.2454905164321,
+              "decode_seconds": 0.050234418999025365,
+              "decode_tokens_per_second": 159.2533597363834,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71518208,
+                "reserved": 226492416,
+                "peak_allocated": 71518208,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71606272,
+                "reserved": 226492416,
+                "peak_allocated": 78437888,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  187,
+                  204,
+                  210,
+                  137,
+                  157,
+                  213,
+                  254,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 0.5952647060003073,
+              "prefill_tokens_per_second": 860.1215473368509,
+              "decode_seconds": 0.05586140100058401,
+              "decode_tokens_per_second": 143.21158898102757,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71518208,
+                "reserved": 226492416,
+                "peak_allocated": 71518208,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71606272,
+                "reserved": 226492416,
+                "peak_allocated": 78437888,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  187,
+                  204,
+                  210,
+                  137,
+                  157,
+                  213,
+                  254,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 0.6050094940001145,
+              "prefill_tokens_per_second": 846.2677116268577,
+              "decode_seconds": 0.05263506899973436,
+              "decode_tokens_per_second": 151.98992139708935,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71518208,
+                "reserved": 226492416,
+                "peak_allocated": 71518208,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71606272,
+                "reserved": 226492416,
+                "peak_allocated": 78437888,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  187,
+                  204,
+                  210,
+                  137,
+                  157,
+                  213,
+                  254,
+                  189
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "length": 2048,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 2.5421388759987167,
+              "prefill_tokens_per_second": 805.6208177043094,
+              "decode_seconds": 0.0634564270003466,
+              "decode_tokens_per_second": 126.07076033380046,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71530496,
+                "reserved": 226492416,
+                "peak_allocated": 71530496,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71618560,
+                "reserved": 226492416,
+                "peak_allocated": 99466240,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  213,
+                  138,
+                  157,
+                  134,
+                  155,
+                  171,
+                  134,
+                  155
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 2.4602357020012278,
+              "prefill_tokens_per_second": 832.4405658913481,
+              "decode_seconds": 0.06653589099914825,
+              "decode_tokens_per_second": 120.2358588705517,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71530496,
+                "reserved": 226492416,
+                "peak_allocated": 71530496,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71618560,
+                "reserved": 226492416,
+                "peak_allocated": 99466240,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  213,
+                  138,
+                  157,
+                  134,
+                  155,
+                  171,
+                  134,
+                  155
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 2.2927573720007786,
+              "prefill_tokens_per_second": 893.247591310898,
+              "decode_seconds": 0.06345271000100183,
+              "decode_tokens_per_second": 126.07814543892121,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71530496,
+                "reserved": 226492416,
+                "peak_allocated": 71530496,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71618560,
+                "reserved": 226492416,
+                "peak_allocated": 99466240,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  213,
+                  138,
+                  157,
+                  134,
+                  155,
+                  171,
+                  134,
+                  155
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "evaluation_phase_wall_seconds": 80.48676490899925
+    },
+    "gated_delta": {
+      "status": "COMPLETE",
+      "parameters": 1099216,
+      "seed": 42,
+      "setup_seconds": 0.015356962001533248,
+      "train_memory_before": {
+        "allocated": 71517696,
+        "reserved": 73400320,
+        "peak_allocated": 71517696,
+        "peak_reserved": 73400320
+      },
+      "completed_steps": 100,
+      "train_segments": [
+        {
+          "seconds": 22.1111944029999,
+          "memory": {
+            "allocated": 84718080,
+            "reserved": 195035136,
+            "peak_allocated": 187891712,
+            "peak_reserved": 195035136
+          }
+        },
+        {
+          "seconds": 20.264114939000137,
+          "memory": {
+            "allocated": 84718080,
+            "reserved": 195035136,
+            "peak_allocated": 187891712,
+            "peak_reserved": 195035136
+          }
+        },
+        {
+          "seconds": 22.99207708600079,
+          "memory": {
+            "allocated": 84718080,
+            "reserved": 195035136,
+            "peak_allocated": 187891712,
+            "peak_reserved": 195035136
+          }
+        },
+        {
+          "seconds": 23.409417324999595,
+          "memory": {
+            "allocated": 84718080,
+            "reserved": 195035136,
+            "peak_allocated": 187891712,
+            "peak_reserved": 195035136
+          }
+        }
+      ],
+      "train_seconds_excluding_validation": 88.77680375300042,
+      "train_tokens": 51200,
+      "supervised_queries": 1600,
+      "train_tokens_per_second": 576.7272286852249,
+      "checkpoint_sha256": "48caf6956dc8af082268bc643c1b52b455a15d8e4677b096500571b6c280ad5a",
+      "training_phase_wall_seconds": 91.51988797299964,
+      "evaluation": {
+        "seconds": 80.77541534000011,
+        "loss": 5.058112828355086,
+        "memory_before": {
+          "allocated": 71519744,
+          "reserved": 226492416,
+          "peak_allocated": 71519744,
+          "peak_reserved": 226492416
+        },
+        "memory": {
+          "allocated": 71552512,
+          "reserved": 226492416,
+          "peak_allocated": 99553792,
+          "peak_reserved": 226492416
+        },
+        "examples": 76
+      },
+      "metrics": {
+        "groups": {
+          "all": {
+            "correct": 4,
+            "total": 304,
+            "accuracy": 0.013157894736842105
+          },
+          "associations:16": {
+            "correct": 0,
+            "total": 80,
+            "accuracy": 0.0
+          },
+          "associations:32": {
+            "correct": 2,
+            "total": 80,
+            "accuracy": 0.025
+          },
+          "associations:64": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "associations:8": {
+            "correct": 2,
+            "total": 80,
+            "accuracy": 0.025
+          },
+          "cell:1024:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:8:delay": {
+            "correct": 1,
+            "total": 8,
+            "accuracy": 0.125
+          },
+          "cell:1024:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:32:overwrite": {
+            "correct": 2,
+            "total": 8,
+            "accuracy": 0.25
+          },
+          "cell:128:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:8:delay": {
+            "correct": 1,
+            "total": 8,
+            "accuracy": 0.125
+          },
+          "cell:256:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "distance:128-511": {
+            "correct": 1,
+            "total": 122,
+            "accuracy": 0.00819672131147541
+          },
+          "distance:512-1023": {
+            "correct": 1,
+            "total": 64,
+            "accuracy": 0.015625
+          },
+          "distance:<128": {
+            "correct": 2,
+            "total": 54,
+            "accuracy": 0.037037037037037035
+          },
+          "distance:>=1024": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:1024": {
+            "correct": 1,
+            "total": 64,
+            "accuracy": 0.015625
+          },
+          "length:128": {
+            "correct": 2,
+            "total": 48,
+            "accuracy": 0.041666666666666664
+          },
+          "length:2048": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:256": {
+            "correct": 1,
+            "total": 64,
+            "accuracy": 0.015625
+          },
+          "length:512": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "overwritten:False": {
+            "correct": 4,
+            "total": 266,
+            "accuracy": 0.015037593984962405
+          },
+          "overwritten:True": {
+            "correct": 0,
+            "total": 38,
+            "accuracy": 0.0
+          },
+          "task:delay": {
+            "correct": 2,
+            "total": 152,
+            "accuracy": 0.013157894736842105
+          },
+          "task:overwrite": {
+            "correct": 2,
+            "total": 152,
+            "accuracy": 0.013157894736842105
+          }
+        },
+        "sequence_exact_match": {
+          "correct": 0,
+          "total": 76,
+          "accuracy": 0.0
+        },
+        "controls": {
+          "dictionary_oracle_label_agreement": {
+            "correct": 304,
+            "total": 304,
+            "accuracy": 1.0
+          },
+          "first_write_accuracy": 0.875,
+          "recent_write_value_accuracy": 0.14473684210526316,
+          "random_value_guess_expected": 0.0078125
+        }
+      },
+      "performance": [
+        {
+          "length": 128,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 0.20715456700054347,
+              "prefill_tokens_per_second": 617.8961046012768,
+              "decode_seconds": 0.07877417300005618,
+              "decode_tokens_per_second": 101.55612804712395,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71521280,
+                "reserved": 226492416,
+                "peak_allocated": 71521280,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71609344,
+                "reserved": 226492416,
+                "peak_allocated": 73320960,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  205,
+                  189,
+                  144,
+                  251,
+                  132,
+                  211,
+                  137,
+                  168
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 0.16149804199994833,
+              "prefill_tokens_per_second": 792.579268546432,
+              "decode_seconds": 0.05613549199915724,
+              "decode_tokens_per_second": 142.5123342665297,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71521280,
+                "reserved": 226492416,
+                "peak_allocated": 71521280,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71609344,
+                "reserved": 226492416,
+                "peak_allocated": 73320960,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  205,
+                  189,
+                  144,
+                  251,
+                  132,
+                  211,
+                  137,
+                  168
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 0.1799652360004984,
+              "prefill_tokens_per_second": 711.2484768983134,
+              "decode_seconds": 0.052946580999559956,
+              "decode_tokens_per_second": 151.09568642527623,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71521280,
+                "reserved": 226492416,
+                "peak_allocated": 71521280,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71609344,
+                "reserved": 226492416,
+                "peak_allocated": 73320960,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  205,
+                  189,
+                  144,
+                  251,
+                  132,
+                  211,
+                  137,
+                  168
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "length": 512,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 0.6903131359995314,
+              "prefill_tokens_per_second": 741.6923904521318,
+              "decode_seconds": 0.07130954900094366,
+              "decode_tokens_per_second": 112.18693866503256,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71524352,
+                "reserved": 226492416,
+                "peak_allocated": 71524352,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71612416,
+                "reserved": 226492416,
+                "peak_allocated": 78460416,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  217,
+                  136,
+                  136,
+                  151,
+                  189,
+                  144,
+                  239,
+                  222
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 0.6695643470011419,
+              "prefill_tokens_per_second": 764.6763187035806,
+              "decode_seconds": 0.049053970999011653,
+              "decode_tokens_per_second": 163.08567557479057,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71524352,
+                "reserved": 226492416,
+                "peak_allocated": 71524352,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71612416,
+                "reserved": 226492416,
+                "peak_allocated": 78460416,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  217,
+                  136,
+                  136,
+                  151,
+                  189,
+                  144,
+                  239,
+                  222
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 0.6323690819990588,
+              "prefill_tokens_per_second": 809.6537521750028,
+              "decode_seconds": 0.06729150199862488,
+              "decode_tokens_per_second": 118.88573983923679,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71524352,
+                "reserved": 226492416,
+                "peak_allocated": 71524352,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71612416,
+                "reserved": 226492416,
+                "peak_allocated": 78460416,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  217,
+                  136,
+                  136,
+                  151,
+                  189,
+                  144,
+                  239,
+                  222
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "length": 2048,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 2.718815618000008,
+              "prefill_tokens_per_second": 753.2691759018703,
+              "decode_seconds": 0.0836842799999431,
+              "decode_tokens_per_second": 95.59740491291123,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71536640,
+                "reserved": 226492416,
+                "peak_allocated": 71536640,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71624704,
+                "reserved": 226492416,
+                "peak_allocated": 99537920,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  143,
+                  133,
+                  155,
+                  249,
+                  207,
+                  189,
+                  143,
+                  133
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 2.334623991000626,
+              "prefill_tokens_per_second": 877.229056111182,
+              "decode_seconds": 0.06595832799939672,
+              "decode_tokens_per_second": 121.28870216469362,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71536640,
+                "reserved": 226492416,
+                "peak_allocated": 71536640,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71624704,
+                "reserved": 226492416,
+                "peak_allocated": 99537920,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  143,
+                  133,
+                  155,
+                  249,
+                  207,
+                  189,
+                  143,
+                  133
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 2.389610428001106,
+              "prefill_tokens_per_second": 857.0434644918834,
+              "decode_seconds": 0.047729435998917324,
+              "decode_tokens_per_second": 167.6114505141328,
+              "cache_bytes_after_prefill": 82944,
+              "cache_bytes_after_decode": 82944,
+              "memory_before": {
+                "allocated": 71536640,
+                "reserved": 226492416,
+                "peak_allocated": 71536640,
+                "peak_reserved": 226492416
+              },
+              "memory": {
+                "allocated": 71624704,
+                "reserved": 226492416,
+                "peak_allocated": 99537920,
+                "peak_reserved": 226492416
+              },
+              "generated_ids": [
+                [
+                  143,
+                  133,
+                  155,
+                  249,
+                  207,
+                  189,
+                  143,
+                  133
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "evaluation_phase_wall_seconds": 95.17737832999956
+    },
+    "hybrid": {
+      "status": "COMPLETE",
+      "parameters": 1099600,
+      "seed": 42,
+      "setup_seconds": 0.021221521999905235,
+      "train_memory_before": {
+        "allocated": 71519744,
+        "reserved": 73400320,
+        "peak_allocated": 71519744,
+        "peak_reserved": 73400320
+      },
+      "completed_steps": 100,
+      "train_segments": [
+        {
+          "seconds": 26.108455923000292,
+          "memory": {
+            "allocated": 84728320,
+            "reserved": 205520896,
+            "peak_allocated": 191169536,
+            "peak_reserved": 205520896
+          }
+        },
+        {
+          "seconds": 22.929226898000707,
+          "memory": {
+            "allocated": 84728320,
+            "reserved": 205520896,
+            "peak_allocated": 191169536,
+            "peak_reserved": 205520896
+          }
+        },
+        {
+          "seconds": 23.396613574001094,
+          "memory": {
+            "allocated": 84728320,
+            "reserved": 205520896,
+            "peak_allocated": 191169536,
+            "peak_reserved": 205520896
+          }
+        },
+        {
+          "seconds": 26.338052538998454,
+          "memory": {
+            "allocated": 84728320,
+            "reserved": 205520896,
+            "peak_allocated": 191169536,
+            "peak_reserved": 205520896
+          }
+        }
+      ],
+      "train_seconds_excluding_validation": 98.77234893400055,
+      "train_tokens": 51200,
+      "supervised_queries": 1600,
+      "train_tokens_per_second": 518.3636974575924,
+      "checkpoint_sha256": "b66562eee58678aa75ed1e51dfddc57e8895b10e7839ad7b6582507a07289bcf",
+      "training_phase_wall_seconds": 102.17529845600075,
+      "evaluation": {
+        "seconds": 82.41349605700088,
+        "loss": 4.970367594769127,
+        "memory_before": {
+          "allocated": 71521792,
+          "reserved": 226492416,
+          "peak_allocated": 71521792,
+          "peak_reserved": 226492416
+        },
+        "memory": {
+          "allocated": 71557120,
+          "reserved": 260046848,
+          "peak_allocated": 138790912,
+          "peak_reserved": 260046848
+        },
+        "examples": 76
+      },
+      "metrics": {
+        "groups": {
+          "all": {
+            "correct": 0,
+            "total": 304,
+            "accuracy": 0.0
+          },
+          "associations:16": {
+            "correct": 0,
+            "total": 80,
+            "accuracy": 0.0
+          },
+          "associations:32": {
+            "correct": 0,
+            "total": 80,
+            "accuracy": 0.0
+          },
+          "associations:64": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "associations:8": {
+            "correct": 0,
+            "total": 80,
+            "accuracy": 0.0
+          },
+          "cell:1024:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:1024:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:128:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:2048:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:256:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:16:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:16:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:32:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:32:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:64:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:64:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:8:delay": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "cell:512:8:overwrite": {
+            "correct": 0,
+            "total": 8,
+            "accuracy": 0.0
+          },
+          "distance:128-511": {
+            "correct": 0,
+            "total": 122,
+            "accuracy": 0.0
+          },
+          "distance:512-1023": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "distance:<128": {
+            "correct": 0,
+            "total": 54,
+            "accuracy": 0.0
+          },
+          "distance:>=1024": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:1024": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:128": {
+            "correct": 0,
+            "total": 48,
+            "accuracy": 0.0
+          },
+          "length:2048": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:256": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "length:512": {
+            "correct": 0,
+            "total": 64,
+            "accuracy": 0.0
+          },
+          "overwritten:False": {
+            "correct": 0,
+            "total": 266,
+            "accuracy": 0.0
+          },
+          "overwritten:True": {
+            "correct": 0,
+            "total": 38,
+            "accuracy": 0.0
+          },
+          "task:delay": {
+            "correct": 0,
+            "total": 152,
+            "accuracy": 0.0
+          },
+          "task:overwrite": {
+            "correct": 0,
+            "total": 152,
+            "accuracy": 0.0
+          }
+        },
+        "sequence_exact_match": {
+          "correct": 0,
+          "total": 76,
+          "accuracy": 0.0
+        },
+        "controls": {
+          "dictionary_oracle_label_agreement": {
+            "correct": 304,
+            "total": 304,
+            "accuracy": 1.0
+          },
+          "first_write_accuracy": 0.875,
+          "recent_write_value_accuracy": 0.14473684210526316,
+          "random_value_guess_expected": 0.0078125
+        }
+      },
+      "performance": [
+        {
+          "length": 128,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 0.15383613800077,
+              "prefill_tokens_per_second": 832.0541692184141,
+              "decode_seconds": 0.1582648989988229,
+              "decode_tokens_per_second": 50.54816355747651,
+              "cache_bytes_after_prefill": 178176,
+              "cache_bytes_after_decode": 178176,
+              "memory_before": {
+                "allocated": 71525888,
+                "reserved": 260046848,
+                "peak_allocated": 71525888,
+                "peak_reserved": 260046848
+              },
+              "memory": {
+                "allocated": 71710208,
+                "reserved": 260046848,
+                "peak_allocated": 73522688,
+                "peak_reserved": 260046848
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 0.1790362150004512,
+              "prefill_tokens_per_second": 714.939153509682,
+              "decode_seconds": 0.14773434299968358,
+              "decode_tokens_per_second": 54.151254458261846,
+              "cache_bytes_after_prefill": 178176,
+              "cache_bytes_after_decode": 178176,
+              "memory_before": {
+                "allocated": 71525888,
+                "reserved": 260046848,
+                "peak_allocated": 71525888,
+                "peak_reserved": 260046848
+              },
+              "memory": {
+                "allocated": 71710208,
+                "reserved": 260046848,
+                "peak_allocated": 73522688,
+                "peak_reserved": 260046848
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 0.16939121200084628,
+              "prefill_tokens_per_second": 755.6472292043138,
+              "decode_seconds": 0.15067380300024524,
+              "decode_tokens_per_second": 53.09483029367075,
+              "cache_bytes_after_prefill": 178176,
+              "cache_bytes_after_decode": 178176,
+              "memory_before": {
+                "allocated": 71525888,
+                "reserved": 260046848,
+                "peak_allocated": 71525888,
+                "peak_reserved": 260046848
+              },
+              "memory": {
+                "allocated": 71710208,
+                "reserved": 260046848,
+                "peak_allocated": 73522688,
+                "peak_reserved": 260046848
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "length": 512,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 0.5560018189989933,
+              "prefill_tokens_per_second": 920.8602966835385,
+              "decode_seconds": 0.15400000999943586,
+              "decode_tokens_per_second": 51.94804857499234,
+              "cache_bytes_after_prefill": 178176,
+              "cache_bytes_after_decode": 178176,
+              "memory_before": {
+                "allocated": 71528960,
+                "reserved": 260046848,
+                "peak_allocated": 71528960,
+                "peak_reserved": 260046848
+              },
+              "memory": {
+                "allocated": 71713280,
+                "reserved": 260046848,
+                "peak_allocated": 78957056,
+                "peak_reserved": 260046848
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 0.5814343170004577,
+              "prefill_tokens_per_second": 880.5809788478601,
+              "decode_seconds": 0.11473965900040639,
+              "decode_tokens_per_second": 69.72305887689335,
+              "cache_bytes_after_prefill": 178176,
+              "cache_bytes_after_decode": 178176,
+              "memory_before": {
+                "allocated": 71528960,
+                "reserved": 260046848,
+                "peak_allocated": 71528960,
+                "peak_reserved": 260046848
+              },
+              "memory": {
+                "allocated": 71713280,
+                "reserved": 260046848,
+                "peak_allocated": 78957056,
+                "peak_reserved": 260046848
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 0.5551686329999939,
+              "prefill_tokens_per_second": 922.242305429395,
+              "decode_seconds": 0.10451615100100753,
+              "decode_tokens_per_second": 76.54319378755997,
+              "cache_bytes_after_prefill": 178176,
+              "cache_bytes_after_decode": 178176,
+              "memory_before": {
+                "allocated": 71528960,
+                "reserved": 260046848,
+                "peak_allocated": 71528960,
+                "peak_reserved": 260046848
+              },
+              "memory": {
+                "allocated": 71713280,
+                "reserved": 260046848,
+                "peak_allocated": 78957056,
+                "peak_reserved": 260046848
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "length": 2048,
+          "batch": 1,
+          "warmup_repetitions": 1,
+          "sdpa_dispatch": "PyTorch automatic; selected kernel not profiled",
+          "repetitions": [
+            {
+              "repetition": 1,
+              "prefill_seconds": 2.617182847998265,
+              "prefill_tokens_per_second": 782.5207939011212,
+              "decode_seconds": 0.1263790160010103,
+              "decode_tokens_per_second": 63.30164811487411,
+              "cache_bytes_after_prefill": 178176,
+              "cache_bytes_after_decode": 178176,
+              "memory_before": {
+                "allocated": 71541248,
+                "reserved": 260046848,
+                "peak_allocated": 71541248,
+                "peak_reserved": 260046848
+              },
+              "memory": {
+                "allocated": 71725568,
+                "reserved": 260046848,
+                "peak_allocated": 138775040,
+                "peak_reserved": 260046848
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 2,
+              "prefill_seconds": 2.5634304439990956,
+              "prefill_tokens_per_second": 798.9294208447509,
+              "decode_seconds": 0.13686994300041988,
+              "decode_tokens_per_second": 58.44964807193248,
+              "cache_bytes_after_prefill": 178176,
+              "cache_bytes_after_decode": 178176,
+              "memory_before": {
+                "allocated": 71541248,
+                "reserved": 260046848,
+                "peak_allocated": 71541248,
+                "peak_reserved": 260046848
+              },
+              "memory": {
+                "allocated": 71725568,
+                "reserved": 260046848,
+                "peak_allocated": 138775040,
+                "peak_reserved": 260046848
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            },
+            {
+              "repetition": 3,
+              "prefill_seconds": 2.479483827999502,
+              "prefill_tokens_per_second": 825.9783656876552,
+              "decode_seconds": 0.1370048709995899,
+              "decode_tokens_per_second": 58.392084468470806,
+              "cache_bytes_after_prefill": 178176,
+              "cache_bytes_after_decode": 178176,
+              "memory_before": {
+                "allocated": 71541248,
+                "reserved": 260046848,
+                "peak_allocated": 71541248,
+                "peak_reserved": 260046848
+              },
+              "memory": {
+                "allocated": 71725568,
+                "reserved": 260046848,
+                "peak_allocated": 138775040,
+                "peak_reserved": 260046848
+              },
+              "generated_ids": [
+                [
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189,
+                  189
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "lesions": {
+        "attention_only": {
+          "metrics": {
+            "groups": {
+              "all": {
+                "correct": 0,
+                "total": 32,
+                "accuracy": 0.0
+              },
+              "associations:8": {
+                "correct": 0,
+                "total": 32,
+                "accuracy": 0.0
+              },
+              "cell:128:8:delay": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:128:8:overwrite": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:512:8:delay": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:512:8:overwrite": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "distance:128-511": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "distance:<128": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "length:128": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "length:512": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "overwritten:False": {
+                "correct": 0,
+                "total": 28,
+                "accuracy": 0.0
+              },
+              "overwritten:True": {
+                "correct": 0,
+                "total": 4,
+                "accuracy": 0.0
+              },
+              "task:delay": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "task:overwrite": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              }
+            },
+            "sequence_exact_match": {
+              "correct": 0,
+              "total": 8,
+              "accuracy": 0.0
+            },
+            "controls": {
+              "dictionary_oracle_label_agreement": {
+                "correct": 32,
+                "total": 32,
+                "accuracy": 1.0
+              },
+              "first_write_accuracy": 0.875,
+              "recent_write_value_accuracy": 0.1875,
+              "random_value_guess_expected": 0.0078125
+            }
+          },
+          "evaluation": {
+            "seconds": 3.3776806789992406,
+            "loss": 5.037688255310059,
+            "memory_before": {
+              "allocated": 71521792,
+              "reserved": 260046848,
+              "peak_allocated": 71521792,
+              "peak_reserved": 260046848
+            },
+            "memory": {
+              "allocated": 71532544,
+              "reserved": 260046848,
+              "peak_allocated": 78960640,
+              "peak_reserved": 260046848
+            },
+            "examples": 8
+          }
+        },
+        "memory_only": {
+          "metrics": {
+            "groups": {
+              "all": {
+                "correct": 0,
+                "total": 32,
+                "accuracy": 0.0
+              },
+              "associations:8": {
+                "correct": 0,
+                "total": 32,
+                "accuracy": 0.0
+              },
+              "cell:128:8:delay": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:128:8:overwrite": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:512:8:delay": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:512:8:overwrite": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "distance:128-511": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "distance:<128": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "length:128": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "length:512": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "overwritten:False": {
+                "correct": 0,
+                "total": 28,
+                "accuracy": 0.0
+              },
+              "overwritten:True": {
+                "correct": 0,
+                "total": 4,
+                "accuracy": 0.0
+              },
+              "task:delay": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "task:overwrite": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              }
+            },
+            "sequence_exact_match": {
+              "correct": 0,
+              "total": 8,
+              "accuracy": 0.0
+            },
+            "controls": {
+              "dictionary_oracle_label_agreement": {
+                "correct": 32,
+                "total": 32,
+                "accuracy": 1.0
+              },
+              "first_write_accuracy": 0.875,
+              "recent_write_value_accuracy": 0.1875,
+              "random_value_guess_expected": 0.0078125
+            }
+          },
+          "evaluation": {
+            "seconds": 3.171252596001068,
+            "loss": 5.5396504402160645,
+            "memory_before": {
+              "allocated": 71521792,
+              "reserved": 260046848,
+              "peak_allocated": 71521792,
+              "peak_reserved": 260046848
+            },
+            "memory": {
+              "allocated": 71532544,
+              "reserved": 260046848,
+              "peak_allocated": 78960640,
+              "peak_reserved": 260046848
+            },
+            "examples": 8
+          }
+        },
+        "fixed_half": {
+          "metrics": {
+            "groups": {
+              "all": {
+                "correct": 0,
+                "total": 32,
+                "accuracy": 0.0
+              },
+              "associations:8": {
+                "correct": 0,
+                "total": 32,
+                "accuracy": 0.0
+              },
+              "cell:128:8:delay": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:128:8:overwrite": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:512:8:delay": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:512:8:overwrite": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "distance:128-511": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "distance:<128": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "length:128": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "length:512": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "overwritten:False": {
+                "correct": 0,
+                "total": 28,
+                "accuracy": 0.0
+              },
+              "overwritten:True": {
+                "correct": 0,
+                "total": 4,
+                "accuracy": 0.0
+              },
+              "task:delay": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "task:overwrite": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              }
+            },
+            "sequence_exact_match": {
+              "correct": 0,
+              "total": 8,
+              "accuracy": 0.0
+            },
+            "controls": {
+              "dictionary_oracle_label_agreement": {
+                "correct": 32,
+                "total": 32,
+                "accuracy": 1.0
+              },
+              "first_write_accuracy": 0.875,
+              "recent_write_value_accuracy": 0.1875,
+              "random_value_guess_expected": 0.0078125
+            }
+          },
+          "evaluation": {
+            "seconds": 3.140283600001567,
+            "loss": 5.063879013061523,
+            "memory_before": {
+              "allocated": 71521792,
+              "reserved": 260046848,
+              "peak_allocated": 71521792,
+              "peak_reserved": 260046848
+            },
+            "memory": {
+              "allocated": 71532544,
+              "reserved": 260046848,
+              "peak_allocated": 78960640,
+              "peak_reserved": 260046848
+            },
+            "examples": 8
+          }
+        },
+        "no_delta_rule": {
+          "metrics": {
+            "groups": {
+              "all": {
+                "correct": 0,
+                "total": 32,
+                "accuracy": 0.0
+              },
+              "associations:8": {
+                "correct": 0,
+                "total": 32,
+                "accuracy": 0.0
+              },
+              "cell:128:8:delay": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:128:8:overwrite": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:512:8:delay": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "cell:512:8:overwrite": {
+                "correct": 0,
+                "total": 8,
+                "accuracy": 0.0
+              },
+              "distance:128-511": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "distance:<128": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "length:128": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "length:512": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "overwritten:False": {
+                "correct": 0,
+                "total": 28,
+                "accuracy": 0.0
+              },
+              "overwritten:True": {
+                "correct": 0,
+                "total": 4,
+                "accuracy": 0.0
+              },
+              "task:delay": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              },
+              "task:overwrite": {
+                "correct": 0,
+                "total": 16,
+                "accuracy": 0.0
+              }
+            },
+            "sequence_exact_match": {
+              "correct": 0,
+              "total": 8,
+              "accuracy": 0.0
+            },
+            "controls": {
+              "dictionary_oracle_label_agreement": {
+                "correct": 32,
+                "total": 32,
+                "accuracy": 1.0
+              },
+              "first_write_accuracy": 0.875,
+              "recent_write_value_accuracy": 0.1875,
+              "random_value_guess_expected": 0.0078125
+            }
+          },
+          "evaluation": {
+            "seconds": 1.9028016320007737,
+            "loss": 5.074532389640808,
+            "memory_before": {
+              "allocated": 71521792,
+              "reserved": 260046848,
+              "peak_allocated": 71521792,
+              "peak_reserved": 260046848
+            },
+            "memory": {
+              "allocated": 71532544,
+              "reserved": 260046848,
+              "peak_allocated": 78960640,
+              "peak_reserved": 260046848
+            },
+            "examples": 8
+          }
+        }
+      },
+      "evaluation_phase_wall_seconds": 108.75198049000028
+    }
+  },
+  "wall_seconds": 580.5704347640003,
+  "budget_seconds": 720,
+  "training_seed_variance": "NOT_MEASURED_SINGLE_SEED",
+  "calibration": false,
+  "all_complete": true
+}

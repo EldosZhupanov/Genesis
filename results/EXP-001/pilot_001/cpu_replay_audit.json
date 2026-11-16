@@ -1,0 +1,1206 @@
+{
+  "audit": "PASS",
+  "checked_queries": 1216,
+  "replayed_predictions": 1216,
+  "replay_device": "cpu",
+  "metrics": {
+    "transformer": {
+      "groups": {
+        "all": {
+          "correct": 3,
+          "total": 304,
+          "accuracy": 0.009868421052631578
+        },
+        "associations:16": {
+          "correct": 1,
+          "total": 80,
+          "accuracy": 0.0125
+        },
+        "associations:32": {
+          "correct": 2,
+          "total": 80,
+          "accuracy": 0.025
+        },
+        "associations:64": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "associations:8": {
+          "correct": 0,
+          "total": 80,
+          "accuracy": 0.0
+        },
+        "cell:1024:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:16:overwrite": {
+          "correct": 1,
+          "total": 8,
+          "accuracy": 0.125
+        },
+        "cell:128:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:32:overwrite": {
+          "correct": 1,
+          "total": 8,
+          "accuracy": 0.125
+        },
+        "cell:128:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:32:overwrite": {
+          "correct": 1,
+          "total": 8,
+          "accuracy": 0.125
+        },
+        "cell:256:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "distance:128-511": {
+          "correct": 1,
+          "total": 122,
+          "accuracy": 0.00819672131147541
+        },
+        "distance:512-1023": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "distance:<128": {
+          "correct": 2,
+          "total": 54,
+          "accuracy": 0.037037037037037035
+        },
+        "distance:>=1024": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:1024": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:128": {
+          "correct": 2,
+          "total": 48,
+          "accuracy": 0.041666666666666664
+        },
+        "length:2048": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:256": {
+          "correct": 1,
+          "total": 64,
+          "accuracy": 0.015625
+        },
+        "length:512": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "overwritten:False": {
+          "correct": 3,
+          "total": 266,
+          "accuracy": 0.011278195488721804
+        },
+        "overwritten:True": {
+          "correct": 0,
+          "total": 38,
+          "accuracy": 0.0
+        },
+        "task:delay": {
+          "correct": 0,
+          "total": 152,
+          "accuracy": 0.0
+        },
+        "task:overwrite": {
+          "correct": 3,
+          "total": 152,
+          "accuracy": 0.019736842105263157
+        }
+      },
+      "sequence_exact_match": {
+        "correct": 0,
+        "total": 76,
+        "accuracy": 0.0
+      },
+      "controls": {
+        "dictionary_oracle_label_agreement": {
+          "correct": 304,
+          "total": 304,
+          "accuracy": 1.0
+        },
+        "first_write_accuracy": 0.875,
+        "recent_write_value_accuracy": 0.14473684210526316,
+        "random_value_guess_expected": 0.0078125
+      }
+    },
+    "delta": {
+      "groups": {
+        "all": {
+          "correct": 1,
+          "total": 304,
+          "accuracy": 0.003289473684210526
+        },
+        "associations:16": {
+          "correct": 0,
+          "total": 80,
+          "accuracy": 0.0
+        },
+        "associations:32": {
+          "correct": 0,
+          "total": 80,
+          "accuracy": 0.0
+        },
+        "associations:64": {
+          "correct": 1,
+          "total": 64,
+          "accuracy": 0.015625
+        },
+        "associations:8": {
+          "correct": 0,
+          "total": 80,
+          "accuracy": 0.0
+        },
+        "cell:1024:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:64:overwrite": {
+          "correct": 1,
+          "total": 8,
+          "accuracy": 0.125
+        },
+        "cell:1024:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "distance:128-511": {
+          "correct": 0,
+          "total": 122,
+          "accuracy": 0.0
+        },
+        "distance:512-1023": {
+          "correct": 1,
+          "total": 64,
+          "accuracy": 0.015625
+        },
+        "distance:<128": {
+          "correct": 0,
+          "total": 54,
+          "accuracy": 0.0
+        },
+        "distance:>=1024": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:1024": {
+          "correct": 1,
+          "total": 64,
+          "accuracy": 0.015625
+        },
+        "length:128": {
+          "correct": 0,
+          "total": 48,
+          "accuracy": 0.0
+        },
+        "length:2048": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:256": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:512": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "overwritten:False": {
+          "correct": 1,
+          "total": 266,
+          "accuracy": 0.0037593984962406013
+        },
+        "overwritten:True": {
+          "correct": 0,
+          "total": 38,
+          "accuracy": 0.0
+        },
+        "task:delay": {
+          "correct": 0,
+          "total": 152,
+          "accuracy": 0.0
+        },
+        "task:overwrite": {
+          "correct": 1,
+          "total": 152,
+          "accuracy": 0.006578947368421052
+        }
+      },
+      "sequence_exact_match": {
+        "correct": 0,
+        "total": 76,
+        "accuracy": 0.0
+      },
+      "controls": {
+        "dictionary_oracle_label_agreement": {
+          "correct": 304,
+          "total": 304,
+          "accuracy": 1.0
+        },
+        "first_write_accuracy": 0.875,
+        "recent_write_value_accuracy": 0.14473684210526316,
+        "random_value_guess_expected": 0.0078125
+      }
+    },
+    "gated_delta": {
+      "groups": {
+        "all": {
+          "correct": 4,
+          "total": 304,
+          "accuracy": 0.013157894736842105
+        },
+        "associations:16": {
+          "correct": 0,
+          "total": 80,
+          "accuracy": 0.0
+        },
+        "associations:32": {
+          "correct": 2,
+          "total": 80,
+          "accuracy": 0.025
+        },
+        "associations:64": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "associations:8": {
+          "correct": 2,
+          "total": 80,
+          "accuracy": 0.025
+        },
+        "cell:1024:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:8:delay": {
+          "correct": 1,
+          "total": 8,
+          "accuracy": 0.125
+        },
+        "cell:1024:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:32:overwrite": {
+          "correct": 2,
+          "total": 8,
+          "accuracy": 0.25
+        },
+        "cell:128:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:8:delay": {
+          "correct": 1,
+          "total": 8,
+          "accuracy": 0.125
+        },
+        "cell:256:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "distance:128-511": {
+          "correct": 1,
+          "total": 122,
+          "accuracy": 0.00819672131147541
+        },
+        "distance:512-1023": {
+          "correct": 1,
+          "total": 64,
+          "accuracy": 0.015625
+        },
+        "distance:<128": {
+          "correct": 2,
+          "total": 54,
+          "accuracy": 0.037037037037037035
+        },
+        "distance:>=1024": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:1024": {
+          "correct": 1,
+          "total": 64,
+          "accuracy": 0.015625
+        },
+        "length:128": {
+          "correct": 2,
+          "total": 48,
+          "accuracy": 0.041666666666666664
+        },
+        "length:2048": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:256": {
+          "correct": 1,
+          "total": 64,
+          "accuracy": 0.015625
+        },
+        "length:512": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "overwritten:False": {
+          "correct": 4,
+          "total": 266,
+          "accuracy": 0.015037593984962405
+        },
+        "overwritten:True": {
+          "correct": 0,
+          "total": 38,
+          "accuracy": 0.0
+        },
+        "task:delay": {
+          "correct": 2,
+          "total": 152,
+          "accuracy": 0.013157894736842105
+        },
+        "task:overwrite": {
+          "correct": 2,
+          "total": 152,
+          "accuracy": 0.013157894736842105
+        }
+      },
+      "sequence_exact_match": {
+        "correct": 0,
+        "total": 76,
+        "accuracy": 0.0
+      },
+      "controls": {
+        "dictionary_oracle_label_agreement": {
+          "correct": 304,
+          "total": 304,
+          "accuracy": 1.0
+        },
+        "first_write_accuracy": 0.875,
+        "recent_write_value_accuracy": 0.14473684210526316,
+        "random_value_guess_expected": 0.0078125
+      }
+    },
+    "hybrid": {
+      "groups": {
+        "all": {
+          "correct": 0,
+          "total": 304,
+          "accuracy": 0.0
+        },
+        "associations:16": {
+          "correct": 0,
+          "total": 80,
+          "accuracy": 0.0
+        },
+        "associations:32": {
+          "correct": 0,
+          "total": 80,
+          "accuracy": 0.0
+        },
+        "associations:64": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "associations:8": {
+          "correct": 0,
+          "total": 80,
+          "accuracy": 0.0
+        },
+        "cell:1024:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:1024:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:128:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:2048:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:256:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:16:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:16:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:32:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:32:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:64:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:64:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:8:delay": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "cell:512:8:overwrite": {
+          "correct": 0,
+          "total": 8,
+          "accuracy": 0.0
+        },
+        "distance:128-511": {
+          "correct": 0,
+          "total": 122,
+          "accuracy": 0.0
+        },
+        "distance:512-1023": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "distance:<128": {
+          "correct": 0,
+          "total": 54,
+          "accuracy": 0.0
+        },
+        "distance:>=1024": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:1024": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:128": {
+          "correct": 0,
+          "total": 48,
+          "accuracy": 0.0
+        },
+        "length:2048": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:256": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "length:512": {
+          "correct": 0,
+          "total": 64,
+          "accuracy": 0.0
+        },
+        "overwritten:False": {
+          "correct": 0,
+          "total": 266,
+          "accuracy": 0.0
+        },
+        "overwritten:True": {
+          "correct": 0,
+          "total": 38,
+          "accuracy": 0.0
+        },
+        "task:delay": {
+          "correct": 0,
+          "total": 152,
+          "accuracy": 0.0
+        },
+        "task:overwrite": {
+          "correct": 0,
+          "total": 152,
+          "accuracy": 0.0
+        }
+      },
+      "sequence_exact_match": {
+        "correct": 0,
+        "total": 76,
+        "accuracy": 0.0
+      },
+      "controls": {
+        "dictionary_oracle_label_agreement": {
+          "correct": 304,
+          "total": 304,
+          "accuracy": 1.0
+        },
+        "first_write_accuracy": 0.875,
+        "recent_write_value_accuracy": 0.14473684210526316,
+        "random_value_guess_expected": 0.0078125
+      }
+    }
+  },
+  "limits": "Same-repository independent label parser and checkpoint replay, not external peer review",
+  "audit_wall_seconds": 72.5757559119993
+}
