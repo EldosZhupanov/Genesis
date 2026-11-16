@@ -11,8 +11,9 @@ Python3.12, локальная `.venv`, PyTorch с CUDA. Зависимости 
 ```bash
 cd /home/eldos/genesis_lab
 .venv/bin/python -m pytest -q
-.venv/bin/python -m genesis_lab.run --config configs/smoke.json --out results/my_smoke --device cuda
+timeout --kill-after=5 1000 .venv/bin/python -m genesis_lab.run --config configs/smoke.json --out results/my_smoke --device cuda
 .venv/bin/python -m genesis_lab.analyze results/my_smoke
+.venv/bin/python tools/replay_checkpoints.py results/my_smoke --device cuda
 ```
 
 Исходники и config должны быть закоммичены, рабочее дерево чистое.
@@ -56,7 +57,8 @@ Rust/CUDA/Parquet/SQLite будут оправданы только конкре
 
 - [Протокол GL0](research/PROTOCOL.md) — технические критерии, лимит и ограничения.
 - [Спецификация](research/HYPODIVE_BUILDER_INTAKE.md) — формулы и инварианты.
-- [Передача на проверку](research/HYPODIVE_BUILDER_HANDOFF.md) — появляется после завершения.
+- [Результат GL0](research/GL0_RESULT.md) — 12 завершённых запусков; обучение памяти не установлено.
+- [Передача на проверку](research/HYPODIVE_BUILDER_HANDOFF.md) — код, проверки, коммиты и ограничения.
 
 Еженедельный обзор литературы автоматически не настроен. Удалённый Git-репозиторий
 и публикации не создавались. Ising Engine не требуется для запуска лаборатории.
