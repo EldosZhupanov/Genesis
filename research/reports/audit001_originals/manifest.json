@@ -1,0 +1,69 @@
+{
+  "audit_id": "audit_001",
+  "date": "2026-11-16",
+  "scope": "Existing prior-agent artifacts, not the three missing full NotebookLM documents",
+  "full_notebooklm_report_bodies_found": 0,
+  "requested_full_documents": 3,
+  "records": [
+    {
+      "source": "GENESIS_STATUS.md",
+      "snapshot": "01_GENESIS_STATUS.md.input.txt",
+      "sha256": "d349226b89d1e1d4d95d7a998e2107d46a9cf2aa62407d2d26ff771541752c44",
+      "bytes": 18617
+    },
+    {
+      "source": "research/reports/RPT-001-foundation-architecture-review.md",
+      "snapshot": "02_RPT-001-foundation-architecture-review.md.input.txt",
+      "sha256": "f0b1a989111362bf5ca79a735bc937310c444161d2b0ce0797cdca757c113691",
+      "bytes": 8018
+    },
+    {
+      "source": "research/sources/VERIFICATION_REGISTRY.md",
+      "snapshot": "03_VERIFICATION_REGISTRY.md.input.txt",
+      "sha256": "a510ae7a10b9679d00de2fc036cc3b2955595c559ca1bdc023bb5caaea262c9a",
+      "bytes": 33308
+    },
+    {
+      "source": "research/hypotheses/HYP-001-gated-delta-hybrid.md",
+      "snapshot": "04_HYP-001-gated-delta-hybrid.md.input.txt",
+      "sha256": "93923ef252052cc0ee01183d23ef28e3e90b9931432ccf8d4a51b5010c065af0",
+      "bytes": 5145
+    },
+    {
+      "source": "research/literature_matrix.csv",
+      "snapshot": "05_literature_matrix.csv.input.txt",
+      "sha256": "cf54459bbcba7c699687c54f34a7029b1ede5a28bc3d95980929678fcac03d21",
+      "bytes": 12144
+    },
+    {
+      "source": "experiments/EXP-001/PROTOCOL.md",
+      "snapshot": "06_PROTOCOL.md.input.txt",
+      "sha256": "4ac7c197029e9f0e9d3a3d35951aec202fbf26e5c1bc597d74d2d9ac54cb30d0",
+      "bytes": 11854
+    },
+    {
+      "source": "experiments/EXP-001/config_exp001.json",
+      "snapshot": "07_config_exp001.json.input.txt",
+      "sha256": "705cbb10ba9d84aebc1893a780091478c9be50a53ee36cfd91faaca8604b8f45",
+      "bytes": 803
+    },
+    {
+      "source": "src/genesis/exp001_models.py",
+      "snapshot": "08_exp001_models.py.input.txt",
+      "sha256": "12e3a6efca806ccab83ca93d02288cd586d15e6393e56318ff3dc6a4b058dc35",
+      "bytes": 12885
+    },
+    {
+      "source": "src/benchmarks/associative_recall.py",
+      "snapshot": "09_associative_recall.py.input.txt",
+      "sha256": "9955688dfb7d56e408d71d82090270ca6b80edae1cc574368bab9e1b7473f26b",
+      "bytes": 5350
+    },
+    {
+      "source": "experiments/EXP-001/test_exp001_minimal.py",
+      "snapshot": "10_test_exp001_minimal.py.input.txt",
+      "sha256": "2b4c43edee77ddca2b81011e2b61f73cd63f0880fdd7a57dbf5d576015f9edb6",
+      "bytes": 6680
+    }
+  ]
+}

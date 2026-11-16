@@ -1,0 +1,99 @@
+# GENESIS LAB — Сводный статус исследовательской инфраструктуры (`GENESIS_STATUS.md`)
+
+- **Дата обновления:** `2026-11-16`
+- **Рабочий каталог:** [`/home/eldos/genesis_lab`](file:///home/eldos/genesis_lab)
+- **Режим выполнения:** Развёртывание инфраструктуры, верификация первоисточников и минимальные модульные тесты инвариантов (**без запуска дорогостоящего обучения**).
+
+---
+
+## 1. Выполненная работа (Задания 001–007)
+
+1. **Задание 001 (Единый исследовательский репозиторий):**
+   - Проверено существующее содержимое `/home/eldos/genesis_lab`. Все ранее созданные файлы стенда `GL0` (`genesis_lab/*.py`, `configs/smoke.json`, `results/gl0_smoke/`, `tests/test_lab.py`) и артефакты аудита (`research/HYPODIVE_TRIAGE.md`, `tools/audit_antigravity.py`, `results/antigravity_audit_001/`) сохранены без потери данных и без нарушения их SHA-256 хэшей.
+   - Развёрнута полная целевая структура каталогов (`research/{sources,reports,hypotheses}`, `architectures/{transformer,delta_memory,recurrent,hybrid}`, `experiments/{EXP-001,templates}`, `src/{genesis,benchmarks}`, `results/`, `decisions/`, `scripts/`, `infrastructure/`).
+2. **Задание 002 (Интеграция NotebookLM):**
+   - Проверена доступность браузерного управления: в текущей WSL2-сессии агента отсутствует прямой CDP-мост к открытой пользовательской вкладке браузера Windows; обход авторизации или запрос паролей не выполнялись.
+   - Библиографические идентификаторы, постоянные ссылки и верифицированные выводы сохранены локально в `research/sources/VERIFICATION_REGISTRY.md` и `research/notebooklm_sources.txt`.
+3. **Задание 003 (Сохранение первого отчёта `RPT-001`):**
+   - Создан документ [`research/reports/RPT-001-foundation-architecture-review.md`](research/reports/RPT-001-foundation-architecture-review.md) с обязательными метаданными (`Дата получения`, `Источник`, `Статус: NOT VERIFIED`, `Список утверждений для проверки`).
+   - В строгом соответствии с правилом *«Используй полный текст отчёта, который предоставит пользователь. Не восстанавливай отсутствующие фрагменты по памяти»*, раздел сырого текста оставлен как явный слот для прямой вставки текста пользователем (поскольку в текущем сообщении текст отчёта NotebookLM не был приложен).
+4. **Задание 004 (Научная верификация 9 утверждений и 12 архитектур):**
+   - В [`research/sources/VERIFICATION_REGISTRY.md`](research/sources/VERIFICATION_REGISTRY.md) найдены и сверены первоисточники (arXiv ID / DOI, даты, уравнения, экспериментальные условия, открытый код и статус `VERIFIED` / `AUTHOR-CLAIM` / `UNVERIFIED` / `CONTRADICTED`).
+5. **Задание 005 (Матрица архитектур):**
+   - Создана таблица [`research/literature_matrix.csv`](research/literature_matrix.csv) со всеми 14 обязательными полями без заполнения неизвестных величин догадками.
+6. **Задание 006 (Протокол и минимальные тесты `EXP-001`):**
+   - Подготовлены технический план [`experiments/EXP-001/PROTOCOL.md`](experiments/EXP-001/PROTOCOL.md), конфигурация [`experiments/EXP-001/config_exp001.json`](experiments/EXP-001/config_exp001.json), модульные реализации 4 моделей (`CausalTransformer`, `GRU`, канонический `GatedDeltaNet`, `HybridTransformerGDN`) в [`src/genesis/exp001_models.py`](src/genesis/exp001_models.py), генератор `OverwriteRecallTask` с независимыми потоками `train`/`val`/`test` и враждебным контролем `shuffle_query_control` в [`src/benchmarks/associative_recall.py`](src/benchmarks/associative_recall.py), и минимальный тестовый набор [`experiments/EXP-001/test_exp001_minimal.py`](experiments/EXP-001/test_exp001_minimal.py).
+7. **Задание 007 (Инженерные правила):**
+   - Все 9 обязательных инженерных правил интегрированы в [`AGENTS.md`](AGENTS.md) с сохранением исходных правил репозитория.
+
+---
+
+## 2. Реестр созданных и обновлённых файлов
+
+| Путь файла | Статус | Назначение |
+|---|---|---|
+| [`AGENTS.md`](AGENTS.md) | Дополнен (без перезаписи) | Инженерные правила лаборатории (правила 1–9 Задания 007) |
+| [`README.md`](README.md) | Дополнен (без перезаписи) | Навигация по `GL0` и `RESEARCH INFRASTRUCTURE 001` |
+| [`GENESIS_STATUS.md`](GENESIS_STATUS.md) | Создан | Сводный статус, матрица проверки и резюме для GPT-6 |
+| [`research/reports/RPT-001-foundation-architecture-review.md`](research/reports/RPT-001-foundation-architecture-review.md) | Создан | Метаданные `NOT VERIFIED`, чеклист 9 утверждений и слот под полный текст отчёта |
+| [`research/sources/VERIFICATION_REGISTRY.md`](research/sources/VERIFICATION_REGISTRY.md) | Создан | Полная верификация 9 целевых утверждений и 12 архитектур |
+| [`research/hypotheses/HYP-001-gated-delta-hybrid.md`](research/hypotheses/HYP-001-gated-delta-hybrid.md) | Создан | Опровержимые гипотезы `H1.1` и `H1.2` для `EXP-001` |
+| [`research/literature_matrix.csv`](research/literature_matrix.csv) | Создан | 14-колоночная таблица сравнения 14 архитектурных вариантов |
+| [`research/research_log.md`](research/research_log.md) | Создан | Хронологический журнал циклов `GL0`, аудита и `EXP-001` |
+| [`architectures/transformer/README.md`](architectures/transformer/README.md) | Создан | Спецификация `CausalTransformer` |
+| [`architectures/delta_memory/README.md`](architectures/delta_memory/README.md) | Создан | Спецификация канонического `GatedDeltaNet` ($S_t = \alpha_t S_{t-1}(I - \beta_t k_t k_t^\top) + \beta_t v_t k_t^\top$) |
+| [`architectures/recurrent/README.md`](architectures/recurrent/README.md) | Создан | Спецификация `GRU` и векторных рекуррентных моделей |
+| [`architectures/hybrid/README.md`](architectures/hybrid/README.md) | Создан | Спецификация `HybridTransformerGDN` и контрольных абляций |
+| [`src/genesis/__init__.py`](src/genesis/__init__.py) | Создан | Экспорт модельного пакета `genesis` |
+| [`src/genesis/exp001_models.py`](src/genesis/exp001_models.py) | Создан | Реализация 4 архитектур `EXP-001`, 5 абляций и точного учёта состояния |
+| [`src/benchmarks/__init__.py`](src/benchmarks/__init__.py) | Создан | Экспорт пакета бенчмарков |
+| [`src/benchmarks/associative_recall.py`](src/benchmarks/associative_recall.py) | Создан | Генератор `OverwriteRecallTask` (`train`/`val`/`test`), оракул и `shuffle_query_control` |
+| [`experiments/templates/PROTOCOL_TEMPLATE.md`](experiments/templates/PROTOCOL_TEMPLATE.md) | Создан | Стандартный шаблон пререгистрации экспериментов |
+| [`experiments/EXP-001/PROTOCOL.md`](experiments/EXP-001/PROTOCOL.md) | Создан | Технический план, оценка ресурсов и протокол `EXP-001` |
+| [`experiments/EXP-001/config_exp001.json`](experiments/EXP-001/config_exp001.json) | Создан | Конфигурация `EXP-001` (103k параметров ±3%, 3 сида, 5 абляций) |
+| [`experiments/EXP-001/test_exp001_minimal.py`](experiments/EXP-001/test_exp001_minimal.py) | Создан | Минимальные тесты алгебры GDN, каузальности, параметров и потоков данных |
+| [`decisions/DEC-001-infrastructure-integration.md`](decisions/DEC-001-infrastructure-integration.md) | Создан | Архитектурное решение о неразрушающей интеграции с `GL0` |
+| [`scripts/verify_exp001_minimal.sh`](scripts/verify_exp001_minimal.sh) | Создан | Единый скрипт запуска всех проверочных гейтов (`GL0` + аудит + `EXP-001`) |
+| [`infrastructure/ENVIRONMENT.md`](infrastructure/ENVIRONMENT.md) | Создан | Паспорт оборудования (RTX 4050, CUDA 13.0, Python 3.12) и интеграций |
+
+---
+
+## 3. Сводка проверенных и непроверенных источников (Задание 004)
+
+| Утверждение / Архитектура | Первоисточник (arXiv / DOI) | Статус проверки | Ключевой вывод верификации |
+|---|---|---|---|
+| **1. Impossibility Triangle** | Yan Zhou, 2026 (`arXiv:2605.05066`) | **`VERIFIED`** | Доказана несовместимость $O(1)$ времени шага, $O(1)$ размера состояния и $\Theta(T)$ ёмкости точного извлечения (через DPI и неравенство Фано: предел $O(\mathrm{poly}(d)/\log V)$). |
+| **2. Информационные границы RNN/SSM** | Jelassi et al., ICML 2024 (`arXiv:2402.01032`); Arora et al., ICLR 2024 (`arXiv:2312.04927`) | **`VERIFIED`** | Нижняя граница коммуникационной сложности: фиксированное состояние требует $\Omega(L \log_2 |\Sigma|)$ бит для копирования случайной строки длины $L$. |
+| **3. Gated DeltaNet & Gated DeltaNet-2** | Yang et al., ICLR 2025 (`arXiv:2412.06464`); Hatamizadeh, Choi, Kautz, 2026 (`arXiv:2605.22791`) | **`VERIFIED`** (формулы) / **`AUTHOR-CLAIM`** (бенчмарки) | В GDN-1 стирание и запись связаны единым скаляром $\beta_t$; в GDN-2 (`2605.22791`) они разделены на независимые поканальные гейты стирания $b_t$ и записи $w_t$. |
+| **4. Gated KalmaNet (GKA)** | Peng, Chattopadhyay, Zancato, Nunez, Xia, Soatto, 2025 (`arXiv:2511.21016`) | **`VERIFIED`** (метод) / **`AUTHOR-CLAIM`** (>10% LongQA) | Онлайн гребневая регрессия во время теста (фильтр Калмана с ковариацией ошибки); стабилизация в `bf16` через вход-зависимый гейтинг регуляризации и блочную **итерацию Чебышёва**. |
+| **5. ParaTTT и ускорение 32×** | Loo, Tumma, Rusch, Lechner, Amini, Rus, 2026 (`arXiv:2610.38255`) | **`AUTHOR-CLAIM`** / **`CONTRADICTED`** (если обобщено на всю модель) | **Критическое уточнение:** ускорение **32×** относится **только** к оценке внутренней траектории градиента памяти на 4K контексте (2 шага уточнения); сквозное ускорение обучения модели 340M составляет **4.9×**. |
+| **6. Фреймворк Miras** | Behrouz, Razaviyayn, Zhong, Mirrokni, 2025 (`arXiv:2504.13173`) | **`VERIFIED`** (теория) / **`UNVERIFIED`** (код закрыт) | Декомпозиция на 4 оси (Memory Architecture, Attentional Bias, Retention Gate, Online Optimizer) и модели Moneta, Yaad, Memora; официальный код Google Research не опубликован. |
+| **7. Фреймворк SEA** | Lee, Kim, Willette, Hwang, ICLR 2024 (`arXiv:2310.01777`) | **`VERIFIED`** (механизм) / **`AUTHOR-CLAIM`** (скорость) | Линейная оценка матрицы внимания $O(N)$ + Top-$k$ выбор динамической разреженной маски внимания. |
+| **8. StripedHyena 2** | Ku, Poli et al., 2025 (`arXiv:2503.01868`, Evo 2) | **`VERIFIED`** (код) / **`AUTHOR-CLAIM`** (40B замеры) | Мульти-гибрид из коротких явных (SE), средних регуляризованных (MR, Overlap-Add) и длинных неявных (LI) свёрток Hyena + Attention; открыт в `Zymrael/vortex` и `ArcInstitute/evo2`. |
+| **9. MatMul-Free LM (GPU, FPGA, Loihi 2)** | Zhu, Eshraghian et al., 2024 (`arXiv:2406.02528`); Abreu et al., 2025 (`arXiv:2503.18002`) | **`VERIFIED`** (GPU код) / **`AUTHOR-CLAIM`** (FPGA & Loihi 2) | GPU Triton-ядра и FPGA Stratix 10 (**13 Вт**, 23.8 tok/s на 1.3B) опубликованы в `2406.02528`; реализация на нейроморфном чипе **Intel Loihi 2** опубликована в отдельной работе `2503.18002`. |
+
+---
+
+## 4. Обнаруженные технические и методологические ограничения
+
+1. **Отсутствие полного сырого текста отчёта NotebookLM в промпте:** контейнер `RPT-001` создан со статусом `NOT VERIFIED`, но сам текст отчёта не реконструировался по памяти (ожидает прямой вставки пользователем).
+2. **Eager-реализация рекуррентного цикла Gated DeltaNet в PyTorch:** в `src/genesis/exp001_models.py` обновление $S_t$ вычисляется пошагово в цикле Python для математической прозрачности и точных абляций; поэтому прямое сравнение `wall-clock` скорости с оптимизированным C++/CUDA `scaled_dot_product_attention` отражает свойства реализации, а не предел блочного WY-алгоритма на Tensor Cores.
+3. **Обязательность предварительной квалификации обучения (Baseline Gate):** в `GL0` при 32 шагах обучения точность всех моделей оставалась на уровне случайного угадывания (3.125%). Любое сравнение архитектур в `EXP-001` валидно только после прохождения **Этапа 001-A** (доказательство того, что `causal_transformer` выучивает свежие привязки до $\ge 80\%$ на обучающей длине при падении точности на `shuffle_query_control`).
+
+---
+
+## 5. Краткий план `EXP-001`
+
+1. **Этап 001-A (Квалификация базового обучения, ~30 с на RTX 4050):** проверить сходимость `causal_transformer` на `OverwriteRecallTask` ($N_{\text{train}}=64$, 3 сида `101..103`, 400–600 шагов) и падение точности при `shuffle_query_control=True`.
+2. **Этап 001-B (Сравнение 4 архитектур и контрольных абляций, ~5–7 мин на RTX 4050):**
+   - Модели: `causal_transformer` (101,720), `gru` (101,080), `gated_deltanet` (102,952), `hybrid_transformer_gdn` (106,024) — выравнены вокруг `103,000` параметров с максимальным отклонением $2.94\% \le 3.0\%$.
+   - Абляции гибрида: `learned`, `fixed_half`, `attention_only`, `gdn_only`, `no_delta_rule`.
+   - Оценка на независимом `split="test"` при длинах `64, 128, 256, 512, 1024`.
+
+---
+
+## 6. Вопросы, требующие решения пользователя и GPT-6
+
+1. **Вставка полного текста отчёта NotebookLM в `RPT-001`:** пожалуйста, пришлите полный сырой текст отчёта из вашей вкладки NotebookLM, чтобы мы поместили его дословно в [`research/reports/RPT-001-foundation-architecture-review.md`](research/reports/RPT-001-foundation-architecture-review.md) и проверили, какой именно вариант расшифровки аббревиатуры **SEA** использовал ваш блокнот (по умолчанию верифицирован `arXiv:2310.01777` — *SEA: Sparse Linear Attention with Estimated Attention Mask*, ICLR 2024).
+2. **Разрешение на запуск Этапа 001-A / 001-B на GPU:** подтверждаете ли вы запуск квалификационного прогона **Этапа 001-A** (~30 секунд на локальной RTX 4050) и последующего основного сравнения **Этапа 001-B** (~5–7 минут) по конфигурации [`experiments/EXP-001/config_exp001.json`](experiments/EXP-001/config_exp001.json)?
+3. **Выбор расширения для Gated DeltaNet во второй фазе:** следует ли после базового `EXP-001` добавить отдельным контролируемым вариантом разделение поканальных гейтов стирания и записи из **Gated DeltaNet-2** (`arXiv:2605.22791`)?

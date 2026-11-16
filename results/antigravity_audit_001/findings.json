@@ -1,0 +1,46 @@
+{
+  "source_sha256": "4056caab4552c7b737622c6d7495c2b3674f1de309d50b8a2a50ef42f364845f",
+  "python": "3.12.13",
+  "torch": "2.13.0+cu130",
+  "device": "cpu",
+  "threads": 1,
+  "seed": 101,
+  "training_steps": 0,
+  "classes_defined": [
+    "ExperimentConfig",
+    "RMSNorm",
+    "SwiGLUFFN",
+    "CausalSelfAttentionBlock",
+    "SelectiveSSMBlock",
+    "SurpriseGatedDeltaBlock"
+  ],
+  "missing_full_models": [
+    "TransformerBaseline",
+    "GRUBaseline",
+    "SSMBaseline",
+    "SGGDNHybrid"
+  ],
+  "cbp_default_mature_192_resets": 0,
+  "cbp_forced_resets": 1,
+  "cbp_forced_incoming_weights_unchanged": true,
+  "cbp_forced_max_output_jump": 15.71221923828125,
+  "hypothetical_stream_state_bf16_batch1_per_layer": {
+    "transformer_bytes": 524288,
+    "reported_hybrid_bytes": 24576,
+    "including_momentum_and_error_bytes": 32776,
+    "reported_ratio": 21.333333333333332,
+    "corrected_ratio": 15.996094703441543,
+    "excludes_parameters_activations_workspace": true,
+    "streaming_api_implemented": false
+  },
+  "scalar_recurrence_counterexample": {
+    "implemented": 0.0,
+    "gated_delta": 0.25
+  },
+  "gate_counterexample_base0_running_error1": {
+    "predictable_error0": 0.10504496931233501,
+    "unpredictable_error100": 0.6224593312018546,
+    "meaning": "Prediction error alone does not establish task relevance"
+  },
+  "counterexample_checks": "PASS"
+}

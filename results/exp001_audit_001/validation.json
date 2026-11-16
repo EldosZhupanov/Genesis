@@ -1,0 +1,76 @@
+{
+  "audit_id": "audit_001",
+  "date": "2026-11-16",
+  "base_git_commit": "ed89fac",
+  "code_identity": "Dirty/untracked integration; exact checked input hashes in reports/audit001_originals/manifest.json",
+  "commands": [
+    {
+      "command": "bash scripts/verify_exp001_minimal.sh",
+      "exit_code": 0,
+      "outcome": "27 passed in 19.35s; audit_antigravity PASS"
+    },
+    {
+      "command": ".venv/bin/python -m pytest -q",
+      "exit_code": 0,
+      "outcome": "18 passed in 22.64s (default GL0 discovery only)"
+    },
+    {
+      "command": ".venv/bin/python tools/audit_exp001.py",
+      "exit_code": 0,
+      "outcome": "counterexample_checks PASS; 0 optimizer steps; CPU"
+    },
+    {
+      "command": ".venv/bin/python -m genesis_lab.analyze results/gl0_smoke",
+      "exit_code": 0,
+      "outcome": "PASS, 12 historical complete runs; no failed runs"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  ],
+  "integrity": "10 archived snapshot hashes verified; 9 historical source artifacts unchanged; live GENESIS_STATUS intentionally superseded",
+  "local_links": "audit/status/amendment local links verified",
+  "training_launched": false,
+  "new_gpu_measurement": false,
+  "key_primary_sources": [
+    {
+      "url": "https://arxiv.org/abs/2605.05066v2",
+      "finding": "WITHDRAWN 2026-08-06; main theorem invalidated by author notice"
+    },
+    {
+      "url": "https://arxiv.org/html/2610.38255v1",
+      "finding": "32x inner-loop; 4.9x full340M on 8 MI325X"
+    },
+    {
+      "url": "https://arxiv.org/html/2412.06464v3",
+      "finding": "Canonical update versus additional full-block components distinguished"
+    },
+    {
+      "url": "https://arxiv.org/html/2511.21016v3",
+      "finding": "KF/steady-state ridge/regularization/Chebyshev; numerical claims not independently reproduced"
+    },
+    {
+      "url": "https://arxiv.org/html/2310.01777v2",
+      "finding": "Compressed TxK estimate; not explicit full TxT matrix in linear cost"
+    },
+    {
+      "url": "https://arxiv.org/html/2406.02528v7",
+      "finding": "Updated main paper already includes Loihi2; version matters"
+    }
+  ],
+  "unresolved": [
+    "Three raw research report bodies unavailable",
+    "GENESIS Core-1 specification unavailable",
+    "EXP-001 runner not implemented/qualified"
+  ],
+  "independent_read_only_review": {
+    "reviewer": "/root/ca003_reviewer",
+    "status": "PASS",
+    "kind": "agent review, not external peer review",
+    "replayed_checks_match_saved_json": true,
+    "snapshots_verified": 10,
+    "material_blockers": [],
+    "remaining_constraint": "Future runner must enforce overlap checks and source/config/corpus freeze; holdout protection is currently procedural."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "audit_id": "audit_001",
+  "training_steps": 0,
+  "device": "cpu",
+  "python": "3.12.13",
+  "torch": "2.13.0+cu130",
+  "seed": 101,
+  "diagnostic_corpus": {
+    "seed": 77001,
+    "split": "test",
+    "length": 64,
+    "examples": 1024,
+    "status": "EXPOSED_DIAGNOSTIC_NOT_HOLDOUT",
+    "query_targets_overwritten_key": 234,
+    "first_write_predictions_correct": 790,
+    "dictionary_oracle_correct": 1024,
+    "shuffled_query_old_label_matches_new_oracle": 29
+  },
+  "gdn_dense_formula_max_abs_error_float64": 2.220446049250313e-16,
+  "matched_main_models": {
+    "causal_transformer": {
+      "width": 76,
+      "parameters": 101720,
+      "relative_error": 0.012427184466019418
+    },
+    "gru": {
+      "width": 68,
+      "parameters": 101080,
+      "relative_error": 0.018640776699029128
+    },
+    "gated_deltanet": {
+      "width": 76,
+      "parameters": 102952,
+      "relative_error": 0.00046601941747572817
+    },
+    "hybrid_transformer_gdn": {
+      "width": 52,
+      "parameters": 106024,
+      "relative_error": 0.029359223300970873
+    }
+  },
+  "hybrid_ablation_loss_connectivity": {
+    "learned": {
+      "nominal_parameters": 106024,
+      "parameters_connected_to_loss": 106024
+    },
+    "fixed_half": {
+      "nominal_parameters": 106024,
+      "parameters_connected_to_loss": 95104
+    },
+    "attention_only": {
+      "nominal_parameters": 106024,
+      "parameters_connected_to_loss": 49848
+    },
+    "gdn_only": {
+      "nominal_parameters": 106024,
+      "parameters_connected_to_loss": 50696
+    },
+    "no_delta_rule": {
+      "nominal_parameters": 106024,
+      "parameters_connected_to_loss": 106024
+    }
+  },
+  "runner_status": "No EXP-001 training runner was supplied or exercised in this audit",
+  "source_sha256": {
+    "src/genesis/exp001_models.py": "12e3a6efca806ccab83ca93d02288cd586d15e6393e56318ff3dc6a4b058dc35",
+    "src/benchmarks/associative_recall.py": "9955688dfb7d56e408d71d82090270ca6b80edae1cc574368bab9e1b7473f26b",
+    "experiments/EXP-001/config_exp001.json": "705cbb10ba9d84aebc1893a780091478c9be50a53ee36cfd91faaca8604b8f45",
+    "tools/audit_exp001.py": "8325a58b963963f6fb6e3ef4844d17f9025968f7a4071d5977a9d3657d7901d7"
+  },
+  "counterexample_checks": "PASS"
+}

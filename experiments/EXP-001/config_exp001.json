@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP-001",
+  "purpose": "exploratory_qualification",
+  "status": "NOT_EXECUTED_AWAITING_APPROVAL",
+  "task": {
+    "keys": 16,
+    "values": 32,
+    "noise": 16,
+    "pairs": 4,
+    "overwrites": 1
+  },
+  "families": [
+    "causal_transformer",
+    "gru",
+    "gated_deltanet",
+    "hybrid_transformer_gdn"
+  ],
+  "hybrid_ablations": [
+    "learned",
+    "fixed_half",
+    "attention_only",
+    "gdn_only",
+    "no_delta_rule"
+  ],
+  "target_parameters": 103000,
+  "parameter_tolerance": 0.03,
+  "layers": 2,
+  "heads": 4,
+  "window": 32,
+  "seeds": [101, 102, 103],
+  "data_seed": 77001,
+  "train_length": 64,
+  "steps": 600,
+  "batch_size": 16,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "eval_lengths": [64, 128, 256, 512, 1024],
+  "eval_examples": 128,
+  "budget_seconds": 1200
+}

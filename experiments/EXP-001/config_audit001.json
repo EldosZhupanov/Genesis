@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP-001",
+  "amendment": "AUDIT_AMENDMENT_001",
+  "status": "PROSPECTIVE_DESIGN_EXECUTION_BLOCKED_ON_RUNNER",
+  "training_authorized_in_task002": false,
+  "task": {"keys": 16, "values": 32, "noise": 16, "pairs": 4, "overwrites": 1},
+  "target_parameters": 103000,
+  "parameter_tolerance_from_common_target": 0.03,
+  "layers": 2,
+  "heads": 4,
+  "window": 32,
+  "primary_families": ["causal_transformer", "gated_deltanet", "hybrid_transformer_gdn"],
+  "widths": {"causal_transformer": 76, "gated_deltanet": 76, "hybrid_transformer_gdn": 52},
+  "qualification": {
+    "family": "causal_transformer", "seeds": [101, 102, 103], "data_seed": 88103,
+    "steps": 400, "eval_split": "val", "eval_examples": 512,
+    "overwrite_fraction": 0.5, "wall_budget_seconds_total": 360,
+    "gate_each_seed": {"normal_accuracy_min": 0.8, "overwrite_accuracy_min": 0.8,
+      "counterfactual_correct_label_accuracy_min": 0.8, "stale_target_accuracy_max": 0.35}
+  },
+  "comparison": {
+    "seeds": [201, 202, 203], "data_seed": 88109, "steps": 600,
+    "eval_split": "test", "eval_lengths": [64, 128, 256, 512, 1024],
+    "eval_examples_per_length": 128, "overwrite_fraction": 0.5,
+    "wall_budget_seconds_total": 1200,
+    "primary_endpoint": "mean_seed_hybrid_minus_gdn_accuracy_overwritten_query_T1024",
+    "statistical_scope": "EXPLORATORY_NO_SIGNIFICANCE_CLAIM"
+  },
+  "train_length": 64,
+  "batch_size": 16,
+  "eval_batch_size": 1,
+  "optimizer": {"name": "AdamW", "lr": 0.001, "betas": [0.9, 0.999],
+    "eps": 1e-8, "weight_decay": 0.01, "schedule": "none", "clip_grad_norm": 1.0},
+  "dtype": "float32",
+  "autocast": false,
+  "tf32": false,
+  "gpu_allocation_limit_bytes": 5368709120,
+  "hybrid_eval_only_lesions": ["learned", "fixed_half", "attention_only", "gdn_only", "no_delta_rule"],
+  "simple_controls": ["dictionary_last_write_oracle", "first_write_rule", "most_recent_write_value_rule"]
+}
