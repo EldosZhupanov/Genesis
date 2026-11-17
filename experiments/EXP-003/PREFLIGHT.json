@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "regression_command": ".venv/bin/python -m pytest -q -k 'not test_small_batch_can_be_fitted and not test_runner_persistence_timeout_and_no_overwrite'",
+  "regression": {
+    "passed": 78,
+    "deselected": 5,
+    "elapsed_seconds": 37.85,
+    "reason_deselected": "User forbids neural training; four legacy120step overfit parametrizations and one optimizer-runner test excluded without editing frozen tests."
+  },
+  "exp003_focused": {
+    "passed": 16,
+    "elapsed_seconds": 4.52
+  },
+  "protected_files_matching": 197,
+  "new_training_runs": 0,
+  "architecture_or_checkpoint_changes": false,
+  "independent_review": "PRE_RUN_REVIEW.json PASS, exact source hash",
+  "development_failures_retained": [
+    {
+      "stage": "first focused test pass, before freeze",
+      "result": "1failed,8passed,5errors in4.79s",
+      "cause": "_encode positional layout argument collided with layout metadata keyword",
+      "correction": "renamed parameter layout_schema; no mathematical comparison/gate changed",
+      "regression": "Existing generator/metadata/oracle tests exercise corrected path"
+    }
+  ]
+}

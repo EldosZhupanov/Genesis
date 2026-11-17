@@ -1,0 +1,61 @@
+{
+  "task": "EXP-003 Q1 CPU feasibility only",
+  "date_utc": "2026-11-17T06:52:13.936065+00:00",
+  "status": "PASS",
+  "reviewer": "/root/q1_design_reviewer",
+  "type": "independent read-only agent code/data review, not external peer review",
+  "source_sha256": {
+    "experiments/EXP-003/graph_design.py": "c28240edd89e39c5a0f37a3cfdd86ba7a12be62200001443321f4c1d4d27984f",
+    "experiments/EXP-003/PROTOCOL_DRAFT.md": "7602459d3a4d837585b8e524b9961a4afa22080e5a114290d79a8cd4a9fc35aa",
+    "experiments/EXP-003/tests/test_graph_design.py": "f0bbe4219e78ea408a1fbf1574a6a877d07d2626a216454895e5321935181b16",
+    "experiments/EXP-003/PROTECTED.json": "b2b67781a034f65a69c592ae2d01e655387f774bd45dbfd2d7522f0037dfcb2b",
+    "pyproject.toml": "b9cc432e47db35443947462f5e2b1d6c505bdd51081d2c42b7167b6f352b0317"
+  },
+  "independent_checks": {
+    "bipartition_preserving_nonisomorphism": true,
+    "connected_3_regular_15_edges_both": true,
+    "normalized_lambda2": [
+      0.4606553370833687,
+      0.3333333333333335
+    ],
+    "cycle_counts": [
+      {
+        "4": 5,
+        "6": 15,
+        "8": 25,
+        "10": 8
+      },
+      {
+        "4": 6,
+        "6": 12,
+        "8": 24,
+        "10": 12
+      }
+    ],
+    "labels_checked_with_independent_parser": 16544,
+    "parser_scope": "two cycles per arm per train/validation split plus shared suites",
+    "primary_common_unseen_queries": 656,
+    "counterfactual_pairs": 96,
+    "overwrite_cases_each": 160,
+    "protected_hashes_matching": 197,
+    "focused_tests": "16 PASS",
+    "write_key_and_value_frequencies_each": 288,
+    "fact_query_distance_counts": {
+      "9": 180,
+      "15": 180,
+      "17": 180,
+      "18": 180,
+      "23": 360,
+      "24": 180,
+      "29": 180
+    }
+  },
+  "blocking_issues": [],
+  "resolved_condition": "Freeze a single independent key/value relabeling for the WHOLE train/test replicate, never redraw arbitrarily per cycle.",
+  "limits": [
+    "No neural-training or efficacy verdict",
+    "No isolated lambda2 causal claim",
+    "No proven world novelty",
+    "Equal budgets mean declared operation shapes, not measured wall time"
+  ]
+}

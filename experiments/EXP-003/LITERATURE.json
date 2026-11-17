@@ -1,0 +1,36 @@
+{
+  "date_local": "2026-11-17",
+  "primary_sources": [
+    {
+      "title": "A Percolation Model of Emergence: Analyzing Transformers Trained on a Formal Language",
+      "url": "https://arxiv.org/html/2408.12578v2",
+      "served_version": "2408.12578v2",
+      "sha256": "f3a3e2ddfb283500b2c24840f79e1b1a94be51eb606ef24f57ac0c0b648b53b3",
+      "bytes": 589213,
+      "checked_sections": [
+        "4-7",
+        "Appendix A.3; definition and propagation model"
+      ],
+      "scope": "Targeted methods/nearest-art check, not a replication or full new survey"
+    },
+    {
+      "title": "Biregular Sparse Initialization Shifts the Rate and Shape of Compositional Escape in Sequential Arithmetic Curricula",
+      "url": "https://openreview.net/attachment?id=rVk2CBi14h&name=pdf",
+      "status": "primary search-indexed first page/abstract verified; full fetch blocked403",
+      "publication": "CompLearn ICML2026 workshop, confirmed official workshop listing",
+      "publication_url": "https://compositional-learning.github.io/",
+      "distinction": "Weight-mask topology, not degree-matched training binding support; no numerical claim adopted from inaccessible full text"
+    }
+  ],
+  "previous_checked_sources": [
+    "https://arxiv.org/html/2505.20896v2",
+    "https://arxiv.org/html/2505.20278v3",
+    "https://arxiv.org/html/2611.13498v2"
+  ],
+  "search_scope": [
+    "compositional generalization bipartite graph training",
+    "transformer generalization spectral gap training data",
+    "bipartite graph entities and properties"
+  ],
+  "novelty_status": "INCREMENTAL design; world priority unverified"
+}
