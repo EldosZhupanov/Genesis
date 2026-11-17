@@ -1,0 +1,8 @@
+{
+  "observation": "post-run environment supplement, no training or GPU kernels",
+  "cpu": "AMD Ryzen 7 170 with Radeon Graphics",
+  "ram_bytes": 9373356032,
+  "os": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "gpu_driver": "NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141 MiB",
+  "instrument_commit": "8650fa1f66566e4430ba240d5ff89b5ef71eec19"
+}

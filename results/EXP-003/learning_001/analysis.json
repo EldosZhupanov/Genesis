@@ -1,0 +1,505 @@
+{
+  "arms": [
+    {
+      "counterfactual": {
+        "both_correct": 6,
+        "both_correct_accuracy": 0.0625,
+        "change_rate": 0.71875,
+        "pairs": 96,
+        "per_first_focus_key": {
+          "3": {
+            "both_correct": 2,
+            "pairs": 32,
+            "predictions_changed": 17
+          },
+          "6": {
+            "both_correct": 4,
+            "pairs": 32,
+            "predictions_changed": 32
+          },
+          "7": {
+            "both_correct": 0,
+            "pairs": 32,
+            "predictions_changed": 20
+          }
+        },
+        "predictions_changed": 69
+      },
+      "distance": {
+        "15": {
+          "correct": 330,
+          "total": 500
+        },
+        "17": {
+          "correct": 344,
+          "total": 500
+        },
+        "18": {
+          "correct": 359,
+          "total": 500
+        },
+        "23": {
+          "correct": 701,
+          "total": 1000
+        },
+        "24": {
+          "correct": 345,
+          "total": 500
+        },
+        "29": {
+          "correct": 343,
+          "total": 500
+        },
+        "9": {
+          "correct": 339,
+          "total": 500
+        }
+      },
+      "lookup": {
+        "accuracy": 0.69025,
+        "chance": 0.2,
+        "constant_accuracy": 0.2,
+        "constant_correct": 800,
+        "correct": 2761,
+        "dictionary_accuracy": 1.0,
+        "exact_sequences": 989,
+        "key_only_accuracy": 0.2,
+        "key_only_correct": 800,
+        "per_key": {
+          "3": {
+            "accuracy": 0.66375,
+            "correct": 531,
+            "total": 800
+          },
+          "4": {
+            "accuracy": 0.76125,
+            "correct": 609,
+            "total": 800
+          },
+          "5": {
+            "accuracy": 0.61,
+            "correct": 488,
+            "total": 800
+          },
+          "6": {
+            "accuracy": 0.7575,
+            "correct": 606,
+            "total": 800
+          },
+          "7": {
+            "accuracy": 0.65875,
+            "correct": 527,
+            "total": 800
+          }
+        },
+        "sequence_exact": 0.4945,
+        "sequences": 2000,
+        "total": 4000
+      },
+      "overwrite": {
+        "overwrite_seen": {
+          "accuracy": 0.659375,
+          "chance": 0.2,
+          "constant_accuracy": 0.2,
+          "constant_correct": 64,
+          "correct": 211,
+          "dictionary_accuracy": 1.0,
+          "exact_sequences": 51,
+          "key_only_accuracy": 0.4,
+          "key_only_correct": 128,
+          "overwritten_focus_accuracy": 0.31875,
+          "per_key": {
+            "3": {
+              "accuracy": 1.0,
+              "correct": 64,
+              "total": 64
+            },
+            "4": {
+              "accuracy": 0.578125,
+              "correct": 37,
+              "total": 64
+            },
+            "5": {
+              "accuracy": 0.5,
+              "correct": 32,
+              "total": 64
+            },
+            "6": {
+              "accuracy": 0.609375,
+              "correct": 39,
+              "total": 64
+            },
+            "7": {
+              "accuracy": 0.609375,
+              "correct": 39,
+              "total": 64
+            }
+          },
+          "sequence_exact": 0.31875,
+          "sequences": 160,
+          "total": 320
+        },
+        "overwrite_unseen": {
+          "accuracy": 0.496875,
+          "chance": 0.2,
+          "constant_accuracy": 0.2,
+          "constant_correct": 64,
+          "correct": 159,
+          "dictionary_accuracy": 1.0,
+          "exact_sequences": 2,
+          "key_only_accuracy": 0.1,
+          "key_only_correct": 32,
+          "overwritten_focus_accuracy": 0.0125,
+          "per_key": {
+            "3": {
+              "accuracy": 0.46875,
+              "correct": 30,
+              "total": 64
+            },
+            "4": {
+              "accuracy": 0.5,
+              "correct": 32,
+              "total": 64
+            },
+            "5": {
+              "accuracy": 0.5,
+              "correct": 32,
+              "total": 64
+            },
+            "6": {
+              "accuracy": 0.515625,
+              "correct": 33,
+              "total": 64
+            },
+            "7": {
+              "accuracy": 0.5,
+              "correct": 32,
+              "total": 64
+            }
+          },
+          "sequence_exact": 0.0125,
+          "sequences": 160,
+          "total": 320
+        }
+      },
+      "per_binding": {
+        "0,3": {
+          "accuracy": 0.125,
+          "correct": 10,
+          "total": 80
+        },
+        "0,4": {
+          "accuracy": 0.175,
+          "correct": 14,
+          "total": 80
+        },
+        "1,1": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 88
+        },
+        "2,2": {
+          "accuracy": 0.1590909090909091,
+          "correct": 14,
+          "total": 88
+        },
+        "3,0": {
+          "accuracy": 0.6875,
+          "correct": 55,
+          "total": 80
+        },
+        "3,1": {
+          "accuracy": 0.2,
+          "correct": 16,
+          "total": 80
+        },
+        "4,2": {
+          "accuracy": 0.4875,
+          "correct": 39,
+          "total": 80
+        },
+        "4,3": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 80
+        }
+      },
+      "primary_baselines": {
+        "chance": 0.2,
+        "constant": 0.1249999999999998,
+        "dictionary": 1.0,
+        "key_only": 0.0,
+        "support_complement": 0.5000000000000053
+      },
+      "primary_conditional_95": [
+        0.17619123546925214,
+        0.2823314918034751
+      ],
+      "primary_macro": 0.22926136363636362,
+      "seen": {
+        "common_seen_correct": 2060,
+        "common_seen_total": 2080,
+        "own_seen_correct": 2373,
+        "own_seen_total": 2400
+      }
+    },
+    {
+      "counterfactual": {
+        "both_correct": 27,
+        "both_correct_accuracy": 0.28125,
+        "change_rate": 0.5520833333333334,
+        "pairs": 96,
+        "per_first_focus_key": {
+          "3": {
+            "both_correct": 4,
+            "pairs": 32,
+            "predictions_changed": 12
+          },
+          "6": {
+            "both_correct": 0,
+            "pairs": 32,
+            "predictions_changed": 10
+          },
+          "7": {
+            "both_correct": 23,
+            "pairs": 32,
+            "predictions_changed": 31
+          }
+        },
+        "predictions_changed": 53
+      },
+      "distance": {
+        "15": {
+          "correct": 345,
+          "total": 500
+        },
+        "17": {
+          "correct": 341,
+          "total": 500
+        },
+        "18": {
+          "correct": 352,
+          "total": 500
+        },
+        "23": {
+          "correct": 694,
+          "total": 1000
+        },
+        "24": {
+          "correct": 352,
+          "total": 500
+        },
+        "29": {
+          "correct": 342,
+          "total": 500
+        },
+        "9": {
+          "correct": 342,
+          "total": 500
+        }
+      },
+      "lookup": {
+        "accuracy": 0.692,
+        "chance": 0.2,
+        "constant_accuracy": 0.2,
+        "constant_correct": 800,
+        "correct": 2768,
+        "dictionary_accuracy": 1.0,
+        "exact_sequences": 1025,
+        "key_only_accuracy": 0.2,
+        "key_only_correct": 800,
+        "per_key": {
+          "3": {
+            "accuracy": 0.6675,
+            "correct": 534,
+            "total": 800
+          },
+          "4": {
+            "accuracy": 0.59375,
+            "correct": 475,
+            "total": 800
+          },
+          "5": {
+            "accuracy": 0.71,
+            "correct": 568,
+            "total": 800
+          },
+          "6": {
+            "accuracy": 0.59875,
+            "correct": 479,
+            "total": 800
+          },
+          "7": {
+            "accuracy": 0.89,
+            "correct": 712,
+            "total": 800
+          }
+        },
+        "sequence_exact": 0.5125,
+        "sequences": 2000,
+        "total": 4000
+      },
+      "overwrite": {
+        "overwrite_seen": {
+          "accuracy": 0.725,
+          "chance": 0.2,
+          "constant_accuracy": 0.2,
+          "constant_correct": 64,
+          "correct": 232,
+          "dictionary_accuracy": 1.0,
+          "exact_sequences": 72,
+          "key_only_accuracy": 0.4,
+          "key_only_correct": 128,
+          "overwritten_focus_accuracy": 0.45,
+          "per_key": {
+            "3": {
+              "accuracy": 0.609375,
+              "correct": 39,
+              "total": 64
+            },
+            "4": {
+              "accuracy": 0.765625,
+              "correct": 49,
+              "total": 64
+            },
+            "5": {
+              "accuracy": 0.8125,
+              "correct": 52,
+              "total": 64
+            },
+            "6": {
+              "accuracy": 0.53125,
+              "correct": 34,
+              "total": 64
+            },
+            "7": {
+              "accuracy": 0.90625,
+              "correct": 58,
+              "total": 64
+            }
+          },
+          "sequence_exact": 0.45,
+          "sequences": 160,
+          "total": 320
+        },
+        "overwrite_unseen": {
+          "accuracy": 0.459375,
+          "chance": 0.2,
+          "constant_accuracy": 0.2,
+          "constant_correct": 64,
+          "correct": 147,
+          "dictionary_accuracy": 1.0,
+          "exact_sequences": 0,
+          "key_only_accuracy": 0.2,
+          "key_only_correct": 64,
+          "overwritten_focus_accuracy": 0.0,
+          "per_key": {
+            "3": {
+              "accuracy": 0.375,
+              "correct": 24,
+              "total": 64
+            },
+            "4": {
+              "accuracy": 0.484375,
+              "correct": 31,
+              "total": 64
+            },
+            "5": {
+              "accuracy": 0.4375,
+              "correct": 28,
+              "total": 64
+            },
+            "6": {
+              "accuracy": 0.5,
+              "correct": 32,
+              "total": 64
+            },
+            "7": {
+              "accuracy": 0.5,
+              "correct": 32,
+              "total": 64
+            }
+          },
+          "sequence_exact": 0.0,
+          "sequences": 160,
+          "total": 320
+        }
+      },
+      "per_binding": {
+        "0,3": {
+          "accuracy": 0.325,
+          "correct": 26,
+          "total": 80
+        },
+        "0,4": {
+          "accuracy": 0.4375,
+          "correct": 35,
+          "total": 80
+        },
+        "1,1": {
+          "accuracy": 0.03409090909090909,
+          "correct": 3,
+          "total": 88
+        },
+        "2,2": {
+          "accuracy": 0.09090909090909091,
+          "correct": 8,
+          "total": 88
+        },
+        "3,0": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 80
+        },
+        "3,1": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 80
+        },
+        "4,2": {
+          "accuracy": 0.6875,
+          "correct": 55,
+          "total": 80
+        },
+        "4,3": {
+          "accuracy": 0.9875,
+          "correct": 79,
+          "total": 80
+        }
+      },
+      "primary_baselines": {
+        "chance": 0.2,
+        "constant": 0.1249999999999998,
+        "dictionary": 1.0,
+        "key_only": 0.0,
+        "support_complement": 0.5000000000000053
+      },
+      "primary_conditional_95": [
+        0.2672423718328885,
+        0.3733826281671115
+      ],
+      "primary_macro": 0.3203125,
+      "seen": {
+        "common_seen_correct": 2044,
+        "common_seen_total": 2080,
+        "own_seen_correct": 2352,
+        "own_seen_total": 2400
+      }
+    }
+  ],
+  "conditional_bound_epsilon": 0.10614025633422294,
+  "conditional_noise_95": [
+    -0.19719139269785932,
+    0.015089119970586568
+  ],
+  "counterfactual_difference": -0.21875,
+  "directional_H1": "unsupported",
+  "model_level_interval": "NOT ESTIMABLE",
+  "model_pairs": 1,
+  "next_experiment": "NO-GO",
+  "paired_difference": -0.09105113636363638,
+  "primary_cells": 656,
+  "robust_topology_effect": "INCONCLUSIVE",
+  "topology_effect": "INCONCLUSIVE",
+  "uncertainty_scope": "fixed trained pair/templates; independent procedural noise assumption; not seed robustness"
+}

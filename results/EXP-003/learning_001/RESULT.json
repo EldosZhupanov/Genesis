@@ -1,0 +1,24 @@
+{
+  "baseline": "QUALIFIED",
+  "design": "VERIFIED",
+  "errors": [],
+  "initialization_sha256": "cde11e9022ef00101f9386ecbcc1bfcd91fa076dede78118df7f7abf5829bee7",
+  "main_elapsed_before_final": 68.28412385900083,
+  "memory_scope": "since most recent reset: main training plus evaluation if entered; qualification in qualification.json",
+  "next_experiment": "NO-GO",
+  "peak_allocated": 165161472,
+  "peak_reserved": 188743680,
+  "protected_files": 197,
+  "robust_topology_effect": "INCONCLUSIVE",
+  "status": "COMPLETED",
+  "steps": [
+    900,
+    900
+  ],
+  "topology_effect": "INCONCLUSIVE",
+  "total_worker_elapsed_seconds": 100.40535393200116,
+  "training_seconds": [
+    33.47890452005231,
+    33.14269802999115
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "regression": {
+    "passed": 87,
+    "deselected": 5,
+    "seconds": 38.33,
+    "scope": "No historical optimizer tests;includes new independent audit parser test"
+  },
+  "audit_test_after_separating_from_frozen_test_file": {
+    "passed": 1,
+    "seconds": 0.38
+  },
+  "frozen_pre_run_source_and_test_hashes": "PASS",
+  "git_diff_check": "PASS",
+  "neural_training_after_pilot": false
+}

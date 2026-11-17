@@ -1,0 +1,11 @@
+{
+  "checkpoint_sha256": [
+    "ed909d5138c4ab34664937ecd1e066f995465bbd5c19fdc6396d77a69fdd022e",
+    "bba5ccfbb357d4db1ec229a4426444dfcadd1c5347daac6ae6287030e1015982"
+  ],
+  "final_test_opened": false,
+  "steps": [
+    900,
+    900
+  ]
+}

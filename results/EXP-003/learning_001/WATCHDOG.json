@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/home/eldos/genesis_lab/.venv/bin/python",
+    "/home/eldos/genesis_lab/experiments/EXP-003/learning_pilot.py",
+    "worker",
+    "--output",
+    "results/EXP-003/learning_001",
+    "--data",
+    "results/EXP-003/prospective_001"
+  ],
+  "exit_code": 0,
+  "expired": false,
+  "total_cap_seconds": 600,
+  "wall_seconds": 102.01116798600196
+}

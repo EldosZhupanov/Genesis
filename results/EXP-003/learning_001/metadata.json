@@ -1,0 +1,128 @@
+{
+  "command": [
+    "/home/eldos/genesis_lab/experiments/EXP-003/learning_pilot.py",
+    "worker",
+    "--output",
+    "results/EXP-003/learning_001",
+    "--data",
+    "results/EXP-003/prospective_001"
+  ],
+  "config": {
+    "allocated_memory_cap_bytes": 2147483648,
+    "alpha": 0.05,
+    "batch_size": 16,
+    "cycles_per_arm": 20,
+    "device": "cuda:0",
+    "experiment_id": "EXP-003-Q1-LEARNING-001",
+    "exploratory_seed": 41051,
+    "final_seed": 41061,
+    "gradient_clip": 1.0,
+    "init_seed": 42,
+    "learning_rate": 0.001,
+    "model": {
+      "family": "transformer",
+      "ffn_hidden": 608,
+      "heads": 4,
+      "layers": 2,
+      "vocab_size": 275,
+      "width": 192,
+      "window": 32
+    },
+    "parent_stop_seconds": 580,
+    "practical_difference": 0.05,
+    "precision": "float32",
+    "qualification_cycles": 16,
+    "qualification_seed": 41041,
+    "query_pair_gate": 0.9,
+    "rename_seed": 41071,
+    "resource_fixed_reserve_seconds": 90,
+    "resource_safety_factor": 2.0,
+    "scheduler": "constant",
+    "total_gpu_wall_cap_seconds": 600,
+    "train_accuracy_gate": 0.95,
+    "train_seed": 41031,
+    "validation_accuracy_gate": 0.95,
+    "value_pair_gate": 0.9,
+    "weight_decay": 0.01,
+    "work_stop_seconds": 550
+  },
+  "environment": {
+    "cuda": "13.0",
+    "deterministic": true,
+    "free_total": [
+      5318377472,
+      6438780928
+    ],
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "precision": "FP32",
+    "python": "3.12.13 (main, May 10 2026, 19:30:01) [Clang 22.1.3 ]",
+    "pytorch": "2.13.0+cu130",
+    "sdpa": "math",
+    "tf32": false,
+    "threads": 2,
+    "vram_bytes": 6438780928
+  },
+  "git_commit": "8650fa1f66566e4430ba240d5ff89b5ef71eec19",
+  "git_dirty": true,
+  "seal": {
+    "config_sha256": "606eb5a300d79581cee32a693c9e46b9a5f7873e11a56f05a2daeef2a65cd33a",
+    "counts": {
+      "lookup": 2000,
+      "overwrite_seen": 160,
+      "overwrite_unseen": 160,
+      "qualification_train": 8576,
+      "qualification_validation": 536,
+      "train_per_arm": 14400,
+      "unseen_counterfactual": 192
+    },
+    "development_sha256": "898895ffb8342c554c1f7b20b9022356e4de7ec41eb9b0ab6e034c9bf906bb40",
+    "final_sha256": "3b5983e132a9cb7eb3e4618d757fe9abd91451047f73fe9214faac5e535c1fb0",
+    "key_permutation": [
+      3,
+      1,
+      0,
+      4,
+      2
+    ],
+    "leakage_status": "PASS",
+    "oracle_status": "PASS",
+    "protected_files": 197,
+    "seeds": {
+      "exploratory_seed": 41051,
+      "final_seed": 41061,
+      "init_seed": 42,
+      "qualification_seed": 41041,
+      "rename_seed": 41071,
+      "train_seed": 41031
+    },
+    "status": "SEALED_NO_MODEL_EVALUATION",
+    "type": "procedural",
+    "value_permutation": [
+      0,
+      1,
+      4,
+      3,
+      2
+    ]
+  },
+  "sources": {
+    "experiments/EXP-003/PROTOCOL_FROZEN.md": "4e9c43beaf8872863a87ca09786af5d2eede9e26510f32ec10db9f711d401b53",
+    "experiments/EXP-003/configs/q1_pilot_001.json": "606eb5a300d79581cee32a693c9e46b9a5f7873e11a56f05a2daeef2a65cd33a",
+    "experiments/EXP-003/graph_design.py": "c28240edd89e39c5a0f37a3cfdd86ba7a12be62200001443321f4c1d4d27984f",
+    "experiments/EXP-003/learning_pilot.py": "a487a4357e35063dce0824e83269ee169d9a07c9daacf492fa2f08e1547c43c2",
+    "experiments/EXP-003/pilot_metrics.py": "0c4520cb052eb0d482aef46efbd8b6d508ec1c053f6bf1503f62ba31b61dca38",
+    "src/genesis/__init__.py": "1994482f711e2a3ea689c372c139d9452ffabcff31626072331d06987e43b1bd",
+    "src/genesis/baseline_learning.py": "7f567b9fc9beb058f5054152cc54e6fe435e1d8d882f8f3bee241dea4bbef831",
+    "src/genesis/baseline_tasks.py": "394475591f400de5e4e2f825507ae17b36c1fc925ae3920375ccf4143a7864e9",
+    "src/genesis/data_mqar.py": "0ae5177a7426eb6176d6f6f1518e18a58ef6a481c5aeccdd32bccdbe9d7985b3",
+    "src/genesis/delta_memory.py": "21b6581124024a123ef0654dca5febce2e2e936205c0aa5287eca48698d1fdbc",
+    "src/genesis/exp001_models.py": "12e3a6efca806ccab83ca93d02288cd586d15e6393e56318ff3dc6a4b058dc35",
+    "src/genesis/experiment_metrics.py": "90411cc6e3bef852a29ef1768e7ce1aad62d3dc61cddfa9b03af4ff61e0019ff",
+    "src/genesis/gated_delta.py": "9a66f915966d359d7fe2be3137db3357a6f593eb65c440e934340d82649a518a",
+    "src/genesis/hybrid.py": "3ed278d6e807a1099f50c2c83c05aa333f6030a080e95847d01a07dac89de3b3",
+    "src/genesis/memory_experiment.py": "464b68e8dafd3689bd99bbac305c6887bff255fa4ed2e7cb99d87afa6412c3f6",
+    "src/genesis/memory_models.py": "fb7d1ff503e6cfc08565d944932e3e52049f8e7721d8ca9a9f4ceb7c64d657df",
+    "src/genesis/transformer.py": "fe31d4fbe058f2e717e67627ca49d9f3d49e757e5ca4cbd3f71f32806d4c6bef"
+  }
+}

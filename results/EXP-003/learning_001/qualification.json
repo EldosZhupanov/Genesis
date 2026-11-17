@@ -1,0 +1,165 @@
+{
+  "checkpoint_sha256": "392fba26893bb68b9d9f44f2fc671954709038b5b3076df84b827faade713afc",
+  "losses": {
+    "query_control": 0.0012671820004470646,
+    "train": 0.0009709928365452076,
+    "validation": 0.001261939717727755,
+    "value_control": 0.0011648738291114569
+  },
+  "memory_scope": "qualification training plus its evaluations, excludes resource calibration",
+  "peak_allocated": 138607104,
+  "peak_reserved": 167772160,
+  "query_control": {
+    "both_correct": 128,
+    "both_correct_accuracy": 1.0,
+    "change_rate": 1.0,
+    "pairs": 128,
+    "per_first_focus_key": {
+      "3": {
+        "both_correct": 25,
+        "pairs": 25,
+        "predictions_changed": 25
+      },
+      "4": {
+        "both_correct": 20,
+        "pairs": 20,
+        "predictions_changed": 20
+      },
+      "5": {
+        "both_correct": 27,
+        "pairs": 27,
+        "predictions_changed": 27
+      },
+      "6": {
+        "both_correct": 25,
+        "pairs": 25,
+        "predictions_changed": 25
+      },
+      "7": {
+        "both_correct": 31,
+        "pairs": 31,
+        "predictions_changed": 31
+      }
+    },
+    "predictions_changed": 128
+  },
+  "seconds": 20.695920486999967,
+  "status": "QUALIFIED",
+  "steps": 536,
+  "train": {
+    "accuracy": 1.0,
+    "chance": 0.2,
+    "constant_accuracy": 0.23880597014925373,
+    "constant_correct": 4096,
+    "correct": 17152,
+    "dictionary_accuracy": 1.0,
+    "exact_sequences": 8576,
+    "key_only_accuracy": 0.3880597014925373,
+    "key_only_correct": 6656,
+    "per_key": {
+      "3": {
+        "accuracy": 1.0,
+        "correct": 3840,
+        "total": 3840
+      },
+      "4": {
+        "accuracy": 1.0,
+        "correct": 2816,
+        "total": 2816
+      },
+      "5": {
+        "accuracy": 1.0,
+        "correct": 2816,
+        "total": 2816
+      },
+      "6": {
+        "accuracy": 1.0,
+        "correct": 3840,
+        "total": 3840
+      },
+      "7": {
+        "accuracy": 1.0,
+        "correct": 3840,
+        "total": 3840
+      }
+    },
+    "sequence_exact": 1.0,
+    "sequences": 8576,
+    "total": 17152
+  },
+  "validation": {
+    "accuracy": 1.0,
+    "chance": 0.2,
+    "constant_accuracy": 0.23880597014925373,
+    "constant_correct": 256,
+    "correct": 1072,
+    "dictionary_accuracy": 1.0,
+    "exact_sequences": 536,
+    "key_only_accuracy": 0.3880597014925373,
+    "key_only_correct": 416,
+    "per_key": {
+      "3": {
+        "accuracy": 1.0,
+        "correct": 240,
+        "total": 240
+      },
+      "4": {
+        "accuracy": 1.0,
+        "correct": 176,
+        "total": 176
+      },
+      "5": {
+        "accuracy": 1.0,
+        "correct": 176,
+        "total": 176
+      },
+      "6": {
+        "accuracy": 1.0,
+        "correct": 240,
+        "total": 240
+      },
+      "7": {
+        "accuracy": 1.0,
+        "correct": 240,
+        "total": 240
+      }
+    },
+    "sequence_exact": 1.0,
+    "sequences": 536,
+    "total": 1072
+  },
+  "value_control": {
+    "both_correct": 128,
+    "both_correct_accuracy": 1.0,
+    "change_rate": 1.0,
+    "pairs": 128,
+    "per_first_focus_key": {
+      "3": {
+        "both_correct": 25,
+        "pairs": 25,
+        "predictions_changed": 25
+      },
+      "4": {
+        "both_correct": 20,
+        "pairs": 20,
+        "predictions_changed": 20
+      },
+      "5": {
+        "both_correct": 27,
+        "pairs": 27,
+        "predictions_changed": 27
+      },
+      "6": {
+        "both_correct": 25,
+        "pairs": 25,
+        "predictions_changed": 25
+      },
+      "7": {
+        "both_correct": 31,
+        "pairs": 31,
+        "predictions_changed": 31
+      }
+    },
+    "predictions_changed": 128
+  }
+}
