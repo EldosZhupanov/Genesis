@@ -1,0 +1,94 @@
+{
+  "experiment_id": "FOUNDATION_ENGINEERING_GATE001",
+  "models": {
+    "A": {
+      "family": "A",
+      "vocab": 32768,
+      "d": 512,
+      "layers": 12,
+      "head": 64,
+      "kv_heads": 2,
+      "ffn": 1536,
+      "conv": 4,
+      "norm_eps": 1e-06,
+      "key_eps": 1e-06,
+      "rope_theta": 10000.0
+    },
+    "B": {
+      "family": "B",
+      "vocab": 32768,
+      "d": 512,
+      "layers": 12,
+      "head": 64,
+      "kv_heads": 2,
+      "ffn": 1152,
+      "conv": 4,
+      "norm_eps": 1e-06,
+      "key_eps": 1e-06,
+      "rope_theta": 10000.0
+    }
+  },
+  "input": "untrained uniform synthetic token IDs; shared ByteTokenizer only for interface",
+  "performance": {
+    "lengths": [
+      128,
+      512,
+      1024,
+      2048,
+      4096
+    ],
+    "batches": [
+      1,
+      2
+    ],
+    "decode_steps": 8,
+    "warmup": 1,
+    "repeats": 3
+  },
+  "seeds": {
+    "correctness": 12001,
+    "weight_initialization": 12002,
+    "performance": 12003,
+    "gradient": 12004,
+    "optimizer_diagnostic_ids": 12005
+  },
+  "budget": {
+    "GPU_process_wall_s": 600,
+    "cooperative_stop_s": 570,
+    "SIGTERM_s": 590,
+    "allocator_cap_MiB": 4608,
+    "minimum_free_MiB": 5120
+  },
+  "tolerances": {
+    "kernel_reference": {
+      "max_nrmse": 0.025,
+      "max_abs": 0.1
+    },
+    "kernel_gradients": {
+      "max_nrmse": 0.05,
+      "max_abs": 0.15
+    },
+    "model_streaming": {
+      "max_nrmse": 0.04,
+      "max_abs": 0.15
+    },
+    "model_precision": {
+      "max_nrmse": 0.05,
+      "max_abs": 0.2
+    },
+    "repeat": {
+      "max_nrmse": 0,
+      "max_abs": 0
+    }
+  },
+  "optimizer_diagnostic": {
+    "steps": 1,
+    "T": 128,
+    "batch": 1,
+    "lr": 0.0001,
+    "optimizer": "AdamW",
+    "foreach": false,
+    "weight_decay": 0.01,
+    "precision": "FP32params/grad/moments,BF16autocast"
+  }
+}

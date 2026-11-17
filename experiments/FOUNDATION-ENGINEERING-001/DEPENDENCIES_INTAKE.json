@@ -1,0 +1,41 @@
+{
+  "fla-core": {
+    "version": "0.6.0",
+    "url": "https://files.pythonhosted.org/packages/23/08/a1a16725117cddded90bb11afed4b31f23d97f7f554775e66af998818ef9/fla_core-0.6.0-py3-none-any.whl",
+    "sha256": "b0708b70e0b119cd58a0a5146ea56cb175cef6ed969d8ac60267e3e077ce3ebd",
+    "bytes": 1085221,
+    "project_urls": {
+      "Homepage": "https://github.com/fla-org/flash-linear-attention",
+      "Repository": "https://github.com/fla-org/flash-linear-attention"
+    },
+    "requires_dist": [
+      "einops",
+      "torch>=2.7.0; extra == \"cuda\"",
+      "triton>=3.3; extra == \"cuda\"",
+      "torch>=2.7.0; extra == \"rocm\"",
+      "torch>=2.7.0; extra == \"xpu\"",
+      "torch==2.10.0; extra == \"npu\"",
+      "torch_npu==2.10.0.post7; extra == \"npu\"",
+      "torchvision==0.25.0; extra == \"npu\"",
+      "triton-ascend==3.6.0; extra == \"npu\"",
+      "torch>=2.7.0; extra == \"cpu\"",
+      "triton>=3.3; extra == \"cpu\""
+    ],
+    "local_wheel": "/tmp/genesis_gate_deps/fla_core-0.6.0-py3-none-any.whl",
+    "extracted_for_review": "/tmp/genesis_gate_deps/fla-core",
+    "executed": false
+  },
+  "einops": {
+    "version": "0.8.2",
+    "url": "https://files.pythonhosted.org/packages/2a/09/f8d8f8f31e4483c10a906437b4ce31bdf3d6d417b73fe33f1a8b59e34228/einops-0.8.2-py3-none-any.whl",
+    "sha256": "54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193",
+    "bytes": 65638,
+    "project_urls": {
+      "Homepage": "https://github.com/arogozhnikov/einops"
+    },
+    "requires_dist": null,
+    "local_wheel": "/tmp/genesis_gate_deps/einops-0.8.2-py3-none-any.whl",
+    "extracted_for_review": "/tmp/genesis_gate_deps/einops",
+    "executed": false
+  }
+}

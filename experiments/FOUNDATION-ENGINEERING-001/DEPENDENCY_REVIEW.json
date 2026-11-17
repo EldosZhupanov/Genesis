@@ -1,0 +1,23 @@
+{
+  "reviewer": "/root/foundation_reviewer",
+  "mode": "independent read-only agent,CPU/textaudit;no thirdpartyimport/install/GPU",
+  "status": "PASS for isolated bounded import,not runtimecompatibilitycertification",
+  "packages": [
+    "fla-core0.6.0",
+    "einops0.8.2"
+  ],
+  "verification": [
+    "officialPyPIJSON wheelSHA256 independentmatch",
+    "all404FLA+30einopsRECORDentriesverified",
+    "no .pth/pathtraversal/unexpectedbinaries",
+    "400FLA+26einopsPythonmodules parsedwithoutimport",
+    "focusedfilesmatchofficialv0.6.0/v0.8.2tags",
+    "noFLAshell/network/evalhook found;textscan not exhaustivesecurityproof"
+  ],
+  "conditions": [
+    "firstFLAimportcountsinside600sGPUwatchdog",
+    "disablealternativebackenddispatch,TileLang,Gluon,TMA",
+    "stateKbyVFP32;scale1;ownkeynorm;beta2sigmoidnotappliedtwice",
+    "SM89execution stillrequiresactualtest"
+  ]
+}

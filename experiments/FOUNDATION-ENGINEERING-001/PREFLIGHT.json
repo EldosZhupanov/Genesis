@@ -1,0 +1,14 @@
+{
+  "CPU_tests_before_freeze": "106passed,10deselected,30.24s",
+  "excluded": "5historicaloptimizers+5CUDAcases;CUDA_VISIBLE_DEVICESempty",
+  "new_suite_independent_review": "18passed5.31s;noGPU",
+  "dependency_review": "DEPENDENCY_REVIEW.json",
+  "not_yet_run": [
+    "FLAimport",
+    "GPUkernels",
+    "performance",
+    "one-stepoptimizerdiagnostics"
+  ],
+  "source_revision_note": "FinalCPUregression before source freeze;GPU not yet accessed by gate",
+  "latest_new_suite": "22passed5.69s before two analysis cases; full106 includes analysis regressions"
+}

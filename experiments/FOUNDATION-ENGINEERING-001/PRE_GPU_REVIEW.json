@@ -1,0 +1,25 @@
+{
+  "reviewer": "/root/foundation_reviewer",
+  "mode": "independentread-onlyagent;noGPUorFLAimport",
+  "status": "PASS before singleboundedGPUcampaign",
+  "reviewed_source_sha256": {
+    "src/genesis/foundation.py": "e07fd2863f49f7b8d110239ce927c9e5959f869142144b6a865db92c76c92f03",
+    "src/genesis/foundation_gdn.py": "24df643d8d355124f9fcf20e1e735b8a0d55aaeac6cf78ca3b14cbacc73a4f42",
+    "tools/foundation_gate_gpu.py": "fe29657c21b733424fd71dcf60ec36f9d1bd4aadc8b03dfa820cc0ff940c926b",
+    "tools/foundation_gate_watch.py": "6cdc91f6dbf0a7bd93486475541b41f242d7ff730220301a7e1319ba454de2ba",
+    "tools/prepare_foundation_deps.py": "e95987202a963c7d1b325926982e3fbd12994c22f615d019ade4473d6f9979bc",
+    "experiments/FOUNDATION-ENGINEERING-001/PROTOCOL.md": "ac015d0486fd7c2b5a37a1fbbdcdfabf32e55fc2db161be5680b0bd46d4c4fd6"
+  },
+  "CPU_independent": "18passed5.54s,CUDA_VISIBLE_DEVICESempty",
+  "protected_files_independent": 386,
+  "dependency_review": "DEPENDENCY_REVIEW.json",
+  "scope": [
+    "canonicalA/Bmathematicsandshape",
+    "statecausality/padding/reset/serialization",
+    "fixednumericaltolerancesandrandomseeds",
+    "allocatorcap4608MiBand600swatchdog",
+    "FLAstateorientation/scale/betaadapter",
+    "noGPUkernelcompatibilityassumedbeforeactualrun"
+  ],
+  "analysis_hardening": "Root implementedprospective recomputationofratiosandGOcompleteness afterreviewerrecommendation;nochangedGPUthresholds"
+}
