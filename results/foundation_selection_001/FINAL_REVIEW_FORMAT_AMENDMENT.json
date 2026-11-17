@@ -1,0 +1,28 @@
+{
+  "amends": "FINAL_REVIEW.json; whitespace-only final staging correction",
+  "reason": "csv.writer default CRLF and an extra EOF blank line failed staged git diff --check;untracked files had not been included in earlier git diff checks",
+  "content_change": false,
+  "csv_records_equal": true,
+  "spec_text_equal_ignoring_EOF_newlines": true,
+  "files": [
+    {
+      "path": "research/FOUNDATION_EVIDENCE_MATRIX.csv",
+      "before_sha256": "dbb30e03b567a6799f4be75e30e8d0e00a90f62460e93d816b0f53ccc4871747",
+      "after_sha256": "71bf75f2671743f47e48f7434c6d6a3f94983908b5c605bae67a7b86edd83d01"
+    },
+    {
+      "path": "architectures/GENESIS_FOUNDATION_SPEC.md",
+      "before_sha256": "19e293185ef0a2d4796454efb3e509d01a66e429781978167dd500a254b6a94b",
+      "after_sha256": "2e682ebd53f283de5f035abb30d4e016ee0890e68ae6bf7a0137eb51e8ca9f80"
+    }
+  ],
+  "no_old_review_or_numerical_evidence_overwritten": true,
+  "independent_review": {
+    "reviewer": "/root/foundation_reviewer",
+    "status": "PASS",
+    "method": "Reconstructed original CRLF/extraEOFbytes and oldSHAs; parsed55CSVrowsidentical;currentstagedbytesmatchnewSHA",
+    "staged_diff_check": "PASS exit0",
+    "old_raw_review_and_numbers": "unchanged at75b7abf",
+    "protected_files": 358
+  }
+}

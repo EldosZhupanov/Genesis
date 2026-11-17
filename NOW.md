@@ -1,33 +1,39 @@
 # Current state — 2026-11-17
 
-EXP-003-Q1 qualification/controlled learning pilot completed.
-Branch research/exp-003-q1-learning-pilot; basec85c194; no push.
-Read research/Q1_LEARNING_PILOT.md, experiments/EXP-003/PROTOCOL_FROZEN.md,
-results/EXP-003/learning_001/{RESULT,analysis,WATCHDOG}.json and
-results/EXP-003/learning_audit_001/AUDIT.json.
+FOUNDATION ARCHITECTURE SELECTION completed; no new training authorized/run.
+Branch research/foundation-architecture-selection from clean b9ffc32; no push.
+Read research/FOUNDATION_DECISION.md, research/FOUNDATION_ARCHITECTURE_REVIEW.md,
+research/FOUNDATION_EVIDENCE_MATRIX.csv, architectures/GENESIS_FOUNDATION_SPEC.md,
+results/foundation_selection_001/{README.md,VERIFICATION.json,FINAL_REVIEW.json,
+FINAL_REVIEW_FORMAT_AMENDMENT.json}.
 
-Freeze8650fa1; rawf1a57b1. DESIGN VERIFIED; BASELINE QUALIFIED;
-PILOT COMPLETED900/900steps,102.011s parent wall<600;1seed42.
-Qualificationtrain17152/17152,val1072/1072,query/valuepairs128/128each.
-Main fresh ID1440/1440each; primarymacroA.229261363636/B.3203125;
-pairedA−B−.091051136364;conditional95%[-.197191392698,.015089119971].
-Unseen CFboth6/96vs27/96; both below support-only expected.5primary.
-TOPOLOGY EFFECT INCONCLUSIVE;model-level CI not estimable.
-NEXT EXPERIMENT NO-GO for scaling/automatic extra training; no A or B advantage
-established. Cycles/twins/conditional distributions not isolated from spectra.
-One fixed relabeling does not establish token-ID robustness. Final test consumed.
+Decision: B (3GDN:1global-GQA,denseFFN) is target family for qualification;
+A-GQA mandatory engineering baseline/fallback; C-MoE deferred. This is a proposed
+variant, not OLMo checkpoint replication or earned GENESIS quality/speed advantage.
+Global layers retain O(N) KV; original OLMo is MHA/DroPE, not our GQA/RoPE.
+Source revisions/config/license facts and55claim rows retained. All7papers read;
+6HFcards/configs and11officialrepos inspected;no weights/datasets downloaded.
+Custom weight licenses differ from permissive kernel licenses.
 
-Original unchangedTransformer1101888params;20balancedcycles/arm,460800tokens,
-28800labels,batch16,T32. New watcher/cooperative stop/atomic checkpoint path tested
-with CPU SIGTERM probe; real CUDA deadline not triggered. No runtime errors.
-Peak main+evaluation157.510MiBallocated/180MiBreserved;qual132.186MiBallocated.
-87postrun testsPASS,5historical optimizer cases deselected;8pre-run newtests.
-Independent reviewer manuallyrecomputed labels/metrics and CPUreplayed5024queries
-per arm,0mismatches. Standalone retained CPU audit also PASS11.865s.
-All305preexisting hashes and197historical EXP-001/002 files remain unchanged.
-No oldcheckpoint/modelsource/priorreport edits, extra seed, hyperparameter sweep,
-GDN/Hybrid training or push.
+Frozen analytical calculator eabd91c;12A/B/C scales checked by formula andtorch
+meta shapes, no forward/optimizer/GPU in calculator. CPU/meta interval0.127431096s;
+independent replay numericalJSONbyte-identical. No measured foundationmodel GPU
+speed/memory/quality; all FLOPs/memory are estimates with declared assumptions.
+OLMo/KimiLinear/DeepSeek source counts matchHF;Nemo main+MTP identity checked,
+20,992F32routerbuffers excludedfromlearnedtotal;QwenMTPsplit unresolved;K3packed
+logicalcount not reconstructed. OLMo stable-eager serving penalty and KimiFig7
+versusprose speeddiscrepancies retained,not smoothed into favorable claims.
 
-Next recommendation: separate, bounded diagnosis using fixed checkpoints of why
-ID lookup succeeds but unseen-binding recall fails. No new training authorized
-by this handoff; freeze any future intervention and fresh appropriate evaluation.
+LocalRTX4050SM89/6141MiB;WSLRAM8939MiB. S~69M is plausible fit-testscale;
+M~360M planning~8GiB training;XL A/B~6.4B persistentAdamW~96GiB beforeacts,
+C~13.7Btotal/~6.4Bactive persistent~204GiB. Notmeasuredfitguarantees.
+91regressiontestsPASS38.05s,5legacyoptimizercases excluded. Suite includes5old
+CUDAforward/backward smoke tests without optimizer updates;calculatorCPUonly.
+358protectedhistoricaltrackedfiles unchanged;17newlocaldoclinks resolve.
+No newMQARseries, checkpoint edits, architectures trained, kernel packages installed
+or push. Prior EXP-001/002/003 results remain valid within recorded scope.
+
+Next recommended gate: separately bounded optimized-kernel/streaming/serving
+correctness and real SM89prefill/decode memory/time qualification. No newlearning
+or scaling by this handoff. Only if engineering passes, prospectively propose
+natural-language A/B study with matcheddata/tokens and measuredcost;not moreMQAR.

@@ -170,3 +170,18 @@ modelsource and305prior hashes unchanged; no push.87postrun tests passed,
 5024queries per arm,0argmaxmismatches. Standalone CPU auditor/artifacts retained.
 Next recommendation is a separately scoped fixed-checkpoint diagnosis, not a
 rescue training run or architectural expansion.
+
+
+## 2026-11-17 — foundation architecture selection (no training)
+
+User strategy changed from novelty-first/MQAR to selecting a defensible foundation.
+Read seven specified primary works, pinned six cards/configs and eleven official
+repos; retained55 evidence rows and source/license hashes. Calculator eabd91c
+checks12A/B/C shape sets and explicit FLOPs/memory scenarios; CPU/meta only,
+0.127431096s interval. Independent replay identical. B target, A-GQA baseline/
+fallback, C deferred; no quality/speed winner. OLMo stable-serving regression,
+Kimi speed-claim inconsistencies, custom licenses and unresolved checkpoint
+conventions retained.91tests pass,5optimizer tests excluded;358prior hashes
+unchanged. No new MQAR, learning, weight/data downloads, checkpoint edits orpush.
+See FOUNDATION_DECISION.md and results/foundation_selection_001. Next proposed
+engineering gate needs bounded protocol; no automatic training from this record.

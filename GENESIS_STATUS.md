@@ -1,3 +1,38 @@
+# Foundation architecture selection — 2026-11-17
+
+**B is the target family, A-GQA is the required baseline/fallback, C-MoE is deferred.**
+This is an engineering direction, not a demonstrated quality/performance winner.
+
+- [Decision and GPT-6 handoff](research/FOUNDATION_DECISION.md).
+- [Seven-model primary-source review](research/FOUNDATION_ARCHITECTURE_REVIEW.md),
+  [55-row evidence matrix](research/FOUNDATION_EVIDENCE_MATRIX.csv).
+- [A/B/C specifications, exact counts and cost assumptions](architectures/GENESIS_FOUNDATION_SPEC.md).
+- [Retained analytical evidence](results/foundation_selection_001/README.md).
+
+New branch research/foundation-architecture-selection from cleanb9ffc32;
+source freezeeabd91c. Twelve designs verified by formula/meta-shapes; independent
+replay numerical files identical. These are analytical estimates, not GPU model
+benchmarks. Observed localRTX4050SM89/6141MiB supports only small-scale fit tests;
+no7B full training feasibility. At~6.4B, A/B AdamW state alone~96GiB; C with
+similar active budget~204GiB because all experts retain weights/optimizer states.
+
+Seven papers, six pinned official configs/cards, eleven repositories and licenses
+inspected. OLMo openness supports B as a reference; its MHA/DroPE and numerical
+serving issues are retained. Qwen/K3 custom licenses, source/count conventions,
+packed exports, MTP/vision/n-gram extras and unresolved details remain explicit.
+No new MQAR, learning, vendor-weight/data downloads, existing checkpoint edits,
+package installs or push. No claims about GENESIS frontier quality or novelty.
+
+Quality:91 tests pass in38.05s; five historical training tests intentionally
+excluded. Existing CUDA smoke tests run without optimizer updates. All358
+protected files unchanged;17newlocal links verified. Independent read-only
+review/replay records are retained with results. Next recommended work is bounded
+kernel/streaming/serving qualification, not automatic training.
+
+---
+
+Previous status retained verbatim below.
+
 # GENESIS LAB — фактический статус, 2026-11-17
 
 ## EXP-003-Q1 learning pilot — completed, effect inconclusive
