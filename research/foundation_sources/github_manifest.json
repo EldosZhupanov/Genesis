@@ -1,0 +1,260 @@
+{
+  "allenai/OLMo-core": {
+    "repo": "allenai/OLMo-core",
+    "revision": "704625ad94a7c8bc93f9bea7a0b865b9a0c3d44e",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "files": {
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/allenai/OLMo-core/704625ad94a7c8bc93f9bea7a0b865b9a0c3d44e/LICENSE",
+        "sha256": "62fb8a3a9621dc2388174caaabe9c2317b694bb9a1d46c98bcf5655b68f51be3",
+        "bytes": 11359
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/allenai/OLMo-core/704625ad94a7c8bc93f9bea7a0b865b9a0c3d44e/README.md",
+        "sha256": "caa8f395bfaeb213fe94ca04084cc9e6536fc319ee35415677969263579d3006",
+        "bytes": 9139
+      }
+    }
+  },
+  "MoonshotAI/Kimi-Linear": {
+    "repo": "MoonshotAI/Kimi-Linear",
+    "revision": "8c1d85eb6b5f8fcefb15758691b0ce50b0827ce3",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "files": {
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/MoonshotAI/Kimi-Linear/8c1d85eb6b5f8fcefb15758691b0ce50b0827ce3/LICENSE",
+        "sha256": "20f48681e4fb70b2787b752fd6fb887be60332731441818458ed0baf09d8264b",
+        "bytes": 1068
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/MoonshotAI/Kimi-Linear/8c1d85eb6b5f8fcefb15758691b0ce50b0827ce3/README.md",
+        "sha256": "94b884a1ebe7600daf3429c8a7403874aa69d7a25b30c992e367f72289e2817d",
+        "bytes": 6401
+      }
+    }
+  },
+  "MoonshotAI/FlashKDA": {
+    "repo": "MoonshotAI/FlashKDA",
+    "revision": "b8a96a6db49e785ba0ee103e9d87d2588ffcc4f2",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "files": {
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/MoonshotAI/FlashKDA/b8a96a6db49e785ba0ee103e9d87d2588ffcc4f2/LICENSE",
+        "sha256": "05f1750624d6ab5f6dd59dea79e3156f4fec6b3065c94aeeaf265df677f9e6e8",
+        "bytes": 1067
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/MoonshotAI/FlashKDA/b8a96a6db49e785ba0ee103e9d87d2588ffcc4f2/README.md",
+        "sha256": "fc56ca9a3cd1786d0ff526a12be21500d79ee671e5f0eeb8352fad23d3ba8fb2",
+        "bytes": 4431
+      }
+    }
+  },
+  "MoonshotAI/MoonEP": {
+    "repo": "MoonshotAI/MoonEP",
+    "revision": "d86fda40329de4002e0cade6817df7b4b5512ee5",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "files": {
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/MoonshotAI/MoonEP/d86fda40329de4002e0cade6817df7b4b5512ee5/LICENSE",
+        "sha256": "23cc68e17992e0b512ae2e80afc5787d7d8e0fbfbdb4fff54ec0245508fa400e",
+        "bytes": 1068
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/MoonshotAI/MoonEP/d86fda40329de4002e0cade6817df7b4b5512ee5/README.md",
+        "sha256": "6096e16caba47984798a333e57bdb03910f878c2671fd6c4b77e9a0ce3dd04f7",
+        "bytes": 11134
+      }
+    }
+  },
+  "QwenLM/FlashQLA": {
+    "repo": "QwenLM/FlashQLA",
+    "revision": "a14dbf3474514e1674526431e960325f72081e9f",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "files": {
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/QwenLM/FlashQLA/a14dbf3474514e1674526431e960325f72081e9f/LICENSE",
+        "sha256": "d0b7a111f48dc0207c7e057c810ae0e2fdbc807ba654eb669ade998b2cdc3438",
+        "bytes": 1070
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/QwenLM/FlashQLA/a14dbf3474514e1674526431e960325f72081e9f/README.md",
+        "sha256": "1993a45a8cdae8bb9c637ac617f7365c66991d4157bbaaff9d9c6cbbbc03b3e7",
+        "bytes": 5749
+      }
+    }
+  },
+  "NVIDIA-NeMo/Nemotron": {
+    "repo": "NVIDIA-NeMo/Nemotron",
+    "revision": "a121b64f95f31c0eced9179240ab1fe1bd2c12c2",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "files": {
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/Nemotron/a121b64f95f31c0eced9179240ab1fe1bd2c12c2/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "bytes": 11358
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/Nemotron/a121b64f95f31c0eced9179240ab1fe1bd2c12c2/README.md",
+        "sha256": "641cc73dfc9a7a92f0863bf801ec20fd110576cc1a0381a7e8d91669421e8deb",
+        "bytes": 50493
+      }
+    }
+  },
+  "deepseek-ai/DeepSeek-V3": {
+    "repo": "deepseek-ai/DeepSeek-V3",
+    "revision": "9b4e9788e4a3a731f7567338ed15d3ec549ce03b",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "files": {
+      "LICENSE-CODE": {
+        "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-V3/9b4e9788e4a3a731f7567338ed15d3ec549ce03b/LICENSE-CODE",
+        "sha256": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7",
+        "bytes": 1064
+      },
+      "LICENSE-MODEL": {
+        "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-V3/9b4e9788e4a3a731f7567338ed15d3ec549ce03b/LICENSE-MODEL",
+        "sha256": "ccfee4895df06bcab524151c278e8dde88bbe76165a24ecbcbcf9fafd71fd2b3",
+        "bytes": 13759
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-V3/9b4e9788e4a3a731f7567338ed15d3ec549ce03b/README.md",
+        "sha256": "1f766f151bb4d501b18c9d1e229ac25682c68c75893d6d3bc9734e2a60125c0e",
+        "bytes": 20851
+      }
+    }
+  },
+  "NVlabs/GatedDeltaNet": {
+    "repo": "NVlabs/GatedDeltaNet",
+    "revision": "b53d6d3a161267432a79c1c04af69fa52bddc921",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "files": {
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/NVlabs/GatedDeltaNet/b53d6d3a161267432a79c1c04af69fa52bddc921/LICENSE",
+        "sha256": "c5d7a204c10f9daa0991eb55cee7e434a34a59de379ffe6ceb29a2b10e413053",
+        "bytes": 4126
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/NVlabs/GatedDeltaNet/b53d6d3a161267432a79c1c04af69fa52bddc921/README.md",
+        "sha256": "6ea2aa74c32e739c7b1d20d97f43569effb1eed848d811c2576cb608546a3029",
+        "bytes": 10655
+      }
+    }
+  },
+  "fla-org/flash-linear-attention": {
+    "repo": "fla-org/flash-linear-attention",
+    "revision": "7edb579d636139df2b31df580d497928121d35d4",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "files": {
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/fla-org/flash-linear-attention/7edb579d636139df2b31df580d497928121d35d4/LICENSE",
+        "sha256": "41a83c8187efc1e3ccc21909e806a9e52338e69448554d9754706c3d1cd610e7",
+        "bytes": 1096
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/fla-org/flash-linear-attention/7edb579d636139df2b31df580d497928121d35d4/README.md",
+        "sha256": "c06ece3b8c26ca08f0b3b0f278a27c2e685beb924b627e649f1b7605357b5a58",
+        "bytes": 43849
+      }
+    }
+  },
+  "huggingface/transformers": {
+    "repo": "huggingface/transformers",
+    "revision": "f33d91e9f252010b5456300d9876f80b6da7a68e",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "files": {
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/huggingface/transformers/f33d91e9f252010b5456300d9876f80b6da7a68e/LICENSE",
+        "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+        "bytes": 11418
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/huggingface/transformers/f33d91e9f252010b5456300d9876f80b6da7a68e/README.md",
+        "sha256": "b9f1f01787738eab63e57aea1081b560e90b2880e1555395b3a683198dd474c6",
+        "bytes": 17010
+      }
+    }
+  },
+  "Dao-AILab/flash-attention": {
+    "repo": "Dao-AILab/flash-attention",
+    "revision": "9f9742c80e69b3ca28a231c26ef931e98c2c3826",
+    "license": {
+      "key": "bsd-3-clause",
+      "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "spdx_id": "BSD-3-Clause",
+      "url": "https://api.github.com/licenses/bsd-3-clause",
+      "node_id": "MDc6TGljZW5zZTU="
+    },
+    "files": {
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/Dao-AILab/flash-attention/9f9742c80e69b3ca28a231c26ef931e98c2c3826/LICENSE",
+        "sha256": "8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73",
+        "bytes": 1558
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/Dao-AILab/flash-attention/9f9742c80e69b3ca28a231c26ef931e98c2c3826/README.md",
+        "sha256": "0dbaba56da1c8372d460956e2609bfb89acf8f3aadd65d132b1697d221069619",
+        "bytes": 25270
+      }
+    }
+  }
+}

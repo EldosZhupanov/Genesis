@@ -1,0 +1,72 @@
+{
+  "huggingface__transformers__src__transformers__models__olmo_hybrid__modeling_olmo_hybrid.py": {
+    "url": "https://raw.githubusercontent.com/huggingface/transformers/f33d91e9f252010b5456300d9876f80b6da7a68e/src/transformers/models/olmo_hybrid/modeling_olmo_hybrid.py",
+    "sha256": "c4506972f94e6c0cba1af3d27639710c51f932d9308d334744a662c1e1122c68",
+    "bytes": 47248
+  },
+  "huggingface__transformers__src__transformers__models__qwen4_exp__modeling_qwen4_exp.py": {
+    "url": "https://raw.githubusercontent.com/huggingface/transformers/f33d91e9f252010b5456300d9876f80b6da7a68e/src/transformers/models/qwen4_exp/modeling_qwen4_exp.py",
+    "sha256": "a56d46f5d201d9078c026b43da978cfdaa69559e3d654a838ea01e82821273ec",
+    "bytes": 121845
+  },
+  "fla-org__flash-linear-attention__fla__layers__gated_deltanet.py": {
+    "url": "https://raw.githubusercontent.com/fla-org/flash-linear-attention/7edb579d636139df2b31df580d497928121d35d4/fla/layers/gated_deltanet.py",
+    "sha256": "8a0a24592e59f36b67db9530ba719683892d7d8bf2c4987afc000ae144443e39",
+    "bytes": 15888
+  },
+  "fla-org__flash-linear-attention__fla__ops__gated_delta_rule__chunk.py": {
+    "url": "https://raw.githubusercontent.com/fla-org/flash-linear-attention/7edb579d636139df2b31df580d497928121d35d4/fla/ops/gated_delta_rule/chunk.py",
+    "sha256": "551fa0f22d318e0c070bacaafad41fbbdb3afb871ba9148b92cb9c711e7990f0",
+    "bytes": 22035
+  },
+  "allenai__OLMo-core__src__scripts__official__OLMo-hybrid__OLMo-hybrid-7B-pretrain.py": {
+    "url": "https://raw.githubusercontent.com/allenai/OLMo-core/704625ad94a7c8bc93f9bea7a0b865b9a0c3d44e/src/scripts/official/OLMo-hybrid/OLMo-hybrid-7B-pretrain.py",
+    "sha256": "62413c7ee00e61ccbfa041644e5cdccd420d2f26c4144eb94608c5e5e4b862e6",
+    "bytes": 8456
+  },
+  "deepseek-ai__DeepSeek-V3__inference__model.py": {
+    "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-V3/9b4e9788e4a3a731f7567338ed15d3ec549ce03b/inference/model.py",
+    "sha256": "fdb7995bc234badbf0011b5af8cf391be94343abc51305428cb9a04452116f02",
+    "bytes": 32831
+  },
+  "kimi_linear__configuration_kimi.py": {
+    "url": "https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct/resolve/e1df551a447157d4658b573f9a695d57658590e9/configuration_kimi.py",
+    "sha256": "79422aca3ee6c89d201e0c15c4c9a6db517ba83d87ecdc4e41fa0f71297238d9",
+    "bytes": 4948
+  },
+  "kimi_linear__modeling_kimi.py": {
+    "url": "https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct/resolve/e1df551a447157d4658b573f9a695d57658590e9/modeling_kimi.py",
+    "sha256": "d79b365e37378881b9f1585007a56e236ca27a414920943cb85d1dacb75dda99",
+    "bytes": 42975
+  },
+  "kimi_k3__LICENSE": {
+    "url": "https://huggingface.co/moonshotai/Kimi-K3/resolve/f831ab66814297da540d832a5235f8e904f29d06/LICENSE",
+    "sha256": "20c797ce19af0c17de52c6afb144644768a591c521655f5ebf5712c9850f2887",
+    "bytes": 3065
+  },
+  "kimi_k3__configuration_kimi_k3.py": {
+    "url": "https://huggingface.co/moonshotai/Kimi-K3/resolve/f831ab66814297da540d832a5235f8e904f29d06/configuration_kimi_k3.py",
+    "sha256": "735eb9ebe593e17d231e08e1df7f7be9b5ee0e079f511aa201f9572077b416ae",
+    "bytes": 11343
+  },
+  "kimi_k3__modeling_kimi_k3.py": {
+    "url": "https://huggingface.co/moonshotai/Kimi-K3/resolve/f831ab66814297da540d832a5235f8e904f29d06/modeling_kimi_k3.py",
+    "sha256": "b9171c96726eda55234c92ac8dfae7e24c512fda68968ae8f2c3782b42665ea2",
+    "bytes": 53444
+  },
+  "kimi_k3__modeling_kimi_linear.py": {
+    "url": "https://huggingface.co/moonshotai/Kimi-K3/resolve/f831ab66814297da540d832a5235f8e904f29d06/modeling_kimi_linear.py",
+    "sha256": "9e3564c70ac21854ce5a090cc946c5dc76b70d1050ef50840449181a20fff44a",
+    "bytes": 51506
+  },
+  "nemotron__configuration_nemotron_h.py": {
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16/resolve/b4cc202094ea3644bc4461c9fe58ec8b6a3695eb/configuration_nemotron_h.py",
+    "sha256": "0fc818c10506c91bd02df5a605f49cb0704b5498954f46dbde2d63999ae36c3d",
+    "bytes": 19822
+  },
+  "nemotron__modeling_nemotron_h.py": {
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16/resolve/b4cc202094ea3644bc4461c9fe58ec8b6a3695eb/modeling_nemotron_h.py",
+    "sha256": "e1cb5fc02e887983f0a445bf4c1a2604453b2cb2db4624c7004dcf663bbb1b6e",
+    "bytes": 82338
+  }
+}

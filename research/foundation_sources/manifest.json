@@ -1,0 +1,144 @@
+{
+  "olmo": {
+    "url": "https://arxiv.org/html/2604.03444v4",
+    "sha256": "91215bece931c5d0f6845b1b9645d58cb5753853fbc2378c91a740d741e28e12",
+    "bytes": 1764190,
+    "links": [
+      "https://github.com/allenai/OLMo-core",
+      "https://github.com/allenai/OLMo-core/blob/main/src/scripts/official/OLMo-hybrid/OLMo-hybrid-7B-long-context.py",
+      "https://github.com/allenai/OLMo-core/blob/main/src/scripts/official/OLMo-hybrid/OLMo-hybrid-7B-midtrain.py",
+      "https://github.com/allenai/OLMo-core/blob/main/src/scripts/official/OLMo-hybrid/OLMo-hybrid-7B-pretrain.py",
+      "https://github.com/allenai/OLMo-core/blob/main/src/scripts/official/OLMo-hybrid/OLMo-hybrid-7B-sft-instruct.py",
+      "https://github.com/allenai/OLMo-core/blob/main/src/scripts/official/OLMo-hybrid/OLMo-hybrid-7B-sft-think.py",
+      "https://github.com/allenai/open-instruct/tree/main",
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/fla-org/flash-linear-attention",
+      "https://github.com/fla-org/flash-linear-attention/blob/f24317a6a4f513748cd7eb05818534ce66029957/fla/layers/gated_deltanet.py#L40",
+      "https://github.com/mosaicml/llm-foundry",
+      "https://github.com/vllm-project/vllm/pull/32550#issuecomment-3994432476",
+      "https://huggingface.co/collections/allenai/olmo-hybrid"
+    ]
+  },
+  "kimi_linear": {
+    "url": "https://arxiv.org/html/2510.26692v2",
+    "sha256": "df47c94c9131c07e16312076910b52630eb31e3d4a39885d3babed0efa58897e",
+    "bytes": 1207090,
+    "links": [
+      "https://github.com/MoonshotAI/Kimi-Linear",
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/fla-org/flash-linear-attention",
+      "https://github.com/fla-org/flash-linear-attention/tree/main/fla/ops/kda",
+      "https://huggingface.co/datasets/openai/mrcr",
+      "https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct"
+    ]
+  },
+  "kimi_k3": {
+    "url": "https://arxiv.org/html/2607.24653v2",
+    "sha256": "6505e44daf30d6017c538c81915b3e060fd3dbc8f070c08e56cd0d9114f051b9",
+    "bytes": 1520109,
+    "links": [
+      "https://github.com/MoonshotAI/FlashKDA",
+      "https://github.com/MoonshotAI/MoonEP",
+      "https://github.com/MoonshotAI/minitriton",
+      "https://github.com/MoonshotAI/nano-kpu",
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/deepseek-ai/DeepEP",
+      "https://github.com/fla-org/flash-linear-attention",
+      "https://github.com/fla-org/flash-linear-attention/pull/691",
+      "https://github.com/kvcache-ai/AgentENV",
+      "https://github.com/openai/codex",
+      "https://github.com/openai/harmony",
+      "https://huggingface.co/collections/XiaomiMiMo/mimo-v25",
+      "https://huggingface.co/moonshotai/Kimi-K3"
+    ]
+  },
+  "qwen38": {
+    "url": "https://arxiv.org/html/2608.30320v1",
+    "sha256": "c5d6496f8fa06942cd1e02aa80678977533013530e9c1805403f67ecf7c967c7",
+    "bytes": 521298,
+    "links": [
+      "https://github.com/QwenLM/FlashQLA",
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/fla-org/flash-linear-attention",
+      "https://huggingface.co/datasets/openai/mrcr"
+    ]
+  },
+  "nemotron": {
+    "url": "https://arxiv.org/html/2604.12374v1",
+    "sha256": "d132cd3a2455f772bbde3a47155e2d813d366492edb5de3c613acb5a5fa20b79",
+    "bytes": 550980,
+    "links": [
+      "https://github.com/EleutherAI/lm-evaluation-harness",
+      "https://github.com/NVIDIA-NeMo/DataDesigner",
+      "https://github.com/NVIDIA-NeMo/Evaluator",
+      "https://github.com/NVIDIA-NeMo/Evaluator/tree/main/packages/nemo-evaluator-launcher/examples/nemotron/nemotron-3-super",
+      "https://github.com/NVIDIA-NeMo/Gym",
+      "https://github.com/NVIDIA-NeMo/Nemotron",
+      "https://github.com/NVIDIA-NeMo/RL",
+      "https://github.com/NVIDIA-NeMo/Skills",
+      "https://github.com/NVIDIA/Model-Optimizer/",
+      "https://github.com/NVIDIA/Model-Optimizer/tree/main/examples/llm_ptq",
+      "https://github.com/NVIDIA/TransformerEngine/pull/2177",
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/huggingface/math-verify",
+      "https://github.com/meta-pytorch/BackendBench",
+      "https://huggingface.co/MiniMaxAI/MiniMax-M2",
+      "https://huggingface.co/collections/nvidia/nemotron-personas",
+      "https://huggingface.co/collections/nvidia/nemotron-post-training-v3",
+      "https://huggingface.co/datasets/HuggingFaceFW/finepdfs",
+      "https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2",
+      "https://huggingface.co/datasets/gretelai/gretel-safety-alignment-en-v1",
+      "https://huggingface.co/datasets/nvidia/Nemotron-Personas-USA",
+      "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Specialized-v1.1",
+      "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-code-v1",
+      "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
+      "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16",
+      "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+      "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+      "https://huggingface.co/nvidia/Qwen3-Nemotron-235B-A22B-GenRM-2603",
+      "https://huggingface.co/zai-org/GLM-4.7"
+    ]
+  },
+  "deepseek": {
+    "url": "https://arxiv.org/html/2412.19437v2",
+    "sha256": "0768b63dd7e9cb632e71002c823275cf018a49dd3053ea9663c9c5a58eaee4a2",
+    "bytes": 549949,
+    "links": [
+      "https://github.com/NVIDIA/TransformerEngine",
+      "https://github.com/NVIDIA/cutlass",
+      "https://github.com/WildEval/ZeroEval",
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/deepseek-ai/DeepSeek-V3",
+      "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md",
+      "https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md",
+      "https://github.com/openai/simple-evals",
+      "https://huggingface.co/datasets/openai/MMMLU"
+    ]
+  },
+  "gdn": {
+    "url": "https://arxiv.org/html/2412.06464v3",
+    "sha256": "2bd3e89b7c234f61efe570b7cc7aa24bc56b0f8962d7cdd68fbad32c7fb9373b",
+    "bytes": 643534,
+    "links": [
+      "https://github.com/BlinkDL/RWKV-LM/tree/main/RWKV-v7",
+      "https://github.com/NVlabs/GatedDeltaNet",
+      "https://github.com/arXiv/html_feedback/issues",
+      "https://github.com/brucemiller/LaTeXML/issues",
+      "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+      "https://github.com/fla-org/flash-linear-attention/tree/main/fla/ops/generalized_delta_rule",
+      "https://github.com/sustcsonglin/flash-linear-attention"
+    ]
+  }
+}
