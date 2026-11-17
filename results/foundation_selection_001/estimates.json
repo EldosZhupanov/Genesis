@@ -1,0 +1,898 @@
+[
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.0234375,
+        "BF16_conv_state_GiB": 0.0,
+        "BF16_weights_GiB": 0.12990951538085938,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0,
+        "activation_planning_proxy_GiB": 0.8828125,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 206594048,
+        "int4_weights_floor_GiB": 0.032477378845214844,
+        "mixed_AdamW_state_GiB": 1.039276123046875,
+        "planning_GPU_GiB_including_20pct_free": 2.4026107788085938,
+        "prefill_flops_reference_arithmetic": 640000458752,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 4.68750336e+18,
+          "100000000000": 4.68750336e+19,
+          "1000000000000": 4.68750336e+20
+        },
+        "training_flops_per_token": 468750336.0,
+        "training_flops_reference_arithmetic": 1920001376256
+      },
+      {
+        "BF16_KV_GiB": 0.1875,
+        "BF16_conv_state_GiB": 0.0,
+        "BF16_weights_GiB": 0.12990951538085938,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0,
+        "activation_planning_proxy_GiB": 7.0625,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 911237120,
+        "int4_weights_floor_GiB": 0.032477378845214844,
+        "mixed_AdamW_state_GiB": 1.039276123046875,
+        "planning_GPU_GiB_including_20pct_free": 10.127220153808594,
+        "prefill_flops_reference_arithmetic": 16664875761664,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 1.525714944e+19,
+          "100000000000": 1.525714944e+20,
+          "1000000000000": 1.525714944e+21
+        },
+        "training_flops_per_token": 1525714944.0,
+        "training_flops_reference_arithmetic": 49994627284992
+      }
+    ],
+    "counts": {
+      "active_conventional": 69744640,
+      "attention_per_layer": 655488,
+      "gdn_per_layer": 1325136,
+      "linear_active": 52953088,
+      "router_total": 0,
+      "total": 69744640
+    },
+    "design": {
+      "conv": 4,
+      "d": 512,
+      "experts": 8,
+      "family": "A",
+      "ffn": 1536,
+      "head": 64,
+      "layers": 12,
+      "scale": "S",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 69744640,
+    "optional_MLA": {
+      "BF16_compressed_cache_bytes_per_token": 2304,
+      "absorbed_attention_decode_flops_per_prefix_token": 30720,
+      "d_rope": 32,
+      "params": 68369152,
+      "r_kv": 64,
+      "r_q": 128,
+      "status": "optional formula only; compressed cache requires compatible absorbed kernel"
+    }
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.005859375,
+        "BF16_conv_state_GiB": 0.000102996826171875,
+        "BF16_weights_GiB": 0.12795177102088928,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0010986328125,
+        "activation_planning_proxy_GiB": 0.8818359375,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 131041280,
+        "int4_weights_floor_GiB": 0.03198794275522232,
+        "mixed_AdamW_state_GiB": 1.0236141681671143,
+        "planning_GPU_GiB_including_20pct_free": 2.381812632083893,
+        "prefill_flops_reference_arithmetic": 485192892416,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 3.55365888e+18,
+          "100000000000": 3.55365888e+19,
+          "1000000000000": 3.55365888e+20
+        },
+        "training_flops_per_token": 355365888.0,
+        "training_flops_reference_arithmetic": 1455578677248
+      },
+      {
+        "BF16_KV_GiB": 0.046875,
+        "BF16_conv_state_GiB": 0.000102996826171875,
+        "BF16_weights_GiB": 0.12795177102088928,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0010986328125,
+        "activation_planning_proxy_GiB": 7.0546875,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 307202048,
+        "int4_weights_floor_GiB": 0.03198794275522232,
+        "mixed_AdamW_state_GiB": 1.0236141681671143,
+        "planning_GPU_GiB_including_20pct_free": 10.097877085208893,
+        "prefill_flops_reference_arithmetic": 6767761162240,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 6.1960704e+18,
+          "100000000000": 6.1960704e+19,
+          "1000000000000": 6.1960704e+20
+        },
+        "training_flops_per_token": 619607040.0,
+        "training_flops_reference_arithmetic": 20303283486720
+      }
+    ],
+    "counts": {
+      "active_conventional": 68693584,
+      "attention_per_layer": 655488,
+      "gdn_per_layer": 1325136,
+      "linear_active": 51847168,
+      "router_total": 0,
+      "total": 68693584
+    },
+    "design": {
+      "conv": 4,
+      "d": 512,
+      "experts": 8,
+      "family": "B",
+      "ffn": 1152,
+      "head": 64,
+      "layers": 12,
+      "scale": "S",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 68693584,
+    "optional_MLA": null
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.005859375,
+        "BF16_conv_state_GiB": 0.000102996826171875,
+        "BF16_weights_GiB": 0.20054545998573303,
+        "C_distinct_routed_experts_batch16_uniform_approx": 7.919819233939052,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 16777216,
+        "FP32_recurrent_state_GiB": 0.0010986328125,
+        "activation_planning_proxy_GiB": 0.8974609375,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 131131392,
+        "int4_weights_floor_GiB": 0.05013636499643326,
+        "mixed_AdamW_state_GiB": 1.6043636798858643,
+        "planning_GPU_GiB_including_20pct_free": 3.1272807717323303,
+        "prefill_flops_reference_arithmetic": 485561991168,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 3.55636224e+18,
+          "100000000000": 3.55636224e+19,
+          "1000000000000": 3.55636224e+20
+        },
+        "training_flops_per_token": 355636224.0,
+        "training_flops_reference_arithmetic": 1456685973504
+      },
+      {
+        "BF16_KV_GiB": 0.046875,
+        "BF16_conv_state_GiB": 0.000102996826171875,
+        "BF16_weights_GiB": 0.20054545998573303,
+        "C_distinct_routed_experts_batch16_uniform_approx": 7.919819233939052,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 134217728,
+        "FP32_recurrent_state_GiB": 0.0010986328125,
+        "activation_planning_proxy_GiB": 7.1796875,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 307292160,
+        "int4_weights_floor_GiB": 0.05013636499643326,
+        "mixed_AdamW_state_GiB": 1.6043636798858643,
+        "planning_GPU_GiB_including_20pct_free": 10.98006397485733,
+        "prefill_flops_reference_arithmetic": 6770713952256,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 6.19877376e+18,
+          "100000000000": 6.19877376e+19,
+          "1000000000000": 6.19877376e+20
+        },
+        "training_flops_per_token": 619877376.0,
+        "training_flops_reference_arithmetic": 20312141856768
+      }
+    ],
+    "counts": {
+      "active_conventional": 68738640,
+      "attention_per_layer": 655488,
+      "gdn_per_layer": 1325136,
+      "linear_active": 51892224,
+      "router_total": 45056,
+      "total": 107667024
+    },
+    "design": {
+      "conv": 4,
+      "d": 512,
+      "experts": 8,
+      "family": "C",
+      "ffn": 1152,
+      "head": 64,
+      "layers": 12,
+      "scale": "S",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 107667024,
+    "optional_MLA": null
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.09375,
+        "BF16_conv_state_GiB": 0.0,
+        "BF16_weights_GiB": 0.6641616821289062,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0,
+        "activation_planning_proxy_GiB": 1.109375,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 1048674304,
+        "int4_weights_floor_GiB": 0.16604042053222656,
+        "mixed_AdamW_state_GiB": 5.31329345703125,
+        "planning_GPU_GiB_including_20pct_free": 8.028335571289062,
+        "prefill_flops_reference_arithmetic": 3470534901760,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 2.54189568e+19,
+          "100000000000": 2.54189568e+20,
+          "1000000000000": 2.54189568e+21
+        },
+        "training_flops_per_token": 2541895680.0,
+        "training_flops_reference_arithmetic": 10411604705280
+      },
+      {
+        "BF16_KV_GiB": 0.75,
+        "BF16_conv_state_GiB": 0.0,
+        "BF16_weights_GiB": 0.6641616821289062,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0,
+        "activation_planning_proxy_GiB": 8.875,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 3867246592,
+        "int4_weights_floor_GiB": 0.16604042053222656,
+        "mixed_AdamW_state_GiB": 5.31329345703125,
+        "planning_GPU_GiB_including_20pct_free": 17.735366821289062,
+        "prefill_flops_reference_arithmetic": 73943767580672,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 6.769754112e+19,
+          "100000000000": 6.769754112e+20,
+          "1000000000000": 6.769754112e+21
+        },
+        "training_flops_per_token": 6769754112.0,
+        "training_flops_reference_arithmetic": 221831302742016
+      }
+    ],
+    "counts": {
+      "active_conventional": 356569088,
+      "attention_per_layer": 2621568,
+      "gdn_per_layer": 5288032,
+      "linear_active": 322961408,
+      "router_total": 0,
+      "total": 356569088
+    },
+    "design": {
+      "conv": 4,
+      "d": 1024,
+      "experts": 8,
+      "family": "A",
+      "ffn": 3072,
+      "head": 64,
+      "layers": 24,
+      "scale": "M",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 356569088,
+    "optional_MLA": {
+      "BF16_compressed_cache_bytes_per_token": 7680,
+      "absorbed_attention_decode_flops_per_prefix_token": 221184,
+      "d_rope": 32,
+      "params": 344778752,
+      "r_kv": 128,
+      "r_q": 256,
+      "status": "optional formula only; compressed cache requires compatible absorbed kernel"
+    }
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.0234375,
+        "BF16_conv_state_GiB": 0.0004119873046875,
+        "BF16_weights_GiB": 0.6744602918624878,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.00439453125,
+        "activation_planning_proxy_GiB": 1.11181640625,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 765927424,
+        "int4_weights_floor_GiB": 0.16861507296562195,
+        "mixed_AdamW_state_GiB": 5.395682334899902,
+        "planning_GPU_GiB_including_20pct_free": 8.134373426437378,
+        "prefill_flops_reference_arithmetic": 2931029966848,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 2.146750464e+19,
+          "100000000000": 2.146750464e+20,
+          "1000000000000": 2.146750464e+21
+        },
+        "training_flops_per_token": 2146750464.0,
+        "training_flops_reference_arithmetic": 8793089900544
+      },
+      {
+        "BF16_KV_GiB": 0.1875,
+        "BF16_conv_state_GiB": 0.0004119873046875,
+        "BF16_weights_GiB": 0.6744602918624878,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.00439453125,
+        "activation_planning_proxy_GiB": 8.89453125,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 1470570496,
+        "int4_weights_floor_GiB": 0.16861507296562195,
+        "mixed_AdamW_state_GiB": 5.395682334899902,
+        "planning_GPU_GiB_including_20pct_free": 17.862766981124878,
+        "prefill_flops_reference_arithmetic": 34993111826432,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 3.203715072e+19,
+          "100000000000": 3.203715072e+20,
+          "1000000000000": 3.203715072e+21
+        },
+        "training_flops_per_token": 3203715072.0,
+        "training_flops_reference_arithmetic": 104979335479296
+      }
+    ],
+    "counts": {
+      "active_conventional": 362098112,
+      "attention_per_layer": 2621568,
+      "gdn_per_layer": 5288032,
+      "linear_active": 328269824,
+      "router_total": 0,
+      "total": 362098112
+    },
+    "design": {
+      "conv": 4,
+      "d": 1024,
+      "experts": 8,
+      "family": "B",
+      "ffn": 2496,
+      "head": 64,
+      "layers": 24,
+      "scale": "M",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 362098112,
+    "optional_MLA": null
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.0234375,
+        "BF16_conv_state_GiB": 0.0004119873046875,
+        "BF16_weights_GiB": 1.3317936658859253,
+        "C_distinct_routed_experts_batch16_uniform_approx": 7.919819233939052,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 33554432,
+        "FP32_recurrent_state_GiB": 0.00439453125,
+        "activation_planning_proxy_GiB": 1.14306640625,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 766304256,
+        "int4_weights_floor_GiB": 0.3329484164714813,
+        "mixed_AdamW_state_GiB": 10.654349327087402,
+        "planning_GPU_GiB_including_20pct_free": 14.746769666671753,
+        "prefill_flops_reference_arithmetic": 2932573470720,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 2.14788096e+19,
+          "100000000000": 2.14788096e+20,
+          "1000000000000": 2.14788096e+21
+        },
+        "training_flops_per_token": 2147880960.0,
+        "training_flops_reference_arithmetic": 8797720412160
+      },
+      {
+        "BF16_KV_GiB": 0.1875,
+        "BF16_conv_state_GiB": 0.0004119873046875,
+        "BF16_weights_GiB": 1.3317936658859253,
+        "C_distinct_routed_experts_batch16_uniform_approx": 7.919819233939052,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 268435456,
+        "FP32_recurrent_state_GiB": 0.00439453125,
+        "activation_planning_proxy_GiB": 9.14453125,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 1470947328,
+        "int4_weights_floor_GiB": 0.3329484164714813,
+        "mixed_AdamW_state_GiB": 10.654349327087402,
+        "planning_GPU_GiB_including_20pct_free": 24.748600721359253,
+        "prefill_flops_reference_arithmetic": 35005459857408,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 3.204845568e+19,
+          "100000000000": 3.204845568e+20,
+          "1000000000000": 3.204845568e+21
+        },
+        "training_flops_per_token": 3204845568.0,
+        "training_flops_reference_arithmetic": 105016379572224
+      }
+    ],
+    "counts": {
+      "active_conventional": 362286528,
+      "attention_per_layer": 2621568,
+      "gdn_per_layer": 5288032,
+      "linear_active": 328458240,
+      "router_total": 188416,
+      "total": 715001280
+    },
+    "design": {
+      "conv": 4,
+      "d": 1024,
+      "experts": 8,
+      "family": "C",
+      "ffn": 2496,
+      "head": 64,
+      "layers": 24,
+      "scale": "M",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 715001280,
+    "optional_MLA": null
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.21875,
+        "BF16_conv_state_GiB": 0.0,
+        "BF16_weights_GiB": 2.7658491134643555,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0,
+        "activation_planning_proxy_GiB": 1.53125,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 3775102976,
+        "int4_weights_floor_GiB": 0.6914622783660889,
+        "mixed_AdamW_state_GiB": 22.126792907714844,
+        "planning_GPU_GiB_including_20pct_free": 29.572553634643555,
+        "prefill_flops_reference_arithmetic": 13538206679040,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 9.91567872e+19,
+          "100000000000": 9.91567872e+20,
+          "1000000000000": 9.91567872e+21
+        },
+        "training_flops_per_token": 9915678720.0,
+        "training_flops_reference_arithmetic": 40614620037120
+      },
+      {
+        "BF16_KV_GiB": 1.75,
+        "BF16_conv_state_GiB": 0.0,
+        "BF16_weights_GiB": 2.7658491134643555,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0,
+        "activation_planning_proxy_GiB": 12.25,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 10351771648,
+        "int4_weights_floor_GiB": 0.6914622783660889,
+        "mixed_AdamW_state_GiB": 22.126792907714844,
+        "planning_GPU_GiB_including_20pct_free": 42.970991134643555,
+        "prefill_flops_reference_arithmetic": 216057792954368,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 1.9780681728e+20,
+          "100000000000": 1.9780681728e+21,
+          "1000000000000": 1.9780681728e+22
+        },
+        "training_flops_per_token": 19780681728.0,
+        "training_flops_reference_arithmetic": 648173378863104
+      }
+    ],
+    "counts": {
+      "active_conventional": 1484903936,
+      "attention_per_layer": 10485888,
+      "gdn_per_layer": 21127296,
+      "linear_active": 1417674752,
+      "router_total": 0,
+      "total": 1484903936
+    },
+    "design": {
+      "conv": 4,
+      "d": 2048,
+      "experts": 8,
+      "family": "A",
+      "ffn": 6144,
+      "head": 64,
+      "layers": 28,
+      "scale": "L",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 1484903936,
+    "optional_MLA": {
+      "BF16_compressed_cache_bytes_per_token": 16128,
+      "absorbed_attention_decode_flops_per_prefix_token": 974848,
+      "d_rope": 32,
+      "params": 1428036608,
+      "r_kv": 256,
+      "r_q": 512,
+      "status": "optional formula only; compressed cache requires compatible absorbed kernel"
+    }
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.0546875,
+        "BF16_conv_state_GiB": 0.0009613037109375,
+        "BF16_weights_GiB": 2.751429557800293,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.01025390625,
+        "activation_planning_proxy_GiB": 1.53173828125,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 3074072576,
+        "int4_weights_floor_GiB": 0.6878573894500732,
+        "mixed_AdamW_state_GiB": 22.011436462402344,
+        "planning_GPU_GiB_including_20pct_free": 29.42896842956543,
+        "prefill_flops_reference_arithmetic": 12110247493632,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 8.869810176e+19,
+          "100000000000": 8.869810176e+20,
+          "1000000000000": 8.869810176e+21
+        },
+        "training_flops_per_token": 8869810176.0,
+        "training_flops_reference_arithmetic": 36330742480896
+      },
+      {
+        "BF16_KV_GiB": 0.4375,
+        "BF16_conv_state_GiB": 0.0009613037109375,
+        "BF16_weights_GiB": 2.751429557800293,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.01025390625,
+        "activation_planning_proxy_GiB": 12.25390625,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 4718239744,
+        "int4_weights_floor_GiB": 0.6878573894500732,
+        "mixed_AdamW_state_GiB": 22.011436462402344,
+        "planning_GPU_GiB_including_20pct_free": 42.83167839050293,
+        "prefill_flops_reference_arithmetic": 123820014829568,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 1.1336060928e+20,
+          "100000000000": 1.1336060928e+21,
+          "1000000000000": 1.1336060928e+22
+        },
+        "training_flops_per_token": 11336060928.0,
+        "training_flops_reference_arithmetic": 371460044488704
+      }
+    ],
+    "counts": {
+      "active_conventional": 1477162496,
+      "attention_per_layer": 10485888,
+      "gdn_per_layer": 21127296,
+      "linear_active": 1409417216,
+      "router_total": 0,
+      "total": 1477162496
+    },
+    "design": {
+      "conv": 4,
+      "d": 2048,
+      "experts": 8,
+      "family": "B",
+      "ffn": 4800,
+      "head": 64,
+      "layers": 28,
+      "scale": "L",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 1477162496,
+    "optional_MLA": null
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.0546875,
+        "BF16_conv_state_GiB": 0.0009613037109375,
+        "BF16_weights_GiB": 5.718562126159668,
+        "C_distinct_routed_experts_batch16_uniform_approx": 7.919819233939052,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 67108864,
+        "FP32_recurrent_state_GiB": 0.01025390625,
+        "activation_planning_proxy_GiB": 1.59423828125,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 3074957312,
+        "int4_weights_floor_GiB": 1.429640531539917,
+        "mixed_AdamW_state_GiB": 45.748497009277344,
+        "planning_GPU_GiB_including_20pct_free": 59.17841911315918,
+        "prefill_flops_reference_arithmetic": 12113871372288,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 8.872464384e+19,
+          "100000000000": 8.872464384e+20,
+          "1000000000000": 8.872464384e+21
+        },
+        "training_flops_per_token": 8872464384.0,
+        "training_flops_reference_arithmetic": 36341614116864
+      },
+      {
+        "BF16_KV_GiB": 0.4375,
+        "BF16_conv_state_GiB": 0.0009613037109375,
+        "BF16_weights_GiB": 5.718562126159668,
+        "C_distinct_routed_experts_batch16_uniform_approx": 7.919819233939052,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 536870912,
+        "FP32_recurrent_state_GiB": 0.01025390625,
+        "activation_planning_proxy_GiB": 12.75390625,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 4719124480,
+        "int4_weights_floor_GiB": 1.429640531539917,
+        "mixed_AdamW_state_GiB": 45.748497009277344,
+        "planning_GPU_GiB_including_20pct_free": 73.12800407409668,
+        "prefill_flops_reference_arithmetic": 123849005858816,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 1.1338715136e+20,
+          "100000000000": 1.1338715136e+21,
+          "1000000000000": 1.1338715136e+22
+        },
+        "training_flops_per_token": 11338715136.0,
+        "training_flops_reference_arithmetic": 371547017576448
+      }
+    ],
+    "counts": {
+      "active_conventional": 1477604864,
+      "attention_per_layer": 10485888,
+      "gdn_per_layer": 21127296,
+      "linear_active": 1409859584,
+      "router_total": 442368,
+      "total": 3070129664
+    },
+    "design": {
+      "conv": 4,
+      "d": 2048,
+      "experts": 8,
+      "family": "C",
+      "ffn": 4800,
+      "head": 64,
+      "layers": 28,
+      "scale": "L",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 3070129664,
+    "optional_MLA": null
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.5,
+        "BF16_conv_state_GiB": 0.0,
+        "BF16_weights_GiB": 12.000503540039062,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0,
+        "activation_planning_proxy_GiB": 2.4375,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 14764474368,
+        "int4_weights_floor_GiB": 3.0001258850097656,
+        "mixed_AdamW_state_GiB": 96.0040283203125,
+        "planning_GPU_GiB_including_20pct_free": 123.05191040039062,
+        "prefill_flops_reference_arithmetic": 56076166758400,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 4.10714112e+20,
+          "100000000000": 4.10714112e+21,
+          "1000000000000": 4.10714112e+22
+        },
+        "training_flops_per_token": 41071411200.0,
+        "training_flops_reference_arithmetic": 168228500275200
+      },
+      {
+        "BF16_KV_GiB": 4.0,
+        "BF16_conv_state_GiB": 0.0,
+        "BF16_weights_GiB": 12.000503540039062,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0,
+        "activation_planning_proxy_GiB": 19.5,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 29796859904,
+        "int4_weights_floor_GiB": 3.0001258850097656,
+        "mixed_AdamW_state_GiB": 96.0040283203125,
+        "planning_GPU_GiB_including_20pct_free": 144.38003540039062,
+        "prefill_flops_reference_arithmetic": 694899938689024,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 6.3619989504e+20,
+          "100000000000": 6.3619989504e+21,
+          "1000000000000": 6.3619989504e+22
+        },
+        "training_flops_per_token": 63619989504.0,
+        "training_flops_reference_arithmetic": 2084699816067072
+      }
+    ],
+    "counts": {
+      "active_conventional": 6442721280,
+      "attention_per_layer": 41943168,
+      "gdn_per_layer": 84459712,
+      "linear_active": 6308233216,
+      "router_total": 0,
+      "total": 6442721280
+    },
+    "design": {
+      "conv": 4,
+      "d": 4096,
+      "experts": 8,
+      "family": "A",
+      "ffn": 12288,
+      "head": 64,
+      "layers": 32,
+      "scale": "XL",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 6442721280,
+    "optional_MLA": {
+      "BF16_compressed_cache_bytes_per_token": 34816,
+      "absorbed_attention_decode_flops_per_prefix_token": 4325376,
+      "d_rope": 32,
+      "params": 6178525184,
+      "r_kv": 512,
+      "r_q": 1024,
+      "status": "optional formula only; compressed cache requires compatible absorbed kernel"
+    }
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.125,
+        "BF16_conv_state_GiB": 0.002197265625,
+        "BF16_weights_GiB": 11.932391166687012,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0234375,
+        "activation_planning_proxy_GiB": 2.4384765625,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 13124370432,
+        "int4_weights_floor_GiB": 2.983097791671753,
+        "mixed_AdamW_state_GiB": 95.4591293334961,
+        "planning_GPU_GiB_including_20pct_free": 122.37200736999512,
+        "prefill_flops_reference_arithmetic": 52657641226240,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 3.856760832e+20,
+          "100000000000": 3.856760832e+21,
+          "1000000000000": 3.856760832e+22
+        },
+        "training_flops_per_token": 38567608320.0,
+        "training_flops_reference_arithmetic": 157972923678720
+      },
+      {
+        "BF16_KV_GiB": 1.0,
+        "BF16_conv_state_GiB": 0.002197265625,
+        "BF16_weights_GiB": 11.932391166687012,
+        "C_distinct_routed_experts_batch16_uniform_approx": 0,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 0,
+        "FP32_recurrent_state_GiB": 0.0234375,
+        "activation_planning_proxy_GiB": 19.5078125,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 16882466816,
+        "int4_weights_floor_GiB": 2.983097791671753,
+        "mixed_AdamW_state_GiB": 95.4591293334961,
+        "planning_GPU_GiB_including_20pct_free": 143.70867729187012,
+        "prefill_flops_reference_arithmetic": 482833780965376,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 4.4204752896e+20,
+          "100000000000": 4.4204752896e+21,
+          "1000000000000": 4.4204752896e+22
+        },
+        "training_flops_per_token": 44204752896.0,
+        "training_flops_reference_arithmetic": 1448501342896128
+      }
+    ],
+    "counts": {
+      "active_conventional": 6406153728,
+      "attention_per_layer": 41943168,
+      "gdn_per_layer": 84459712,
+      "linear_active": 6270484480,
+      "router_total": 0,
+      "total": 6406153728
+    },
+    "design": {
+      "conv": 4,
+      "d": 4096,
+      "experts": 8,
+      "family": "B",
+      "ffn": 9600,
+      "head": 64,
+      "layers": 32,
+      "scale": "XL",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 6406153728,
+    "optional_MLA": null
+  },
+  {
+    "costs": [
+      {
+        "BF16_KV_GiB": 0.125,
+        "BF16_conv_state_GiB": 0.002197265625,
+        "BF16_weights_GiB": 25.55733013153076,
+        "C_distinct_routed_experts_batch16_uniform_approx": 7.919819233939052,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 134217728,
+        "FP32_recurrent_state_GiB": 0.0234375,
+        "activation_planning_proxy_GiB": 2.5634765625,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 13126402048,
+        "int4_weights_floor_GiB": 6.38933253288269,
+        "mixed_AdamW_state_GiB": 204.4586410522461,
+        "planning_GPU_GiB_including_20pct_free": 258.7776470184326,
+        "prefill_flops_reference_arithmetic": 52665962725376,
+        "sequence_length": 4096,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 3.8573703168e+20,
+          "100000000000": 3.8573703168e+21,
+          "1000000000000": 3.8573703168e+22
+        },
+        "training_flops_per_token": 38573703168.0,
+        "training_flops_reference_arithmetic": 157997888176128
+      },
+      {
+        "BF16_KV_GiB": 1.0,
+        "BF16_conv_state_GiB": 0.002197265625,
+        "BF16_weights_GiB": 25.55733013153076,
+        "C_distinct_routed_experts_batch16_uniform_approx": 7.919819233939052,
+        "C_forward_wire_payload_bytes_per_moe_layer_remote_fraction_1": 1073741824,
+        "FP32_recurrent_state_GiB": 0.0234375,
+        "activation_planning_proxy_GiB": 20.5078125,
+        "batch": 1,
+        "decode_flops_one_token_at_prefix_T_batch1": 16884498432,
+        "int4_weights_floor_GiB": 6.38933253288269,
+        "mixed_AdamW_state_GiB": 204.4586410522461,
+        "planning_GPU_GiB_including_20pct_free": 281.2080669403076,
+        "prefill_flops_reference_arithmetic": 482900352958464,
+        "sequence_length": 32768,
+        "training_FLOPs_for_token_budgets": {
+          "10000000000": 4.4210847744e+20,
+          "100000000000": 4.4210847744e+21,
+          "1000000000000": 4.4210847744e+22
+        },
+        "training_flops_per_token": 44210847744.0,
+        "training_flops_reference_arithmetic": 1448701058875392
+      }
+    ],
+    "counts": {
+      "active_conventional": 6407169536,
+      "attention_per_layer": 41943168,
+      "gdn_per_layer": 84459712,
+      "linear_active": 6271500288,
+      "router_total": 1015808,
+      "total": 13720987136
+    },
+    "design": {
+      "conv": 4,
+      "d": 4096,
+      "experts": 8,
+      "family": "C",
+      "ffn": 9600,
+      "head": 64,
+      "layers": 32,
+      "scale": "XL",
+      "topk": 2,
+      "vocab": 32768
+    },
+    "meta_count": 13720987136,
+    "optional_MLA": null
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "base_commit": "eabd91c35b8e21e03417e09a0ac5b618442d88f7",
+  "branch": "research/foundation-architecture-selection",
+  "elapsed_seconds": 0.12743109599978197,
+  "execution": "integer arithmetic and CPU meta shapes only; no weights/training/GPU kernels",
+  "python": "3.12.13",
+  "seed": null,
+  "source_sha256": "bba6f4f3bb185ad1f0d210dd56056e8ff3b1e069f8b3e5058f87888af63432b1",
+  "system": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "torch": "2.13.0+cu130"
+}

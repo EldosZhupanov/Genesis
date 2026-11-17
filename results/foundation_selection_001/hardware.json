@@ -1,0 +1,16 @@
+{
+  "GPU": "NVIDIA GeForce RTX4050 LaptopGPU",
+  "compute_capability": "8.9(SM89)",
+  "VRAM_MiB": 6141,
+  "free_VRAM_MiB_at_inspection": 5920,
+  "WSL_RAM_MiB": 8939,
+  "available_RAM_MiB_at_inspection": 7414,
+  "swap_MiB": 12288,
+  "torch": "2.13.0+cu130",
+  "python": "3.12.13",
+  "CUDA_build": "13.0",
+  "data_or_weight_downloads": false,
+  "training": false,
+  "analytical_calculator_uses_GPU": false,
+  "regression_GPU_use": "Five existing CUDA forward/backward smoke tests;no optimizer updates"
+}

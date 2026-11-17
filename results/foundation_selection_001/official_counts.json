@@ -1,0 +1,36 @@
+{
+  "deepseek": {
+    "HF_total": 684489845504,
+    "MTP_new": 11610068224,
+    "active_main_including_both_embeddings": 37552297472,
+    "constructor_total": 684489845504,
+    "export_duplicate_embeddings": 1853358080,
+    "main_total": 671026419200
+  },
+  "kimi_linear": {
+    "HF_total": 49122681728,
+    "active_excluding_both_embeddings": 2729485184,
+    "active_excluding_input": 3106972544,
+    "active_including_both_embeddings": 3484459904,
+    "constructor_total": 49122681728
+  },
+  "nemotron": {
+    "HF_total": 123611012096,
+    "MTP_review": 2942324736,
+    "main_constructor_independent_review": 120668687360
+  },
+  "olmo": {
+    "HF_total": 7430870688,
+    "constructor_total": 7430870688,
+    "minus_one_Vd": 7045519008,
+    "minus_two_Vd": 6660167328
+  },
+  "qwen38": {
+    "HF_BF16_total": 179999981424,
+    "ngram_independent_review": 51200245760,
+    "status": "partial reconciliation only; no exact MTP split established",
+    "text_main_independent_review": 125743653760,
+    "unreconciled_MTP_export_remainder": 2607150848,
+    "vision_independent_review": 448931056
+  }
+}

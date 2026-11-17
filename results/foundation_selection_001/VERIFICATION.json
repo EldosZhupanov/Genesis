@@ -1,0 +1,14 @@
+{
+  "protected_files": 358,
+  "unchanged": 358,
+  "local_links_checked": 17,
+  "evidence_rows": 55,
+  "arithmetic_meta_only": true,
+  "full_regression_command": ".venv/bin/python -m pytest -q -k 'not test_small_batch_can_be_fitted and not test_runner_persistence_timeout_and_no_overwrite'",
+  "tests_passed": 91,
+  "historical_optimizer_cases_deselected": 5,
+  "tests_seconds": 38.05,
+  "CUDA_regression_smoke_cases": 5,
+  "training_optimizer_updates": 0,
+  "errors": []
+}
