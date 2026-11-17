@@ -1,6 +1,31 @@
 # GENESIS LAB — фактический статус, 2026-11-17
 
-## Prior-art gate перед EXP-003
+## Q1: возможность контролируемого дизайна — GO
+
+Ветка `research/exp-003-topology-design`, база clean`4b3e1da`.
+[Q1_DESIGN_AUDIT](research/Q1_DESIGN_AUDIT.md): два связных неизоморфных
+3-регулярных support-графа5+5/15рёбер, одинаковые степени/маргиналы/расстояния,
+разные spectra и C4counts5/6. Нормализованные λ2=.460655337083/.333333333333.
+Минимум5+5 относится к выбранному connected regular balanced классу; connected
+nonregular balanced pair существует уже4+4, disconnected pair3+3.
+
+[Инструмент](experiments/EXP-003/graph_design.py), [черновик протокола](experiments/EXP-003/PROTOCOL_DRAFT.md).
+720sequences/cycle,32tokens,2queries; полные token-by-position/label margins
+точно совпадают. Shared lookup2000, common-unseen656querycells,96fixed-query
+counterfactualpairs,160seen+160unseen overwritecases.10whole-replicate relabelings;
+197protected old hashes сохранены. Source frozen`d17930a`, CPU raw`661b815`.
+Независимый CPU replay дал побайтно тот же design.json;
+[финальная read-only проверка](experiments/EXP-003/FINAL_REVIEW.json) PASS.
+
+CPU graph/data audit3.153123421s (specified computation interval, не GPUtraining).
+78tests PASS,5legacy optimization tests deselected по запрету на обучение.
+Новых optimizer runs,checkpoint edits или push не было. **GO_DESIGN_ONLY**:
+данные позволяют будущий support-family contrast; нейросетевой эффект неизвестен.
+Joint frequencies,cycles,twins меняются одновременно: λ2 causality не изолирована.
+Следующий шаг — отдельная ограниченная baseline qualification/registration с
+новым finaltest и исправлением timeout вне frozenEXP-002, без автоматического запуска.
+
+## Prior-art gate перед EXP-003 (предыдущий этап)
 
 Ветка `research/prior-art-novelty-audit` от чистого `068c33f`.
 [Полный аудит](research/PRIOR_ART_AUDIT.md) проверяет семь первоисточников,
@@ -12,8 +37,9 @@ MQAR, GDN+SWA, query-feedback и held-out variable–value bindings уже оп�
 Предложены три отдельные проверки: geometry of binding support; contraction
 versus retention в query-feedback; certified skipping с учётом полной стоимости.
 Приоритет — сначала выполнимость matched graph design, без обучения. Прежний
-four-key support не позволяет требуемого topology contrast. Протокола EXP-003
-пока нет. Новые архитектуры, training runs и push не выполнялись.
+four-key support не позволяет требуемого topology contrast. На том этапе
+протокола EXP-003 не было; теперь создан только draft. Новые архитектуры,
+training runs и push не выполнялись.
 Семь текстов проверены с оговорками доступа/версий: OpenReview403, PNAS publisher
 SI не получен, использовано авторское приложение. Внешние результаты не
 воспроизводились. Ниже сохранены факты завершённого EXP-002.

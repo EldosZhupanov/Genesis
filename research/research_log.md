@@ -125,3 +125,27 @@ EXP-001/002 источники/результаты/checkpoints не измен�
 не выполнялись. Результаты чужих публикаций не воспроизведены. Подробная
 версионность, код, hashes и ограничения — research/literature registry;
 короткая передача — [PRIOR_ART_GPT6](PRIOR_ART_GPT6.md).
+
+## Запись008 — Q1 graph/data feasibility, 2026-11-17
+
+От clean4b3e1da создана research/exp-003-topology-design. Source/черновик
+зафиксированыd17930a до CPUrun; retained evidence661b815. Два connected3regular
+5+5/E15 supportgraphs,VF2noniso,λ2=.460655337/.333333333,C4=5/6,distances equal.
+No connected3+3 pair found after all512matrices; connected nonregular4+4 witness
+retained. Minimal5+5 is conditional on regular balanced connected chosen scope.
+
+Generator720/cycle,T32,2queries; exact key/value/position/label balance96writes/edge.
+Shared2000lookup,656common-heldcells,96same-query one-value-token CFpairs,
+160seen+160unseen overwritecases. Independent token oracle10,784base labels,
+10fixed-whole-replicate relabelings;197old EXP/prior-art hashes unchanged.
+78testsPASS37.85s,5legacy optimizing cases excluded per explicit no-training
+instruction; no old tests edited. Independent agent checked16,544labels on an
+expanded fixture and separately countedcycles. CPUcompute3.153123421s, not speedclaim.
+
+[Q1_DESIGN_AUDIT](Q1_DESIGN_AUDIT.md): GO_DESIGN_ONLY. Joint support/conditional
+frequencies,cycles,twins co-vary; no isolated λ2 causality or neural benefit shown.
+Added nearest bipartite concept-percolation prior art, without changing oldaudit.
+Next is separate baseline qualification + frozen learning protocol/newsealedtest;
+none started. Checkpoints,EXP-001/002 and IsingEngine untouched; no push.
+Final independent CPU replay3.008152548s instrument/3.571195804s process,
+design.json byte-identical SHA9bb863bd…; FINAL_REVIEW PASS, no blocking findings.

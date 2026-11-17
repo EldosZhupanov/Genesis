@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "verdict": "GO_DESIGN_ONLY",
+  "reviewer": "/root/q1_design_reviewer",
+  "review_type": "independent read-only agent; not external peer review",
+  "time_utc": "2026-11-17T06:59:36.511629+00:00",
+  "instrument_commit": "d17930a2a67d4a60507a0b8aba278f953a773ed7",
+  "raw_commit": "661b815",
+  "reviewed_report_sha256": "4eb8e383fb0ea8984d6441cd51bf459d9c3728ea01673482827c40b0ad3d5ab5",
+  "replay": {
+    "directory": "/tmp/exp003-final-review-bad6q6bb/replay",
+    "exit_code": 0,
+    "stderr": "",
+    "instrument_interval_seconds": 3.008152548001817,
+    "process_wall_seconds": 3.571195804001036,
+    "design_json_byte_identical": true,
+    "design_json_semantically_identical": true,
+    "retained_and_replay_sha256": "9bb863bd7e57e949750d5d7b1cd63b88bd10455a453c8f645c71bfc3e64c6507"
+  },
+  "protected_files_matching": 197,
+  "recorded_source_hashes_match": true,
+  "git_diff_check": "PASS",
+  "regression_record_verified": {
+    "passed": 78,
+    "deselected": 5,
+    "pytest_reexecuted_by_final_reviewer": false
+  },
+  "blocking_issues": [],
+  "scope_limits": [
+    "No neural efficacy or isolated spectral mechanism conclusion",
+    "No world novelty or measured training cost advantage",
+    "Draft protocol and exposed fixtures are not authorization or final holdout"
+  ]
+}

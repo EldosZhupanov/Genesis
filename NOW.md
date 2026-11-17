@@ -1,30 +1,31 @@
 # Current state — 2026-11-17
 
-Active task complete: prior-art/novelty audit before EXP-003.
-Branch research/prior-art-novelty-audit, from clean068c33f; no push/training.
-Read research/PRIOR_ART_AUDIT.md, research/PRIOR_ART_GPT6.md and GENESIS_STATUS.md.
-Source versions/code SHAs/access limits and integrity: research/literature/.
+Q1 graph/data feasibility: GO_DESIGN_ONLY, not a neural result/training approval.
+Branch research/exp-003-topology-design, from clean4b3e1da; no push/training.
+Read research/Q1_DESIGN_AUDIT.md, experiments/EXP-003/PROTOCOL_DRAFT.md,
+results/EXP-003/design_001/metadata.json and GENESIS_STATUS.md.
 
-Seven primary papers checked, plus nearest coverage/stability/curriculum/skip
-analogues. Generic hybrid, MQAR and held-out-binding learning are known;
-Wu2025 AppendixG already excludes10% variable-number pairs. Current Zoology
-also has forgetting/compound-key recall. Broad EXP-003 is REPLICATION.
-No POTENTIALLY_NEW status awarded. No new architecture implemented.
-OpenReview inaccessible; author renamed v2 used. PNAS SI blocked; author
-appendix used. External benchmark results not independently reproduced.
+Source/config freeze d17930a; retained CPU evidence661b815.
+Connected3regular5+5 pair,E15,VF2noniso; lambda2_normalized .460655337/.333333333;
+C4counts5/6; same degree and distance histograms. Minimal5+5 only within balanced
+connected regular uniform-edge-exposure scope; nonregular connected4+4 exists.
+720trainexamples/cycle,T32,2labels,96exposures/edge; exact token-position margins.
+Shared2000lookup,656common-unseenquerycells,96fixedqueryCFpairs,160+160overwrite.
+10whole-replicate key/value renamings, never arbitrary per-cycle permutation.
+CPU audit3.153123421s for compute interval; no neural time/memory claim.
+78testsPASS37.85s,5legacy optimizer tests deselected per user no-training scope.
+16focused tests; independent pre-run read-only review PASS;197old hashes preserved.
+Independent final CPU replay byte-identical design.json; FINAL_REVIEW.json PASS.
 
-EXP-001/002 frozen and unchanged. EXP-002 facts: sameTransformer1,101,888p;
-tiny16/16@20steps; fresh primary256/256,querypairs64/64,heldbindings0/78,
-overwrittenkey17/64; all900/1280. Freshphase34.393125s,peakallocated99.106MiB.
-Only narrow in-domain qualification passed; finaltest consumed; one seed.
-Calibration values arm censored365s/exit124; retain INCIDENT_001 and no retry.
-67 tests passed before source freeze; no code tests or training rerun in this audit.
-70 EXP-001 protected +108 EXP-002 raw hashes,183 tracked frozen paths checked.
+Joint edge frequencies, cycles and twins are the support-family intervention;
+lambda2 mechanism and superiority unestablished. Fixtures exposed, not finaltest.
+Q1 remains INCREMENTAL; nearest percolation/entity-property prior art added only
+to new audit. Old PRIOR_ART_AUDIT and all EXP-001/002/model/checkpoint files intact.
+EXP-002 narrow primary256/256,heldbindings0/78,overwritten17/64,one seed unchanged.
+Existing EXP-002 finaltest consumed; graceful timeout defect still unmodified.
 
-Next recommended question: matched binding-support geometry (Q1), starting with
-data-design feasibility only. Old K4,4-minus-matching support has no nonisomorphic
-degree-matched contrast; larger alphabet needs fresh baseline qualification.
-Q2 query-feedback retention and Q3 certified skipping are separate candidates,
-not authorized training protocols. If only baseline learning is desired, label
-counterfactual/overwrite EXP-003 REPLICATION. Freeze new protocol/data/test first;
-fix graceful timeout outside frozenEXP-002 before any future run.
+Next: separately freeze an affordable fresh5-key baseline qualification/learning
+protocol, final seed/seal, optimizer/device/checkpoint rules and matched budget.
+Proposed20cycles900steps/460800tokens/28800labels per arm are NOT executed.
+No new architecture, expensive runs or automatic training. Fix timeout only
+outside frozenEXP-002. Preserve null/negative outcomes and individual block failures.
