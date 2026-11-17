@@ -1,0 +1,2019 @@
+{
+  "decision": "GO_DESIGN_ONLY",
+  "graphs": [
+    {
+      "spec": {
+        "name": "A_complement_C10",
+        "nk": 5,
+        "nv": 5,
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      "degrees_K": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "degrees_V": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "connected": true,
+      "components": [
+        [
+          [
+            "k",
+            0
+          ],
+          [
+            "k",
+            1
+          ],
+          [
+            "k",
+            2
+          ],
+          [
+            "k",
+            3
+          ],
+          [
+            "k",
+            4
+          ],
+          [
+            "v",
+            0
+          ],
+          [
+            "v",
+            1
+          ],
+          [
+            "v",
+            2
+          ],
+          [
+            "v",
+            3
+          ],
+          [
+            "v",
+            4
+          ]
+        ]
+      ],
+      "normalized_laplacian_spectrum": [
+        0.0,
+        0.4606553370833687,
+        0.46065533708336887,
+        0.7939886704167018,
+        0.7939886704167018,
+        1.2060113295832982,
+        1.2060113295832988,
+        1.5393446629166305,
+        1.539344662916632,
+        2.000000000000001
+      ],
+      "lambda2_normalized": 0.4606553370833687,
+      "algebraic_connectivity_combinatorial": 1.381966011250105,
+      "all_simple_cycles_by_length": {
+        "4": 5,
+        "6": 15,
+        "8": 25,
+        "10": 8
+      },
+      "cycle_space_dimension": 6,
+      "distance_histogram_unordered": {
+        "1": 15,
+        "2": 20,
+        "3": 10
+      },
+      "cross_part_distance_histogram": {
+        "1": 15,
+        "3": 10
+      },
+      "diameter": 3,
+      "same_part_twins": {
+        "k": [],
+        "v": []
+      }
+    },
+    {
+      "spec": {
+        "name": "B_complement_C4_C6",
+        "nk": 5,
+        "nv": 5,
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      "degrees_K": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "degrees_V": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "connected": true,
+      "components": [
+        [
+          [
+            "k",
+            0
+          ],
+          [
+            "k",
+            1
+          ],
+          [
+            "k",
+            2
+          ],
+          [
+            "k",
+            3
+          ],
+          [
+            "k",
+            4
+          ],
+          [
+            "v",
+            0
+          ],
+          [
+            "v",
+            1
+          ],
+          [
+            "v",
+            2
+          ],
+          [
+            "v",
+            3
+          ],
+          [
+            "v",
+            4
+          ]
+        ]
+      ],
+      "normalized_laplacian_spectrum": [
+        0.0,
+        0.3333333333333335,
+        0.6666666666666669,
+        0.666666666666667,
+        0.9999999999999999,
+        1.0,
+        1.3333333333333335,
+        1.333333333333334,
+        1.6666666666666665,
+        2.0
+      ],
+      "lambda2_normalized": 0.3333333333333335,
+      "algebraic_connectivity_combinatorial": 0.9999999999999987,
+      "all_simple_cycles_by_length": {
+        "4": 6,
+        "6": 12,
+        "8": 24,
+        "10": 12
+      },
+      "cycle_space_dimension": 6,
+      "distance_histogram_unordered": {
+        "1": 15,
+        "2": 20,
+        "3": 10
+      },
+      "cross_part_distance_histogram": {
+        "1": 15,
+        "3": 10
+      },
+      "diameter": 3,
+      "same_part_twins": {
+        "k": [
+          [
+            0,
+            1
+          ]
+        ],
+        "v": [
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "part_preserving_isomorphic": false,
+  "uncolored_isomorphic": false,
+  "common_seen_edges": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      3
+    ]
+  ],
+  "common_held_edges": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "frequency_signature": {
+    "associations:2": 720,
+    "examples": 720,
+    "fact_query_distance:15": 180,
+    "fact_query_distance:17": 180,
+    "fact_query_distance:18": 180,
+    "fact_query_distance:23": 360,
+    "fact_query_distance:24": 180,
+    "fact_query_distance:29": 180,
+    "fact_query_distance:9": 180,
+    "label:131": 288,
+    "label:132": 288,
+    "label:133": 288,
+    "label:134": 288,
+    "label:135": 288,
+    "position:0:token:1": 360,
+    "position:0:token:259": 31,
+    "position:0:token:260": 27,
+    "position:0:token:261": 17,
+    "position:0:token:262": 19,
+    "position:0:token:263": 22,
+    "position:0:token:264": 21,
+    "position:0:token:265": 19,
+    "position:0:token:266": 25,
+    "position:0:token:267": 27,
+    "position:0:token:268": 24,
+    "position:0:token:269": 24,
+    "position:0:token:270": 21,
+    "position:0:token:271": 20,
+    "position:0:token:272": 17,
+    "position:0:token:273": 27,
+    "position:0:token:274": 19,
+    "position:10:token:259": 45,
+    "position:10:token:260": 39,
+    "position:10:token:261": 48,
+    "position:10:token:262": 38,
+    "position:10:token:263": 48,
+    "position:10:token:264": 50,
+    "position:10:token:265": 38,
+    "position:10:token:266": 50,
+    "position:10:token:267": 48,
+    "position:10:token:268": 48,
+    "position:10:token:269": 53,
+    "position:10:token:270": 49,
+    "position:10:token:271": 51,
+    "position:10:token:272": 42,
+    "position:10:token:273": 31,
+    "position:10:token:274": 42,
+    "position:11:token:259": 38,
+    "position:11:token:260": 44,
+    "position:11:token:261": 41,
+    "position:11:token:262": 56,
+    "position:11:token:263": 43,
+    "position:11:token:264": 42,
+    "position:11:token:265": 46,
+    "position:11:token:266": 41,
+    "position:11:token:267": 51,
+    "position:11:token:268": 50,
+    "position:11:token:269": 46,
+    "position:11:token:270": 53,
+    "position:11:token:271": 53,
+    "position:11:token:272": 40,
+    "position:11:token:273": 33,
+    "position:11:token:274": 43,
+    "position:12:token:1": 360,
+    "position:12:token:259": 24,
+    "position:12:token:260": 28,
+    "position:12:token:261": 24,
+    "position:12:token:262": 16,
+    "position:12:token:263": 28,
+    "position:12:token:264": 20,
+    "position:12:token:265": 35,
+    "position:12:token:266": 26,
+    "position:12:token:267": 26,
+    "position:12:token:268": 14,
+    "position:12:token:269": 20,
+    "position:12:token:270": 14,
+    "position:12:token:271": 23,
+    "position:12:token:272": 20,
+    "position:12:token:273": 18,
+    "position:12:token:274": 24,
+    "position:13:token:259": 31,
+    "position:13:token:260": 20,
+    "position:13:token:261": 18,
+    "position:13:token:262": 19,
+    "position:13:token:263": 19,
+    "position:13:token:264": 20,
+    "position:13:token:265": 20,
+    "position:13:token:266": 29,
+    "position:13:token:267": 23,
+    "position:13:token:268": 27,
+    "position:13:token:269": 20,
+    "position:13:token:270": 17,
+    "position:13:token:271": 22,
+    "position:13:token:272": 24,
+    "position:13:token:273": 25,
+    "position:13:token:274": 26,
+    "position:13:token:3": 72,
+    "position:13:token:4": 72,
+    "position:13:token:5": 72,
+    "position:13:token:6": 72,
+    "position:13:token:7": 72,
+    "position:14:token:131": 72,
+    "position:14:token:132": 72,
+    "position:14:token:133": 72,
+    "position:14:token:134": 72,
+    "position:14:token:135": 72,
+    "position:14:token:259": 24,
+    "position:14:token:260": 25,
+    "position:14:token:261": 24,
+    "position:14:token:262": 24,
+    "position:14:token:263": 19,
+    "position:14:token:264": 18,
+    "position:14:token:265": 22,
+    "position:14:token:266": 24,
+    "position:14:token:267": 22,
+    "position:14:token:268": 17,
+    "position:14:token:269": 25,
+    "position:14:token:270": 26,
+    "position:14:token:271": 24,
+    "position:14:token:272": 20,
+    "position:14:token:273": 27,
+    "position:14:token:274": 19,
+    "position:15:token:259": 46,
+    "position:15:token:260": 46,
+    "position:15:token:261": 39,
+    "position:15:token:262": 59,
+    "position:15:token:263": 37,
+    "position:15:token:264": 37,
+    "position:15:token:265": 56,
+    "position:15:token:266": 37,
+    "position:15:token:267": 45,
+    "position:15:token:268": 50,
+    "position:15:token:269": 40,
+    "position:15:token:270": 52,
+    "position:15:token:271": 46,
+    "position:15:token:272": 38,
+    "position:15:token:273": 44,
+    "position:15:token:274": 48,
+    "position:16:token:259": 40,
+    "position:16:token:260": 33,
+    "position:16:token:261": 50,
+    "position:16:token:262": 39,
+    "position:16:token:263": 49,
+    "position:16:token:264": 49,
+    "position:16:token:265": 38,
+    "position:16:token:266": 43,
+    "position:16:token:267": 41,
+    "position:16:token:268": 48,
+    "position:16:token:269": 39,
+    "position:16:token:270": 42,
+    "position:16:token:271": 56,
+    "position:16:token:272": 43,
+    "position:16:token:273": 51,
+    "position:16:token:274": 59,
+    "position:17:token:259": 48,
+    "position:17:token:260": 42,
+    "position:17:token:261": 55,
+    "position:17:token:262": 49,
+    "position:17:token:263": 56,
+    "position:17:token:264": 30,
+    "position:17:token:265": 50,
+    "position:17:token:266": 42,
+    "position:17:token:267": 43,
+    "position:17:token:268": 35,
+    "position:17:token:269": 50,
+    "position:17:token:270": 39,
+    "position:17:token:271": 53,
+    "position:17:token:272": 39,
+    "position:17:token:273": 40,
+    "position:17:token:274": 49,
+    "position:18:token:259": 42,
+    "position:18:token:260": 50,
+    "position:18:token:261": 44,
+    "position:18:token:262": 53,
+    "position:18:token:263": 44,
+    "position:18:token:264": 49,
+    "position:18:token:265": 35,
+    "position:18:token:266": 31,
+    "position:18:token:267": 46,
+    "position:18:token:268": 36,
+    "position:18:token:269": 42,
+    "position:18:token:270": 56,
+    "position:18:token:271": 53,
+    "position:18:token:272": 51,
+    "position:18:token:273": 46,
+    "position:18:token:274": 42,
+    "position:19:token:259": 38,
+    "position:19:token:260": 41,
+    "position:19:token:261": 33,
+    "position:19:token:262": 46,
+    "position:19:token:263": 40,
+    "position:19:token:264": 44,
+    "position:19:token:265": 54,
+    "position:19:token:266": 60,
+    "position:19:token:267": 37,
+    "position:19:token:268": 35,
+    "position:19:token:269": 56,
+    "position:19:token:270": 50,
+    "position:19:token:271": 47,
+    "position:19:token:272": 57,
+    "position:19:token:273": 44,
+    "position:19:token:274": 38,
+    "position:1:token:259": 14,
+    "position:1:token:260": 17,
+    "position:1:token:261": 24,
+    "position:1:token:262": 18,
+    "position:1:token:263": 29,
+    "position:1:token:264": 24,
+    "position:1:token:265": 23,
+    "position:1:token:266": 29,
+    "position:1:token:267": 26,
+    "position:1:token:268": 21,
+    "position:1:token:269": 29,
+    "position:1:token:270": 28,
+    "position:1:token:271": 23,
+    "position:1:token:272": 26,
+    "position:1:token:273": 15,
+    "position:1:token:274": 14,
+    "position:1:token:3": 72,
+    "position:1:token:4": 72,
+    "position:1:token:5": 72,
+    "position:1:token:6": 72,
+    "position:1:token:7": 72,
+    "position:20:token:259": 52,
+    "position:20:token:260": 40,
+    "position:20:token:261": 43,
+    "position:20:token:262": 54,
+    "position:20:token:263": 54,
+    "position:20:token:264": 55,
+    "position:20:token:265": 44,
+    "position:20:token:266": 48,
+    "position:20:token:267": 41,
+    "position:20:token:268": 43,
+    "position:20:token:269": 39,
+    "position:20:token:270": 51,
+    "position:20:token:271": 40,
+    "position:20:token:272": 28,
+    "position:20:token:273": 49,
+    "position:20:token:274": 39,
+    "position:21:token:259": 54,
+    "position:21:token:260": 46,
+    "position:21:token:261": 46,
+    "position:21:token:262": 41,
+    "position:21:token:263": 40,
+    "position:21:token:264": 40,
+    "position:21:token:265": 48,
+    "position:21:token:266": 46,
+    "position:21:token:267": 42,
+    "position:21:token:268": 44,
+    "position:21:token:269": 37,
+    "position:21:token:270": 55,
+    "position:21:token:271": 50,
+    "position:21:token:272": 55,
+    "position:21:token:273": 40,
+    "position:21:token:274": 36,
+    "position:22:token:2": 360,
+    "position:22:token:259": 20,
+    "position:22:token:260": 19,
+    "position:22:token:261": 24,
+    "position:22:token:262": 27,
+    "position:22:token:263": 28,
+    "position:22:token:264": 22,
+    "position:22:token:265": 21,
+    "position:22:token:266": 28,
+    "position:22:token:267": 20,
+    "position:22:token:268": 22,
+    "position:22:token:269": 18,
+    "position:22:token:270": 26,
+    "position:22:token:271": 20,
+    "position:22:token:272": 27,
+    "position:22:token:273": 18,
+    "position:22:token:274": 20,
+    "position:23:token:259": 18,
+    "position:23:token:260": 19,
+    "position:23:token:261": 19,
+    "position:23:token:262": 24,
+    "position:23:token:263": 29,
+    "position:23:token:264": 12,
+    "position:23:token:265": 26,
+    "position:23:token:266": 24,
+    "position:23:token:267": 26,
+    "position:23:token:268": 22,
+    "position:23:token:269": 22,
+    "position:23:token:270": 26,
+    "position:23:token:271": 22,
+    "position:23:token:272": 16,
+    "position:23:token:273": 21,
+    "position:23:token:274": 34,
+    "position:23:token:3": 72,
+    "position:23:token:4": 72,
+    "position:23:token:5": 72,
+    "position:23:token:6": 72,
+    "position:23:token:7": 72,
+    "position:24:token:2": 360,
+    "position:24:token:259": 25,
+    "position:24:token:260": 21,
+    "position:24:token:261": 28,
+    "position:24:token:262": 23,
+    "position:24:token:263": 26,
+    "position:24:token:264": 21,
+    "position:24:token:265": 14,
+    "position:24:token:266": 25,
+    "position:24:token:267": 23,
+    "position:24:token:268": 24,
+    "position:24:token:269": 16,
+    "position:24:token:270": 28,
+    "position:24:token:271": 14,
+    "position:24:token:272": 18,
+    "position:24:token:273": 31,
+    "position:24:token:274": 23,
+    "position:25:token:259": 25,
+    "position:25:token:260": 16,
+    "position:25:token:261": 25,
+    "position:25:token:262": 29,
+    "position:25:token:263": 20,
+    "position:25:token:264": 28,
+    "position:25:token:265": 14,
+    "position:25:token:266": 21,
+    "position:25:token:267": 22,
+    "position:25:token:268": 27,
+    "position:25:token:269": 16,
+    "position:25:token:270": 19,
+    "position:25:token:271": 23,
+    "position:25:token:272": 22,
+    "position:25:token:273": 25,
+    "position:25:token:274": 28,
+    "position:25:token:3": 72,
+    "position:25:token:4": 72,
+    "position:25:token:5": 72,
+    "position:25:token:6": 72,
+    "position:25:token:7": 72,
+    "position:26:token:259": 42,
+    "position:26:token:260": 41,
+    "position:26:token:261": 38,
+    "position:26:token:262": 34,
+    "position:26:token:263": 51,
+    "position:26:token:264": 45,
+    "position:26:token:265": 56,
+    "position:26:token:266": 43,
+    "position:26:token:267": 40,
+    "position:26:token:268": 53,
+    "position:26:token:269": 44,
+    "position:26:token:270": 45,
+    "position:26:token:271": 41,
+    "position:26:token:272": 43,
+    "position:26:token:273": 55,
+    "position:26:token:274": 49,
+    "position:27:token:259": 41,
+    "position:27:token:260": 45,
+    "position:27:token:261": 55,
+    "position:27:token:262": 43,
+    "position:27:token:263": 52,
+    "position:27:token:264": 43,
+    "position:27:token:265": 47,
+    "position:27:token:266": 44,
+    "position:27:token:267": 43,
+    "position:27:token:268": 52,
+    "position:27:token:269": 42,
+    "position:27:token:270": 47,
+    "position:27:token:271": 43,
+    "position:27:token:272": 37,
+    "position:27:token:273": 45,
+    "position:27:token:274": 41,
+    "position:28:token:2": 360,
+    "position:28:token:259": 24,
+    "position:28:token:260": 31,
+    "position:28:token:261": 29,
+    "position:28:token:262": 35,
+    "position:28:token:263": 25,
+    "position:28:token:264": 24,
+    "position:28:token:265": 15,
+    "position:28:token:266": 25,
+    "position:28:token:267": 23,
+    "position:28:token:268": 19,
+    "position:28:token:269": 27,
+    "position:28:token:270": 18,
+    "position:28:token:271": 20,
+    "position:28:token:272": 15,
+    "position:28:token:273": 12,
+    "position:28:token:274": 18,
+    "position:29:token:259": 24,
+    "position:29:token:260": 23,
+    "position:29:token:261": 22,
+    "position:29:token:262": 27,
+    "position:29:token:263": 22,
+    "position:29:token:264": 25,
+    "position:29:token:265": 19,
+    "position:29:token:266": 28,
+    "position:29:token:267": 16,
+    "position:29:token:268": 28,
+    "position:29:token:269": 26,
+    "position:29:token:270": 22,
+    "position:29:token:271": 19,
+    "position:29:token:272": 19,
+    "position:29:token:273": 17,
+    "position:29:token:274": 23,
+    "position:29:token:3": 72,
+    "position:29:token:4": 72,
+    "position:29:token:5": 72,
+    "position:29:token:6": 72,
+    "position:29:token:7": 72,
+    "position:2:token:131": 72,
+    "position:2:token:132": 72,
+    "position:2:token:133": 72,
+    "position:2:token:134": 72,
+    "position:2:token:135": 72,
+    "position:2:token:259": 22,
+    "position:2:token:260": 22,
+    "position:2:token:261": 27,
+    "position:2:token:262": 16,
+    "position:2:token:263": 20,
+    "position:2:token:264": 24,
+    "position:2:token:265": 24,
+    "position:2:token:266": 32,
+    "position:2:token:267": 28,
+    "position:2:token:268": 27,
+    "position:2:token:269": 12,
+    "position:2:token:270": 18,
+    "position:2:token:271": 24,
+    "position:2:token:272": 15,
+    "position:2:token:273": 27,
+    "position:2:token:274": 22,
+    "position:30:token:2": 360,
+    "position:30:token:259": 25,
+    "position:30:token:260": 22,
+    "position:30:token:261": 22,
+    "position:30:token:262": 30,
+    "position:30:token:263": 16,
+    "position:30:token:264": 17,
+    "position:30:token:265": 26,
+    "position:30:token:266": 25,
+    "position:30:token:267": 25,
+    "position:30:token:268": 24,
+    "position:30:token:269": 25,
+    "position:30:token:270": 23,
+    "position:30:token:271": 19,
+    "position:30:token:272": 24,
+    "position:30:token:273": 18,
+    "position:30:token:274": 19,
+    "position:31:token:259": 26,
+    "position:31:token:260": 20,
+    "position:31:token:261": 21,
+    "position:31:token:262": 18,
+    "position:31:token:263": 21,
+    "position:31:token:264": 18,
+    "position:31:token:265": 30,
+    "position:31:token:266": 21,
+    "position:31:token:267": 22,
+    "position:31:token:268": 29,
+    "position:31:token:269": 30,
+    "position:31:token:270": 20,
+    "position:31:token:271": 25,
+    "position:31:token:272": 15,
+    "position:31:token:273": 17,
+    "position:31:token:274": 27,
+    "position:31:token:3": 72,
+    "position:31:token:4": 72,
+    "position:31:token:5": 72,
+    "position:31:token:6": 72,
+    "position:31:token:7": 72,
+    "position:3:token:1": 360,
+    "position:3:token:259": 25,
+    "position:3:token:260": 27,
+    "position:3:token:261": 14,
+    "position:3:token:262": 18,
+    "position:3:token:263": 25,
+    "position:3:token:264": 33,
+    "position:3:token:265": 21,
+    "position:3:token:266": 28,
+    "position:3:token:267": 19,
+    "position:3:token:268": 27,
+    "position:3:token:269": 24,
+    "position:3:token:270": 23,
+    "position:3:token:271": 19,
+    "position:3:token:272": 19,
+    "position:3:token:273": 19,
+    "position:3:token:274": 19,
+    "position:4:token:259": 19,
+    "position:4:token:260": 24,
+    "position:4:token:261": 26,
+    "position:4:token:262": 16,
+    "position:4:token:263": 26,
+    "position:4:token:264": 15,
+    "position:4:token:265": 25,
+    "position:4:token:266": 21,
+    "position:4:token:267": 27,
+    "position:4:token:268": 25,
+    "position:4:token:269": 35,
+    "position:4:token:270": 25,
+    "position:4:token:271": 24,
+    "position:4:token:272": 28,
+    "position:4:token:273": 9,
+    "position:4:token:274": 15,
+    "position:4:token:3": 72,
+    "position:4:token:4": 72,
+    "position:4:token:5": 72,
+    "position:4:token:6": 72,
+    "position:4:token:7": 72,
+    "position:5:token:131": 72,
+    "position:5:token:132": 72,
+    "position:5:token:133": 72,
+    "position:5:token:134": 72,
+    "position:5:token:135": 72,
+    "position:5:token:259": 22,
+    "position:5:token:260": 17,
+    "position:5:token:261": 29,
+    "position:5:token:262": 23,
+    "position:5:token:263": 26,
+    "position:5:token:264": 18,
+    "position:5:token:265": 23,
+    "position:5:token:266": 29,
+    "position:5:token:267": 22,
+    "position:5:token:268": 27,
+    "position:5:token:269": 18,
+    "position:5:token:270": 17,
+    "position:5:token:271": 13,
+    "position:5:token:272": 33,
+    "position:5:token:273": 29,
+    "position:5:token:274": 14,
+    "position:6:token:1": 360,
+    "position:6:token:259": 19,
+    "position:6:token:260": 21,
+    "position:6:token:261": 22,
+    "position:6:token:262": 20,
+    "position:6:token:263": 25,
+    "position:6:token:264": 18,
+    "position:6:token:265": 28,
+    "position:6:token:266": 26,
+    "position:6:token:267": 30,
+    "position:6:token:268": 34,
+    "position:6:token:269": 16,
+    "position:6:token:270": 21,
+    "position:6:token:271": 18,
+    "position:6:token:272": 15,
+    "position:6:token:273": 30,
+    "position:6:token:274": 17,
+    "position:7:token:259": 18,
+    "position:7:token:260": 26,
+    "position:7:token:261": 29,
+    "position:7:token:262": 21,
+    "position:7:token:263": 24,
+    "position:7:token:264": 27,
+    "position:7:token:265": 21,
+    "position:7:token:266": 17,
+    "position:7:token:267": 26,
+    "position:7:token:268": 20,
+    "position:7:token:269": 20,
+    "position:7:token:270": 16,
+    "position:7:token:271": 25,
+    "position:7:token:272": 28,
+    "position:7:token:273": 24,
+    "position:7:token:274": 18,
+    "position:7:token:3": 72,
+    "position:7:token:4": 72,
+    "position:7:token:5": 72,
+    "position:7:token:6": 72,
+    "position:7:token:7": 72,
+    "position:8:token:131": 72,
+    "position:8:token:132": 72,
+    "position:8:token:133": 72,
+    "position:8:token:134": 72,
+    "position:8:token:135": 72,
+    "position:8:token:259": 31,
+    "position:8:token:260": 23,
+    "position:8:token:261": 18,
+    "position:8:token:262": 15,
+    "position:8:token:263": 24,
+    "position:8:token:264": 18,
+    "position:8:token:265": 24,
+    "position:8:token:266": 19,
+    "position:8:token:267": 23,
+    "position:8:token:268": 23,
+    "position:8:token:269": 21,
+    "position:8:token:270": 18,
+    "position:8:token:271": 33,
+    "position:8:token:272": 27,
+    "position:8:token:273": 17,
+    "position:8:token:274": 26,
+    "position:9:token:259": 39,
+    "position:9:token:260": 47,
+    "position:9:token:261": 56,
+    "position:9:token:262": 43,
+    "position:9:token:263": 45,
+    "position:9:token:264": 45,
+    "position:9:token:265": 42,
+    "position:9:token:266": 40,
+    "position:9:token:267": 47,
+    "position:9:token:268": 49,
+    "position:9:token:269": 39,
+    "position:9:token:270": 46,
+    "position:9:token:271": 48,
+    "position:9:token:272": 42,
+    "position:9:token:273": 53,
+    "position:9:token:274": 39,
+    "queries": 1440,
+    "querykey:3": 288,
+    "querykey:4": 288,
+    "querykey:5": 288,
+    "querykey:6": 288,
+    "querykey:7": 288,
+    "supervised_position:23": 360,
+    "supervised_position:25": 360,
+    "supervised_position:29": 360,
+    "supervised_position:31": 360,
+    "tokens": 23040,
+    "write_key:3": 288,
+    "write_key:4": 288,
+    "write_key:5": 288,
+    "write_key:6": 288,
+    "write_key:7": 288,
+    "write_value:131": 288,
+    "write_value:132": 288,
+    "write_value:133": 288,
+    "write_value:134": 288,
+    "write_value:135": 288,
+    "writes": 1440
+  },
+  "train_edge_exposures": [
+    {
+      "0,2": 96,
+      "0,3": 96,
+      "0,4": 96,
+      "1,0": 96,
+      "1,3": 96,
+      "1,4": 96,
+      "2,0": 96,
+      "2,1": 96,
+      "2,4": 96,
+      "3,0": 96,
+      "3,1": 96,
+      "3,2": 96,
+      "4,1": 96,
+      "4,2": 96,
+      "4,3": 96
+    },
+    {
+      "0,2": 96,
+      "0,3": 96,
+      "0,4": 96,
+      "1,2": 96,
+      "1,3": 96,
+      "1,4": 96,
+      "2,0": 96,
+      "2,1": 96,
+      "2,4": 96,
+      "3,0": 96,
+      "3,1": 96,
+      "3,2": 96,
+      "4,0": 96,
+      "4,1": 96,
+      "4,3": 96
+    }
+  ],
+  "fixture_counts": {
+    "train_per_arm": 720,
+    "validation_per_arm": 720,
+    "lookup": 2000,
+    "unseen_counterfactual": 192,
+    "overwrite_seen": 160,
+    "overwrite_unseen": 160
+  },
+  "common_unseen_query_cells": 656,
+  "same_query_counterfactual_pairs": 96,
+  "eligible_counterfactual_keys": [
+    0,
+    2,
+    3
+  ],
+  "base_labeled_queries_oracle_checked": 10784,
+  "fixture_sha256": {
+    "train": [
+      "fa7ecd8015188461c7ed1c39e80efd7b85a29abab1b252bf8147d00033a1ede4",
+      "62f2a7839ffe332fb085618eea8d24822b1773686ca1afb0ed55ebf101199770"
+    ],
+    "validation": [
+      "099a90eab944c77a9721afbc1390db9cc99cfd4f63bd2825c562f66b68da120c",
+      "5b0823027fb402a37797696991244872158364c2d265ff0dfeadf9a8f07aef94"
+    ],
+    "lookup": "6830b17d80b7a37f8407a8db84d23d213f09fd216585e78d3abd7502c910945c",
+    "unseen_counterfactual": "c9e7c311d458a0c0b6a146656338ca4afe9394885b8045116dcc12a22ef4285a",
+    "overwrite_seen": "d84234427a9dda1b1efc33c95064d35f4236af9d14d37358e69088b7ae5403e7",
+    "overwrite_unseen": "53179f9c601c1592ed2bd80de1e56f442a7a750754bb84032b7a888684acb00e"
+  },
+  "relabelings": [
+    {
+      "seed": 1101,
+      "keys": [
+        3,
+        4,
+        1,
+        2,
+        0
+      ],
+      "values": [
+        4,
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "PASS"
+    },
+    {
+      "seed": 1102,
+      "keys": [
+        4,
+        3,
+        2,
+        0,
+        1
+      ],
+      "values": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "seed": 1103,
+      "keys": [
+        3,
+        4,
+        2,
+        1,
+        0
+      ],
+      "values": [
+        1,
+        2,
+        0,
+        4,
+        3
+      ],
+      "status": "PASS"
+    },
+    {
+      "seed": 1104,
+      "keys": [
+        0,
+        4,
+        3,
+        2,
+        1
+      ],
+      "values": [
+        2,
+        1,
+        4,
+        3,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "seed": 1105,
+      "keys": [
+        1,
+        2,
+        4,
+        3,
+        0
+      ],
+      "values": [
+        1,
+        3,
+        2,
+        0,
+        4
+      ],
+      "status": "PASS"
+    },
+    {
+      "seed": 1106,
+      "keys": [
+        1,
+        0,
+        3,
+        4,
+        2
+      ],
+      "values": [
+        0,
+        2,
+        1,
+        4,
+        3
+      ],
+      "status": "PASS"
+    },
+    {
+      "seed": 1107,
+      "keys": [
+        2,
+        4,
+        1,
+        0,
+        3
+      ],
+      "values": [
+        3,
+        4,
+        2,
+        1,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "seed": 1108,
+      "keys": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "values": [
+        2,
+        3,
+        1,
+        4,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "seed": 1109,
+      "keys": [
+        1,
+        2,
+        0,
+        3,
+        4
+      ],
+      "values": [
+        2,
+        4,
+        0,
+        1,
+        3
+      ],
+      "status": "PASS"
+    },
+    {
+      "seed": 1110,
+      "keys": [
+        2,
+        4,
+        3,
+        1,
+        0
+      ],
+      "values": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "status": "PASS"
+    }
+  ],
+  "planned_budget_per_arm": {
+    "cycles": 20,
+    "examples": 14400,
+    "sequence_length": 32,
+    "train_tokens": 460800,
+    "supervised_queries": 28800,
+    "batch_size": 16,
+    "optimizer_steps": 900,
+    "architecture": {
+      "kind": "unchanged_Transformer",
+      "layers": 2,
+      "width": 192,
+      "heads": 4,
+      "ffn_hidden": 608,
+      "vocabulary": 275,
+      "parameters": 1101888
+    },
+    "early_stopping": false,
+    "wall_time_equality": "not measured or guaranteed"
+  },
+  "baseline_limits": {
+    "marginal_random_expected": 0.2,
+    "uniform_training_support_complement_expected_on_unseen": 0.5,
+    "deterministic_context_blind_both_correct_on_value_counterfactual_pairs": 0.0
+  },
+  "limitations": [
+    "Joint edge frequencies intentionally differ: their support is the intervention.",
+    "Cycles, twins and singular values co-vary; lambda2 is not isolated.",
+    "Counterfactual common-held values available for only 3 of 5 abstract keys.",
+    "Fixtures exposed; no sealed final test, neural training or wall-time claim."
+  ],
+  "minimum_catalog": {
+    "balanced_3_disconnected_allowed": {
+      "examined_masks": 86,
+      "complete_search": false,
+      "pair": [
+        {
+          "spec": {
+            "name": "mask_78",
+            "nk": 3,
+            "nv": 3,
+            "edges": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          "degrees_K": [
+            1,
+            1,
+            2
+          ],
+          "degrees_V": [
+            1,
+            1,
+            2
+          ],
+          "connected": false,
+          "components": [
+            [
+              [
+                "k",
+                0
+              ],
+              [
+                "k",
+                1
+              ],
+              [
+                "v",
+                2
+              ]
+            ],
+            [
+              [
+                "k",
+                2
+              ],
+              [
+                "v",
+                0
+              ],
+              [
+                "v",
+                1
+              ]
+            ]
+          ],
+          "normalized_laplacian_spectrum": [
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0
+          ],
+          "lambda2_normalized": 0.0,
+          "algebraic_connectivity_combinatorial": 3.9250536344271737e-17,
+          "all_simple_cycles_by_length": {},
+          "cycle_space_dimension": 0,
+          "distance_histogram_unordered": {
+            "1": 4,
+            "2": 2,
+            "unreachable": 9
+          },
+          "cross_part_distance_histogram": {
+            "1": 4,
+            "unreachable": 5
+          },
+          "diameter": null,
+          "same_part_twins": {
+            "k": [
+              [
+                0,
+                1
+              ]
+            ],
+            "v": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "spec": {
+            "name": "mask_85",
+            "nk": 3,
+            "nv": 3,
+            "edges": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "degrees_K": [
+            1,
+            1,
+            2
+          ],
+          "degrees_V": [
+            1,
+            1,
+            2
+          ],
+          "connected": false,
+          "components": [
+            [
+              [
+                "k",
+                0
+              ],
+              [
+                "v",
+                0
+              ]
+            ],
+            [
+              [
+                "k",
+                1
+              ],
+              [
+                "k",
+                2
+              ],
+              [
+                "v",
+                1
+              ],
+              [
+                "v",
+                2
+              ]
+            ]
+          ],
+          "normalized_laplacian_spectrum": [
+            0.0,
+            0.0,
+            0.5000000000000008,
+            1.4999999999999996,
+            2.0,
+            2.0
+          ],
+          "lambda2_normalized": 0.0,
+          "algebraic_connectivity_combinatorial": 2.547803820306539e-16,
+          "all_simple_cycles_by_length": {},
+          "cycle_space_dimension": 0,
+          "distance_histogram_unordered": {
+            "1": 4,
+            "2": 2,
+            "3": 1,
+            "unreachable": 8
+          },
+          "cross_part_distance_histogram": {
+            "1": 4,
+            "3": 1,
+            "unreachable": 4
+          },
+          "diameter": null,
+          "same_part_twins": {
+            "k": [],
+            "v": []
+          }
+        }
+      ]
+    },
+    "balanced_3_connected": {
+      "examined_masks": 512,
+      "complete_search": true,
+      "pair": null
+    },
+    "unbalanced_3_4_connected": {
+      "examined_masks": 364,
+      "complete_search": false,
+      "pair": [
+        {
+          "spec": {
+            "name": "mask_318",
+            "nk": 3,
+            "nv": 4,
+            "edges": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "degrees_K": [
+            1,
+            2,
+            3
+          ],
+          "degrees_V": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "connected": true,
+          "components": [
+            [
+              [
+                "k",
+                0
+              ],
+              [
+                "k",
+                1
+              ],
+              [
+                "k",
+                2
+              ],
+              [
+                "v",
+                0
+              ],
+              [
+                "v",
+                1
+              ],
+              [
+                "v",
+                2
+              ],
+              [
+                "v",
+                3
+              ]
+            ]
+          ],
+          "normalized_laplacian_spectrum": [
+            0.0,
+            0.15316514422507832,
+            0.6591128333627078,
+            1.0,
+            1.340887166637292,
+            1.8468348557749217,
+            2.0
+          ],
+          "lambda2_normalized": 0.15316514422507832,
+          "algebraic_connectivity_combinatorial": 0.22537710049551052,
+          "all_simple_cycles_by_length": {},
+          "cycle_space_dimension": 0,
+          "distance_histogram_unordered": {
+            "1": 6,
+            "2": 6,
+            "3": 4,
+            "4": 3,
+            "5": 2
+          },
+          "cross_part_distance_histogram": {
+            "1": 6,
+            "3": 4,
+            "5": 2
+          },
+          "diameter": 5,
+          "same_part_twins": {
+            "k": [],
+            "v": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "spec": {
+            "name": "mask_363",
+            "nk": 3,
+            "nv": 4,
+            "edges": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "degrees_K": [
+            1,
+            2,
+            3
+          ],
+          "degrees_V": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "connected": true,
+          "components": [
+            [
+              [
+                "k",
+                0
+              ],
+              [
+                "k",
+                1
+              ],
+              [
+                "k",
+                2
+              ],
+              [
+                "v",
+                0
+              ],
+              [
+                "v",
+                1
+              ],
+              [
+                "v",
+                2
+              ],
+              [
+                "v",
+                3
+              ]
+            ]
+          ],
+          "normalized_laplacian_spectrum": [
+            0.0,
+            0.18350341907227397,
+            0.5000000000000002,
+            1.0,
+            1.5000000000000004,
+            1.816496580927726,
+            2.0
+          ],
+          "lambda2_normalized": 0.18350341907227397,
+          "algebraic_connectivity_combinatorial": 0.2603226902583536,
+          "all_simple_cycles_by_length": {},
+          "cycle_space_dimension": 0,
+          "distance_histogram_unordered": {
+            "1": 6,
+            "2": 6,
+            "3": 5,
+            "4": 3,
+            "5": 1
+          },
+          "cross_part_distance_histogram": {
+            "1": 6,
+            "3": 5,
+            "5": 1
+          },
+          "diameter": 5,
+          "same_part_twins": {
+            "k": [],
+            "v": []
+          }
+        }
+      ]
+    },
+    "balanced_4_connected": {
+      "examined_masks": 4460,
+      "complete_search": false,
+      "pair": [
+        {
+          "spec": {
+            "name": "mask_4414",
+            "nk": 4,
+            "nv": 4,
+            "edges": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          },
+          "degrees_K": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "degrees_V": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "connected": true,
+          "components": [
+            [
+              [
+                "k",
+                0
+              ],
+              [
+                "k",
+                1
+              ],
+              [
+                "k",
+                2
+              ],
+              [
+                "k",
+                3
+              ],
+              [
+                "v",
+                0
+              ],
+              [
+                "v",
+                1
+              ],
+              [
+                "v",
+                2
+              ],
+              [
+                "v",
+                3
+              ]
+            ]
+          ],
+          "normalized_laplacian_spectrum": [
+            0.0,
+            0.1208471303941042,
+            0.6208471303941041,
+            1.0000000000000002,
+            1.0000000000000002,
+            1.3791528696058961,
+            1.8791528696058961,
+            2.0
+          ],
+          "lambda2_normalized": 0.1208471303941042,
+          "algebraic_connectivity_combinatorial": 0.18639349735166966,
+          "all_simple_cycles_by_length": {},
+          "cycle_space_dimension": 0,
+          "distance_histogram_unordered": {
+            "1": 7,
+            "2": 8,
+            "3": 5,
+            "4": 4,
+            "5": 4
+          },
+          "cross_part_distance_histogram": {
+            "1": 7,
+            "3": 5,
+            "5": 4
+          },
+          "diameter": 5,
+          "same_part_twins": {
+            "k": [
+              [
+                0,
+                1
+              ]
+            ],
+            "v": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "spec": {
+            "name": "mask_4459",
+            "nk": 4,
+            "nv": 4,
+            "edges": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          "degrees_K": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "degrees_V": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "connected": true,
+          "components": [
+            [
+              [
+                "k",
+                0
+              ],
+              [
+                "k",
+                1
+              ],
+              [
+                "k",
+                2
+              ],
+              [
+                "k",
+                3
+              ],
+              [
+                "v",
+                0
+              ],
+              [
+                "v",
+                1
+              ],
+              [
+                "v",
+                2
+              ],
+              [
+                "v",
+                3
+              ]
+            ]
+          ],
+          "normalized_laplacian_spectrum": [
+            0.0,
+            0.1523650561164624,
+            0.4438590289456005,
+            0.9999999999999996,
+            1.0000000000000002,
+            1.5561409710543994,
+            1.8476349438835373,
+            1.9999999999999998
+          ],
+          "lambda2_normalized": 0.1523650561164624,
+          "algebraic_connectivity_combinatorial": 0.22428714426378624,
+          "all_simple_cycles_by_length": {},
+          "cycle_space_dimension": 0,
+          "distance_histogram_unordered": {
+            "1": 7,
+            "2": 8,
+            "3": 7,
+            "4": 4,
+            "5": 2
+          },
+          "cross_part_distance_histogram": {
+            "1": 7,
+            "3": 7,
+            "5": 2
+          },
+          "diameter": 5,
+          "same_part_twins": {
+            "k": [
+              [
+                0,
+                1
+              ]
+            ],
+            "v": []
+          }
+        }
+      ]
+    },
+    "regular_connected_minimum_balanced": 5,
+    "regular_minimum_proof": "For n<=4: d=1 connected only at n=1; d=n complete; d=2 connected is C_2n; n=4,d=3 is K4,4 minus perfect matching. Each is unique. For unequal partitions of size<=2, column degrees plus row degrees determine the graph up to within-part permutations. No isolated active symbols."
+  }
+}
