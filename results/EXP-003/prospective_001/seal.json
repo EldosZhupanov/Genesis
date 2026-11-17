@@ -1,0 +1,41 @@
+{
+  "config_sha256": "606eb5a300d79581cee32a693c9e46b9a5f7873e11a56f05a2daeef2a65cd33a",
+  "counts": {
+    "lookup": 2000,
+    "overwrite_seen": 160,
+    "overwrite_unseen": 160,
+    "qualification_train": 8576,
+    "qualification_validation": 536,
+    "train_per_arm": 14400,
+    "unseen_counterfactual": 192
+  },
+  "development_sha256": "898895ffb8342c554c1f7b20b9022356e4de7ec41eb9b0ab6e034c9bf906bb40",
+  "final_sha256": "3b5983e132a9cb7eb3e4618d757fe9abd91451047f73fe9214faac5e535c1fb0",
+  "key_permutation": [
+    3,
+    1,
+    0,
+    4,
+    2
+  ],
+  "leakage_status": "PASS",
+  "oracle_status": "PASS",
+  "protected_files": 197,
+  "seeds": {
+    "exploratory_seed": 41051,
+    "final_seed": 41061,
+    "init_seed": 42,
+    "qualification_seed": 41041,
+    "rename_seed": 41071,
+    "train_seed": 41031
+  },
+  "status": "SEALED_NO_MODEL_EVALUATION",
+  "type": "procedural",
+  "value_permutation": [
+    0,
+    1,
+    4,
+    3,
+    2
+  ]
+}

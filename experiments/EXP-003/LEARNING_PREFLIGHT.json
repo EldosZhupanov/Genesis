@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "regression": {
+    "passed": 86,
+    "deselected": 5,
+    "seconds": 50.0,
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m pytest -q -k 'not test_small_batch_can_be_fitted and not test_runner_persistence_timeout_and_no_overwrite'",
+    "excluded_reason": "Four historical model-family optimizer overfit runs and historical training-runner outside authorized one-Transformer task"
+  },
+  "focused": {
+    "passed": 8,
+    "seconds": 10.46
+  },
+  "design": "VERIFIED",
+  "training_started": false,
+  "gpu_work_started": false,
+  "git_diff_check": "PASS",
+  "development_failures": []
+}
