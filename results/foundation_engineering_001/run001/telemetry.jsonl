@@ -1,0 +1,1 @@
+{"elapsed_s": 0.00472642599925166, "returncode": 0, "fields": "timestamp,name,temperature.gpu,clocks.sm,clocks.mem,memory.used,memory.free,power.draw", "csv": "2026/11/17 20:50:06.872, NVIDIA GeForce RTX 4050 Laptop GPU, 48, 210 MHz, 405 MHz, 0 MiB, 5920 MiB, 2.46 W", "stderr": ""}

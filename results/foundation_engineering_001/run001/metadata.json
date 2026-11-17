@@ -1,0 +1,42 @@
+{
+  "experiment": "FOUNDATION_ENGINEERING_GATE001",
+  "git_commit": "511d570abb7fd849dc72f35664c71c0b48b31a88",
+  "git_dirty": false,
+  "source_sha256": {
+    "src/genesis/foundation.py": "e07fd2863f49f7b8d110239ce927c9e5959f869142144b6a865db92c76c92f03",
+    "src/genesis/foundation_gdn.py": "24df643d8d355124f9fcf20e1e735b8a0d55aaeac6cf78ca3b14cbacc73a4f42",
+    "tools/foundation_gate_gpu.py": "fe29657c21b733424fd71dcf60ec36f9d1bd4aadc8b03dfa820cc0ff940c926b",
+    "tools/foundation_gate_watch.py": "6cdc91f6dbf0a7bd93486475541b41f242d7ff730220301a7e1319ba454de2ba",
+    "tools/prepare_foundation_deps.py": "e95987202a963c7d1b325926982e3fbd12994c22f615d019ade4473d6f9979bc",
+    "experiments/FOUNDATION-ENGINEERING-001/PROTOCOL.md": "ac015d0486fd7c2b5a37a1fbbdcdfabf32e55fc2db161be5680b0bd46d4c4fd6",
+    "experiments/FOUNDATION-ENGINEERING-001/DEPENDENCIES_INTAKE.json": "32c271629bd1b8e5995c77521fb386d2cd2c87bea6c367c1c5c564a1ef463e8c",
+    "experiments/FOUNDATION-ENGINEERING-001/CONFIG.json": "a0afabad791f7290f07168ad3b3e3548505cb1a26bab04f833f0c2cab8d93850"
+  },
+  "command": [
+    "tools/foundation_gate_watch.py",
+    "--output",
+    "results/foundation_engineering_001/run001",
+    "--deps",
+    "/tmp/genesis_gate_deps"
+  ],
+  "seeds": [
+    12001,
+    12002,
+    12003,
+    12004,
+    12005
+  ],
+  "timeout_seconds": 600,
+  "env": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "FLA_DISABLE_BACKEND_DISPATCH": "1",
+    "FLA_TILELANG": "0",
+    "FLA_GLUON": "0",
+    "FLA_USE_TMA": "0",
+    "FLA_USE_FAST_OPS": "0",
+    "TRITON_F32_DEFAULT": "ieee",
+    "TRITON_CACHE_DIR": "/tmp/genesis_gate_deps/triton_gate001_cache"
+  },
+  "started_UTC": "2026-11-17T15:50:06Z"
+}
