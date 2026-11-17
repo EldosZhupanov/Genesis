@@ -1,0 +1,25 @@
+{
+  "experiment_id": "EXP-003-Q1-CPU-AUDIT-001",
+  "git_commit": "f1a57b1ec76325e9a217eb76f449a70ee2bc0c6b",
+  "audit_script_sha256": "17ba5e3cbc32d8290f9b7eb6aa10e551d46616da23d86a565d43c60d1eac241d",
+  "pytorch": "2.13.0+cu130",
+  "execution": {
+    "command_line": [
+      "experiments/EXP-003/audit_learning.py",
+      "--data",
+      "results/EXP-003/prospective_001",
+      "--run",
+      "results/EXP-003/learning_001",
+      "--output",
+      "results/EXP-003/learning_audit_001"
+    ],
+    "seconds": 11.86455557500085,
+    "neural_training": false,
+    "gpu_work": false
+  },
+  "artifact_sha256": {
+    "AUDIT.json": "83fae102c41a9b2b0375688b990c71e46d065f34df5edff036f6b8522afe4e7a",
+    "cpu_predictions_0.json.gz": "4dcdacb07499ce069e9e8e11813814a807eca49bca39a0cd35f76f30dc9fd5a7",
+    "cpu_predictions_1.json.gz": "f3b1434b5cbe8f1ca581e2292c7565fc1af2020443beb01ce992ce22c899afae"
+  }
+}

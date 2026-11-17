@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/q1_pilot_reviewer",
+  "review_type": "independent read-only agent, not external peer review",
+  "time_utc": "2026-11-17T08:02:21.197996+00:00",
+  "reviewed_report_sha256": "ee57d3444f85166d6a991ebaceca44ff7d381b8f4743440ee3611f1f93072406",
+  "instrument_commit": "8650fa1f66566e4430ba240d5ff89b5ef71eec19",
+  "raw_commit": "f1a57b1ec76325e9a217eb76f449a70ee2bc0c6b",
+  "verdicts": {
+    "design": "VERIFIED",
+    "baseline": "QUALIFIED",
+    "pilot": "COMPLETED",
+    "topology_effect": "INCONCLUSIVE",
+    "next_experiment": "NO-GO"
+  },
+  "raw_manifest_hashes_valid": 27,
+  "protected_hashes_valid": 305,
+  "independent_parser_metrics": "PASS",
+  "independent_cpu_replay": {
+    "queries_per_arm": 5024,
+    "argmax_mismatches": 0,
+    "seconds": 8.677310722,
+    "training": false,
+    "gpu_work": false
+  },
+  "retained_standalone_cpu_audit": "results/EXP-003/learning_audit_001/AUDIT.json",
+  "blocking_issues": [],
+  "git_diff_check": "PASS",
+  "limits": [
+    "One paired initialization; no model-level confidence interval",
+    "Conditional noise bound not seed/token-ID robustness",
+    "Actual CUDA deadline recovery not induced",
+    "Support-family intervention does not isolate spectrum"
+  ]
+}

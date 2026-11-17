@@ -1,5 +1,35 @@
 # GENESIS LAB — фактический статус, 2026-11-17
 
+## EXP-003-Q1 learning pilot — completed, effect inconclusive
+
+[Q1_LEARNING_PILOT](research/Q1_LEARNING_PILOT.md) records the one-seed bounded
+pilot. New branch research/exp-003-q1-learning-pilot from clean c85c194;
+protocol/config/prospective data frozen8650fa1, raw evidencef1a57b1.
+DESIGN VERIFIED; BASELINE QUALIFIED; PILOT COMPLETED900/900steps.
+Total parent wall102.011s<600s; peak main+evaluation157.510MiB allocated,180MiB
+reserved. No architecture/source change; original1,101,888p Transformer.
+
+Qualification:train17152/17152, fresh ID1072/1072;128/128query-switch pairs and
+128/128value-change pairs. Main fresh ID1440/1440each, but common-held macro:
+A22.9261%,B32.03125%,A−B−9.1051pp. Conditional noise95%[−19.7191,+1.5089]pp;
+model-seed interval NOT ESTIMABLE. Unseen value-CF6/96vs27/96. Neither beats the
+support-complement predictor's expected50% primary accuracy.
+TOPOLOGY EFFECT INCONCLUSIVE; NEXT EXPERIMENT NO-GO for scaling/automatic training.
+No isolated lambda2 or robust token-ID/seed claim; no novelty claim.
+
+[Standalone CPU audit](experiments/EXP-003/audit_learning.py) independently
+reconstructs labels/metrics and replays checkpoints:5024queries per arm,
+0argmax mismatches. Retained results/EXP-003/learning_audit_001/AUDIT.json PASS.
+305preexisting hashes,including197EXP-001/002/prior-art files,unchanged.
+86tests before freeze,87post-run;5historical optimizer tests outside scope excluded.
+No errors/retries/additional seeds/GDN/Hybrid training or push. Final now consumed.
+Next permitted work requires a new question/protocol; smallest recommendation is
+an existing-checkpoint diagnosis of ID success versus held-binding failure.
+
+---
+
+Previous stage (historical):
+
 ## Q1: возможность контролируемого дизайна — GO
 
 Ветка `research/exp-003-topology-design`, база clean`4b3e1da`.

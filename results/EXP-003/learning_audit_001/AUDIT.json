@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "protected_files": 305,
+  "source_hashes": "PASS",
+  "qualification": {
+    "train": {
+      "correct": 17152,
+      "total": 17152
+    },
+    "validation": {
+      "correct": 1072,
+      "total": 1072
+    },
+    "query_control": {
+      "correct": 512,
+      "total": 512,
+      "pair": {
+        "pairs": 128,
+        "both_correct": 128
+      }
+    },
+    "value_control": {
+      "correct": 512,
+      "total": 512,
+      "pair": {
+        "pairs": 128,
+        "both_correct": 128
+      }
+    }
+  },
+  "primary_macro": [
+    0.22926136363636362,
+    0.3203125
+  ],
+  "paired_difference": -0.09105113636363638,
+  "conditional_noise_95": [
+    -0.19719139269785932,
+    0.015089119970586568
+  ],
+  "primary_cells": 656,
+  "suite_counts": [
+    {
+      "lookup": {
+        "correct": 2761,
+        "total": 4000
+      },
+      "overwrite_seen": {
+        "correct": 211,
+        "total": 320
+      },
+      "overwrite_unseen": {
+        "correct": 159,
+        "total": 320
+      },
+      "unseen_counterfactual": {
+        "correct": 258,
+        "total": 384
+      }
+    },
+    {
+      "lookup": {
+        "correct": 2768,
+        "total": 4000
+      },
+      "overwrite_seen": {
+        "correct": 232,
+        "total": 320
+      },
+      "overwrite_unseen": {
+        "correct": 147,
+        "total": 320
+      },
+      "unseen_counterfactual": {
+        "correct": 257,
+        "total": 384
+      }
+    }
+  ],
+  "counterfactual": [
+    {
+      "pairs": 96,
+      "both_correct": 6
+    },
+    {
+      "pairs": 96,
+      "both_correct": 27
+    }
+  ],
+  "cpu_replay": [
+    {
+      "arm": 0,
+      "queries": 5024,
+      "argmax_mismatches": 0
+    },
+    {
+      "arm": 1,
+      "queries": 5024,
+      "argmax_mismatches": 0
+    }
+  ],
+  "cpu_seconds": 11.86455557500085,
+  "pytorch": "2.13.0+cu130",
+  "script_sha256": "17ba5e3cbc32d8290f9b7eb6aa10e551d46616da23d86a565d43c60d1eac241d",
+  "command": [
+    "experiments/EXP-003/audit_learning.py",
+    "--data",
+    "results/EXP-003/prospective_001",
+    "--run",
+    "results/EXP-003/learning_001",
+    "--output",
+    "results/EXP-003/learning_audit_001"
+  ],
+  "neural_training": false,
+  "gpu_work": false
+}

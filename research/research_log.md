@@ -149,3 +149,24 @@ Next is separate baseline qualification + frozen learning protocol/newsealedtest
 none started. Checkpoints,EXP-001/002 and IsingEngine untouched; no push.
 Final independent CPU replay3.008152548s instrument/3.571195804s process,
 design.json byte-identical SHA9bb863bd…; FINAL_REVIEW PASS, no blocking findings.
+
+
+## Запись009 — Q1 learning qualification/pilot, 2026-11-17
+
+От clean c85c194 создана research/exp-003-q1-learning-pilot. Design replay
+byte-identical; protocol/config/prospective data frozen8650fa1 before GPU.
+Rawf1a57b1. Resource estimate240.0856s passed; actual session102.0112s<600s.
+Baseline536steps on13commonseen edges:17152/17152train,1072/1072freshID,
+128/128querypairs and128/128valuepairs. Qualification checkpoint discarded.
+Main fresh42 initialization shared,900/900pairedsteps,20completecycles/arm.
+Fresh ID1440/1440each. Common-held macroA.22926136,B.32031250,gap−.09105114;
+conditional95%[-.19719139,.01508912],one trainedpair => robustINCONCLUSIVE.
+CFboth6/96vs27/96; NEXTNO-GO for scaling/automatic extra training.
+
+[Q1_LEARNING_PILOT](Q1_LEARNING_PILOT.md) retains negative/inconclusive result.
+No endpoint or parameter changes after final opening. Old reports/data/checkpoints,
+modelsource and305prior hashes unchanged; no push.87postrun tests passed,
+5legacy optimizer cases outside task excluded. Independent CPU checkpoint replay
+5024queries per arm,0argmaxmismatches. Standalone CPU auditor/artifacts retained.
+Next recommendation is a separately scoped fixed-checkpoint diagnosis, not a
+rescue training run or architectural expansion.
