@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "algorithm": "sha256",
+  "created_utc": "2026-11-18T12:24:57.460672+00:00",
+  "commit": "cee2b121129d24bfd63444c51d780dc793ae7243",
+  "branch": "research/foundation-engineering-gate-001",
+  "files": [
+    {
+      "path": "GENESIS_STATUS.md",
+      "bytes": 17695,
+      "sha256": "2654ca3e83630c814d9f166c5592ccf5a557e8a7ddc785b9f7f8fa25fad251e2"
+    },
+    {
+      "path": "NOW.md",
+      "bytes": 2065,
+      "sha256": "ed0182a09ee220cd70b83c89ad7d6028beaf6193c4ec22292906a2c2bbbfdd7f"
+    },
+    {
+      "path": "architectures/GENESIS_A_IMPLEMENTATION.md",
+      "bytes": 2923,
+      "sha256": "cb126db427be0526e0a1e7402e7542e40ce31f517b6ead33611487f8179d2120"
+    },
+    {
+      "path": "architectures/GENESIS_B_IMPLEMENTATION.md",
+      "bytes": 4071,
+      "sha256": "49d92dce19386d7e17acfecc53abf3e52dc387992479afca24e5a2fe175bd092"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/AMENDMENT_001_PRECUDA_LAUNCH.md",
+      "bytes": 1802,
+      "sha256": "8ea5fc148751326ec03c4b1fc3ac675926bbc8baf6716d7540fc8d480f6b71ec"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/AMENDMENT_001_REVIEW.json",
+      "bytes": 1039,
+      "sha256": "e9c937a57355302d2c07ad21e092dba5aa21a9ac91899fdf4bc6bad85b28cc97"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/BUILDER_HANDOFF.md",
+      "bytes": 6628,
+      "sha256": "5c9873b9feed54404a6abee47763eb64ac6d6ed056f5c97b053b04a99bcbaef4"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/BUILDER_INTAKE.md",
+      "bytes": 2435,
+      "sha256": "e638719578a8066766cd4a15cb5e1faf177adce749224bda037b6eb1441d72fa"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/CONFIG.json",
+      "bytes": 1828,
+      "sha256": "a0afabad791f7290f07168ad3b3e3548505cb1a26bab04f833f0c2cab8d93850"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/DEPENDENCIES_INTAKE.json",
+      "bytes": 1681,
+      "sha256": "32c271629bd1b8e5995c77521fb386d2cd2c87bea6c367c1c5c564a1ef463e8c"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/DEPENDENCY_REVIEW.json",
+      "bytes": 878,
+      "sha256": "29d681d29d15fc849f31d84a64e04b7b0576a040ab42378b906cbce506526470"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/PREFLIGHT.json",
+      "bytes": 562,
+      "sha256": "9ce085957ef951dae0b10c1079f0566355ce9c0207b3296346270946d005bd91"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/PRE_GPU_REVIEW.json",
+      "bytes": 1427,
+      "sha256": "6d77987e060b6f49a8205ba0cf94a921cf9dde2585e4093e93630c4627ff4f11"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/PROTECTED.json",
+      "bytes": 45290,
+      "sha256": "13e1c370da5a397f80f8a0065a8a21df36b5d377844e899dda3feaf73976e534"
+    },
+    {
+      "path": "experiments/FOUNDATION-ENGINEERING-001/PROTOCOL.md",
+      "bytes": 7399,
+      "sha256": "ac015d0486fd7c2b5a37a1fbbdcdfabf32e55fc2db161be5680b0bd46d4c4fd6"
+    },
+    {
+      "path": "research/FOUNDATION_ENGINEERING_GATE_001.md",
+      "bytes": 11633,
+      "sha256": "79cd1393c72538c2956eaca4652d715dfc3029dfa2fe795f717906ddf3faab4e"
+    },
+    {
+      "path": "research/FOUNDATION_NEXT_STEPS.md",
+      "bytes": 2427,
+      "sha256": "e109b64acd5a641744b825f2430fa9b401fdcd0e22f6586eed63b45fb28aa877"
+    },
+    {
+      "path": "research/research_log.md",
+      "bytes": 18103,
+      "sha256": "70aa2bc95f3de40b97890ad94a1d825aa16c6e9ec850fe122a48a4954893d5f2"
+    },
+    {
+      "path": "results/foundation_engineering_001/FINAL_REVIEW.json",
+      "bytes": 2314,
+      "sha256": "5637d22e6ac4fa6833247cbf47f21210cfe42f32e112a11805f68f962d62369f"
+    },
+    {
+      "path": "results/foundation_engineering_001/README.md",
+      "bytes": 5020,
+      "sha256": "0211c6241dd016a893fd9b466af9630fcf9d824188604abe5e08e7644f1c15bf"
+    },
+    {
+      "path": "results/foundation_engineering_001/VERIFICATION.json",
+      "bytes": 829,
+      "sha256": "5e2817fc96e36579008e67cf2da846b58c440693d3d32166de87514405f899ad"
+    },
+    {
+      "path": "results/foundation_engineering_001/analysis001/ANALYSIS.json",
+      "bytes": 1032,
+      "sha256": "4d53fbe252ea620197a62db20fb8deb7a5bd2ac09fdad717af82559522fb76ca"
+    },
+    {
+      "path": "results/foundation_engineering_001/analysis001/HOST_OBSERVATION.json",
+      "bytes": 3426,
+      "sha256": "68d020f013c3d4940d950eb0ef2ef8329a81f2a3c689e671699a175879e6b137"
+    },
+    {
+      "path": "results/foundation_engineering_001/analysis001/PLANNED_CELLS.csv",
+      "bytes": 1593,
+      "sha256": "5cb733fc688e1bab08df9bb0c13c9f6abe7cf69636c545c8dddd675d256d8b00"
+    },
+    {
+      "path": "results/foundation_engineering_001/analysis001/PRESERVATION.json",
+      "bytes": 61,
+      "sha256": "9c58a6ef1ee59bee65ab8776eabb663a6513edc94c5cf0752a6aafc83332562a"
+    },
+    {
+      "path": "results/foundation_engineering_001/analysis001/RAW_SHA256.json",
+      "bytes": 1930,
+      "sha256": "a6d1f4398b7c50314d9dc63eb0e31ba2f004b64ab7b6d2c19ed28478393d38a9"
+    },
+    {
+      "path": "results/foundation_engineering_001/analysis001/STATIC_ESTIMATES.json",
+      "bytes": 2979,
+      "sha256": "c23664518508649c66bbe47b836127ea5ff94470071827e5742b863f0d246ac9"
+    },
+    {
+      "path": "results/foundation_engineering_001/run001/SUMMARY.json",
+      "bytes": 164,
+      "sha256": "c5ad144c508c8f8989a7db48aaf07d8d5ad5ab9d54aad1154020110b053259a8"
+    },
+    {
+      "path": "results/foundation_engineering_001/run001/WATCHDOG.json",
+      "bytes": 156,
+      "sha256": "51f1cba1afe865d13297868d47a8faa31b9d44209a53e28a619dfbd761b8693b"
+    },
+    {
+      "path": "results/foundation_engineering_001/run001/metadata.json",
+      "bytes": 1697,
+      "sha256": "f1da058fbc49a9ac93ed17cfbf88252f901cd7ba777d7405e07aedb096fcccfc"
+    },
+    {
+      "path": "results/foundation_engineering_001/run001/stderr.log",
+      "bytes": 152,
+      "sha256": "a9601ea75c8f4c45c04c49ad1d9f50721504d6081b70c8d1f0fcedb9b7a7d089"
+    },
+    {
+      "path": "results/foundation_engineering_001/run001/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/foundation_engineering_001/run001/telemetry.jsonl",
+      "bytes": 283,
+      "sha256": "ff774c844ec42e4827b728039cc8539cf19e06573d94e3b1751711c2fd52ec98"
+    },
+    {
+      "path": "results/foundation_engineering_001/run002/SUMMARY.json",
+      "bytes": 659,
+      "sha256": "9436dd55f80cdd0eceb63abd490d6b35ea50f7f8301f272c55a59ff48bf5cc86"
+    },
+    {
+      "path": "results/foundation_engineering_001/run002/WATCHDOG.json",
+      "bytes": 156,
+      "sha256": "e2df7e47b642c6449310acdfdb199df54d383258f28e10432621371882fdcd17"
+    },
+    {
+      "path": "results/foundation_engineering_001/run002/checks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/foundation_engineering_001/run002/journal.jsonl",
+      "bytes": 285,
+      "sha256": "10c8a66fd7af6045d5c9d557f23b2b0a8727d1ab00690f9c8244c1731bf40533"
+    },
+    {
+      "path": "results/foundation_engineering_001/run002/measurements.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/foundation_engineering_001/run002/metadata.json",
+      "bytes": 1728,
+      "sha256": "b9f498b5020dec106bb66bd5709c3edd34b3f2ab7e7156ff23106e4fa6166f17"
+    },
+    {
+      "path": "results/foundation_engineering_001/run002/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/foundation_engineering_001/run002/stdout.log",
+      "bytes": 219,
+      "sha256": "2f2ef26e5101acda77394f97f72bdf44e3b7b3d9f0f86a3fb9849e119876ed47"
+    },
+    {
+      "path": "results/foundation_engineering_001/run002/telemetry.jsonl",
+      "bytes": 285,
+      "sha256": "ac39120d94a70bc0407d16937211b12d0a6098eae03bd6a5b12402eff5077281"
+    },
+    {
+      "path": "src/genesis/foundation.py",
+      "bytes": 12501,
+      "sha256": "e07fd2863f49f7b8d110239ce927c9e5959f869142144b6a865db92c76c92f03"
+    },
+    {
+      "path": "src/genesis/foundation_gdn.py",
+      "bytes": 3873,
+      "sha256": "24df643d8d355124f9fcf20e1e735b8a0d55aaeac6cf78ca3b14cbacc73a4f42"
+    },
+    {
+      "path": "tests/test_foundation_engineering.py",
+      "bytes": 7374,
+      "sha256": "478fe5ff4acb2bc359f41294cb21ef4499a20795fdc04c30b371b22a65a1fab3"
+    },
+    {
+      "path": "tests/test_foundation_entrypoints.py",
+      "bytes": 832,
+      "sha256": "fc37c94971de5262ba1d6dddc069604ae322a6648782ec32ea672903e77315b4"
+    },
+    {
+      "path": "tests/test_foundation_gate_analysis.py",
+      "bytes": 1222,
+      "sha256": "5a38bfdb7deb194a361972c447e5e0ec444765ff16801ffc582b02df19788db9"
+    },
+    {
+      "path": "tests/test_foundation_watchdog.py",
+      "bytes": 934,
+      "sha256": "0f25f24cb76f926b090f7c9a4a18ed6e273edc421e1208b5f787473870a0fe0e"
+    },
+    {
+      "path": "tools/analyze_foundation_gate.py",
+      "bytes": 3537,
+      "sha256": "f9d2b70d74ca244b1b034ee38a11d34f276a920624cc316023c3700519c82cd3"
+    },
+    {
+      "path": "tools/foundation_gate_gpu.py",
+      "bytes": 21012,
+      "sha256": "3e55d34015fa37ea17fd5ba300448c27e4ce2d3f44ca4699a3e9c81bcd486b0e"
+    },
+    {
+      "path": "tools/foundation_gate_watch.py",
+      "bytes": 5240,
+      "sha256": "8eb9eff94293920a560ca8eaee1695474461d7e1c1c9510be527d9698e04d7ea"
+    },
+    {
+      "path": "tools/prepare_foundation_deps.py",
+      "bytes": 2809,
+      "sha256": "e95987202a963c7d1b325926982e3fbd12994c22f615d019ade4473d6f9979bc"
+    }
+  ]
+}
