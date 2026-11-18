@@ -1,0 +1,17 @@
+{
+  "reviewer": "/root/foundation_reviewer",
+  "status": "PASS",
+  "mode": "independent read-only, CPU only",
+  "independent_checks": "AST all6modules;4CLIhelp+watchdog5PASS0.76s;386protectedhashesPASS;gitdiffcheckPASS",
+  "root_regression": "110passed,10deselected,30.36s;CUDA_VISIBLE_DEVICES empty;old optimizer and CUDA cases excluded",
+  "previous_run": "run001 pre-execution parser failure retained at d12af8d",
+  "run002_budget_s": 599,
+  "aggregate_max_s": 599.26894449,
+  "reviewer_limit": "No GPU, FLA import or timing claim",
+  "reviewed_source_sha256": {
+    "tools/foundation_gate_gpu.py": "3e55d34015fa37ea17fd5ba300448c27e4ce2d3f44ca4699a3e9c81bcd486b0e",
+    "tools/foundation_gate_watch.py": "8eb9eff94293920a560ca8eaee1695474461d7e1c1c9510be527d9698e04d7ea",
+    "tests/test_foundation_entrypoints.py": "fc37c94971de5262ba1d6dddc069604ae322a6648782ec32ea672903e77315b4",
+    "experiments/FOUNDATION-ENGINEERING-001/AMENDMENT_001_PRECUDA_LAUNCH.md": "8ea5fc148751326ec03c4b1fc3ac675926bbc8baf6716d7540fc8d480f6b71ec"
+  }
+}

@@ -16,7 +16,7 @@ import sys
 import time
 import traceback
 
-    ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT));sys.path.insert(0,str(ROOT/'src'))
 
 
@@ -55,7 +55,7 @@ def main(args):
         return value
 
     def guard():
-        if stopped[0] or time.monotonic()>=args.started+570:
+        if stopped[0] or time.monotonic()>=args.started+min(570,args.budget_s-30):
             raise TimeoutError('Cooperative570s cutoff;no extra GPU campaign')
         if torch.cuda.is_initialized() and torch.cuda.memory_allocated()>4608*2**20:
             raise GateFailure('Allocated memory exceeds fixed4608MiB limit')
@@ -320,4 +320,5 @@ def main(args):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,required=True)
     p.add_argument('--deps',type=Path,required=True);p.add_argument('--started',type=float,required=True)
+    p.add_argument('--budget-s',type=float,default=600)
     raise SystemExit(main(p.parse_args()))
