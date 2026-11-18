@@ -1,0 +1,108 @@
+{
+  "status": "ANALYTICAL_ONLY;not GPU allocation or runtime measurement",
+  "formulas": {
+    "common": "2*V*d+d",
+    "attention_mixer": "2*d*d+2*d*Hkv*h+2*h",
+    "GDN_mixer": "5*d*d+2*d*H+2*H+3*d*c+h",
+    "block_norms": "2*d",
+    "FFN": "3*d*m"
+  },
+  "counts": {
+    "A": 69744640,
+    "B": 68693584,
+    "B_minus_A_percent": -1.5070061297900454
+  },
+  "state_payload_estimates": [
+    {
+      "batch": 1,
+      "T": 128,
+      "A_BF16_KV_bytes": 786432,
+      "B_BF16_KV_bytes": 196608,
+      "B_FP32_recurrent_bytes": 1179648,
+      "B_BF16_conv_bytes": 82944,
+      "full_BF16_logits_bytes": 8388608
+    },
+    {
+      "batch": 1,
+      "T": 512,
+      "A_BF16_KV_bytes": 3145728,
+      "B_BF16_KV_bytes": 786432,
+      "B_FP32_recurrent_bytes": 1179648,
+      "B_BF16_conv_bytes": 82944,
+      "full_BF16_logits_bytes": 33554432
+    },
+    {
+      "batch": 1,
+      "T": 1024,
+      "A_BF16_KV_bytes": 6291456,
+      "B_BF16_KV_bytes": 1572864,
+      "B_FP32_recurrent_bytes": 1179648,
+      "B_BF16_conv_bytes": 82944,
+      "full_BF16_logits_bytes": 67108864
+    },
+    {
+      "batch": 1,
+      "T": 2048,
+      "A_BF16_KV_bytes": 12582912,
+      "B_BF16_KV_bytes": 3145728,
+      "B_FP32_recurrent_bytes": 1179648,
+      "B_BF16_conv_bytes": 82944,
+      "full_BF16_logits_bytes": 134217728
+    },
+    {
+      "batch": 1,
+      "T": 4096,
+      "A_BF16_KV_bytes": 25165824,
+      "B_BF16_KV_bytes": 6291456,
+      "B_FP32_recurrent_bytes": 1179648,
+      "B_BF16_conv_bytes": 82944,
+      "full_BF16_logits_bytes": 268435456
+    },
+    {
+      "batch": 2,
+      "T": 128,
+      "A_BF16_KV_bytes": 1572864,
+      "B_BF16_KV_bytes": 393216,
+      "B_FP32_recurrent_bytes": 2359296,
+      "B_BF16_conv_bytes": 165888,
+      "full_BF16_logits_bytes": 16777216
+    },
+    {
+      "batch": 2,
+      "T": 512,
+      "A_BF16_KV_bytes": 6291456,
+      "B_BF16_KV_bytes": 1572864,
+      "B_FP32_recurrent_bytes": 2359296,
+      "B_BF16_conv_bytes": 165888,
+      "full_BF16_logits_bytes": 67108864
+    },
+    {
+      "batch": 2,
+      "T": 1024,
+      "A_BF16_KV_bytes": 12582912,
+      "B_BF16_KV_bytes": 3145728,
+      "B_FP32_recurrent_bytes": 2359296,
+      "B_BF16_conv_bytes": 165888,
+      "full_BF16_logits_bytes": 134217728
+    },
+    {
+      "batch": 2,
+      "T": 2048,
+      "A_BF16_KV_bytes": 25165824,
+      "B_BF16_KV_bytes": 6291456,
+      "B_FP32_recurrent_bytes": 2359296,
+      "B_BF16_conv_bytes": 165888,
+      "full_BF16_logits_bytes": 268435456
+    },
+    {
+      "batch": 2,
+      "T": 4096,
+      "A_BF16_KV_bytes": 50331648,
+      "B_BF16_KV_bytes": 12582912,
+      "B_FP32_recurrent_bytes": 2359296,
+      "B_BF16_conv_bytes": 165888,
+      "full_BF16_logits_bytes": 536870912
+    }
+  ],
+  "exclusions": "Bookkeeping, allocator capacity, driver memory, old/new KV coexistence, activations, kernel scratch, autograd and fragmentation are additional. Functional KV concatenation is included in planned timings but doubles live cache transiently."
+}

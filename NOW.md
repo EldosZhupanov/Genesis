@@ -1,39 +1,33 @@
-# Current state — 2026-11-17
+# Current state — 2026-11-18
 
-FOUNDATION ARCHITECTURE SELECTION completed; no new training authorized/run.
-Branch research/foundation-architecture-selection from clean b9ffc32; no push.
-Read research/FOUNDATION_DECISION.md, research/FOUNDATION_ARCHITECTURE_REVIEW.md,
-research/FOUNDATION_EVIDENCE_MATRIX.csv, architectures/GENESIS_FOUNDATION_SPEC.md,
-results/foundation_selection_001/{README.md,VERIFICATION.json,FINAL_REVIEW.json,
-FINAL_REVIEW_FORMAT_AMENDMENT.json}.
+FOUNDATION ENGINEERING GATE001 finished with NO-GO at CUDA intake, not a rejection
+of B or evidence of kernel incompatibility. Read:
+research/FOUNDATION_ENGINEERING_GATE_001.md,
+results/foundation_engineering_001/README.md,
+experiments/FOUNDATION-ENGINEERING-001/BUILDER_HANDOFF.md,
+research/FOUNDATION_NEXT_STEPS.md and FINAL_REVIEW.json in the result directory.
 
-Decision: B (3GDN:1global-GQA,denseFFN) is target family for qualification;
-A-GQA mandatory engineering baseline/fallback; C-MoE deferred. This is a proposed
-variant, not OLMo checkpoint replication or earned GENESIS quality/speed advantage.
-Global layers retain O(N) KV; original OLMo is MHA/DroPE, not our GQA/RoPE.
-Source revisions/config/license facts and55claim rows retained. All7papers read;
-6HFcards/configs and11officialrepos inspected;no weights/datasets downloaded.
-Custom weight licenses differ from permissive kernel licenses.
+Branch research/foundation-engineering-gate-001;cleanbase6b41653,no push.
+Canonical A/B in src/genesis/foundation.py and foundation_gdn.py.
+A-S69,744,640p;B-S68,693,584p,3GDN:1globalGQA,denseFFN. B is 1.5070% smaller;
+not compute-matched. CPU110PASS/10excluded30.36s;old optimizer/CUDA cases excluded.
+Two mathematical oracles,small-model streaming/causality/reset/padding/state,
+gradients and exact meta counts pass. No S forward or optimized GPU correctness.
 
-Frozen analytical calculator eabd91c;12A/B/C scales checked by formula andtorch
-meta shapes, no forward/optimizer/GPU in calculator. CPU/meta interval0.127431096s;
-independent replay numericalJSONbyte-identical. No measured foundationmodel GPU
-speed/memory/quality; all FLOPs/memory are estimates with declared assumptions.
-OLMo/KimiLinear/DeepSeek source counts matchHF;Nemo main+MTP identity checked,
-20,992F32routerbuffers excludedfromlearnedtotal;QwenMTPsplit unresolved;K3packed
-logicalcount not reconstructed. OLMo stable-eager serving penalty and KimiFig7
-versusprose speeddiscrepancies retained,not smoothed into favorable claims.
+Original source/protocol511d570;run001parsefailured12af8d. Parser-only prospective
+amendment and reduced599s budgetf93b7ce;run002raw/analysisf648e6e. Run002failed
+at CUDAmem_get_info free<5120MiB before FLAimport/model allocation. Exactfree/total
+bytes missing due to pre-write assertion. InitialNVIDIA5920MiBfree and laterempty
+process list cannot identify the cause. RawREFERENCE_ONLY is generic classifier,
+not GPU reference execution or optimized support evidence.
 
-LocalRTX4050SM89/6141MiB;WSLRAM8939MiB. S~69M is plausible fit-testscale;
-M~360M planning~8GiB training;XL A/B~6.4B persistentAdamW~96GiB beforeacts,
-C~13.7Btotal/~6.4Bactive persistent~204GiB. Notmeasuredfitguarantees.
-91regressiontestsPASS38.05s,5legacyoptimizercases excluded. Suite includes5old
-CUDAforward/backward smoke tests without optimizer updates;calculatorCPUonly.
-358protectedhistoricaltrackedfiles unchanged;17newlocaldoclinks resolve.
-No newMQARseries, checkpoint edits, architectures trained, kernel packages installed
-or push. Prior EXP-001/002/003 results remain valid within recorded scope.
+Observed parenttotal6.775760917s;no SIGTERM/SIGKILL,model OOM,kernel failure or
+numerical discrepancy.0/20timingcells,0GPUcomparisons,0optimizerupdates. Hardware:
+RTX4050LaptopSM89/6141MiB,driver591.62,torch2.13.0+cu130,Triton3.7.1. CUDA/runtime
+API and dtype/SDPA support not qualified. Vetted fla-core0.6.0/einops0.8.2 isolated
+wheels not installed/imported.386previous hashes unchanged;EXP001/002/003 retained.
 
-Next recommended gate: separately bounded optimized-kernel/streaming/serving
-correctness and real SM89prefill/decode memory/time qualification. No newlearning
-or scaling by this handoff. Only if engineering passes, prospectively propose
-natural-language A/B study with matcheddata/tokens and measuredcost;not moreMQAR.
+Next recommended question: independently log exact CUDA free/total,allocator and
+initialization stages under a new tiny prospective budget. No automatic retry,
+threshold change,new learning,extra seeds or scaling. A remains required baseline,
+B target candidate,C deferred. Next GPU task requires its own explicit scope.

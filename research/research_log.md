@@ -185,3 +185,17 @@ conventions retained.91tests pass,5optimizer tests excluded;358prior hashes
 unchanged. No new MQAR, learning, weight/data downloads, checkpoint edits orpush.
 See FOUNDATION_DECISION.md and results/foundation_selection_001. Next proposed
 engineering gate needs bounded protocol; no automatic training from this record.
+
+
+## 2026-11-18 — FOUNDATION ENGINEERING GATE001
+
+Built canonical scale-S A/B, two CPU GDN mathematical forms and explicit state.
+Counts69,744,640/68,693,584;CPU110PASS/10outside-scopeexcluded30.36s.
+Originalfreeze511d570;run001pre-importparserfailure retainedd12af8d. Prospective
+parser-onlyamendmentf93b7ce loweredbudget599s;run002memoryintakefailure retained
+f648e6e. CUDAfree<5120MiB before FLA/model execution;exactbytes notpersisted.
+Initialsmi5920MiB is not an explanation. Parenttotal6.775760917s;noGPUmodel
+checks/timings or optimizersteps. NO-GO for engineering readiness, not B rejection.
+No training/push;386historicalhashes unchanged. See FOUNDATION_ENGINEERING_GATE_001
+and FOUNDATION_NEXT_STEPS: new bounded memory-observability proposal, no automatic
+retry or threshold relaxation.

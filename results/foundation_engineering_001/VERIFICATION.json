@@ -1,0 +1,25 @@
+{
+  "status": "PASS for integrity,CPU suite and documentation checks;not GPU readiness",
+  "CPU_before_repaired_freeze": {
+    "command": "CUDA_VISIBLE_DEVICES='' .venv/bin/python -m pytest -q -k 'not test_small_batch_can_be_fitted and not test_runner_persistence_timeout_and_no_overwrite and not cuda'",
+    "passed": 110,
+    "deselected": 10,
+    "elapsed_s": 30.36
+  },
+  "new_selected_suite": {
+    "passed": 24,
+    "elapsed_s": 5.68
+  },
+  "py_compile": "6 new entrypoints/modules pass",
+  "protected_files": 386,
+  "protected_mismatches": [],
+  "raw_files_hashed": 15,
+  "raw_mismatches": [],
+  "new_local_links_checked": 22,
+  "missing_links": [],
+  "git_diff_check": "PASS",
+  "GPU_numerical_checks_executed": 0,
+  "GPU_timing_cells_executed": 0,
+  "optimizer_updates_executed": 0,
+  "frozen_results_modified": false
+}

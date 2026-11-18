@@ -1,0 +1,21 @@
+family,T,batch,status,prefill_ms,decode_ms_per_token,peak_allocated_bytes,reason
+A,128,1,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+B,128,1,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+A,128,2,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+B,128,2,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+A,512,1,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+B,512,1,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+A,512,2,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+B,512,2,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+A,1024,1,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+B,1024,1,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+A,1024,2,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+B,1024,2,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+A,2048,1,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+B,2048,1,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+A,2048,2,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+B,2048,2,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+A,4096,1,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+B,4096,1,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+A,4096,2,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models
+B,4096,2,NOT_REACHED,N/A,N/A,N/A,CUDA intake freeVRAM<5120MiB before models

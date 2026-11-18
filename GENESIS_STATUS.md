@@ -1,3 +1,39 @@
+# Foundation engineering gate001 — 2026-11-18
+
+**ENGINEERING NO-GO at CUDA memory intake. A/B CPU implementations passed;
+optimized GPU readiness and performance remain untested.**
+
+- [Gate result and GPT-6 handoff](research/FOUNDATION_ENGINEERING_GATE_001.md).
+- [A implementation](architectures/GENESIS_A_IMPLEMENTATION.md),
+  [B implementation](architectures/GENESIS_B_IMPLEMENTATION.md).
+- [Raw failures, analysis and replay](results/foundation_engineering_001/README.md).
+- [Next decision](research/FOUNDATION_NEXT_STEPS.md).
+- [Scoped Builder handoff](experiments/FOUNDATION-ENGINEERING-001/BUILDER_HANDOFF.md).
+
+Canonical A-S69,744,640p/B-S68,693,584p implemented with explicit cache/state,
+known GDN recurrence and two independent CPU mathematical forms. CPU110testsPASS,
+10excluded (old training/CUDA),30.36s. Small-model full/token/chunk,causality,
+padding,resets,persistence,gradients and count checks pass; no GPU math PASS.
+
+Source/protocol511d570; parser failure run001retainedd12af8d; prospective repair
+f93b7ce; CUDA intake failure raw/analysisf648e6e. Run002CUDAfree<5120MiB after
+initialization; exact byte count was not saved before assertion. Initial NVIDIA
+query5920MiB does not explain this discrepancy. Optimized FLA import,JIT,SDPA GPU
+checks and all model measurements were not reached. No model OOM or kernel
+incompatibility observed. Generic rawREFERENCE_ONLY is a pre-import failure label.
+
+Parent wall total6.775760917s;0/20timingcells,0GPUcomparisons,0optimizersteps.
+No training,old checkpoint/data edits,venv installs or push. All386protected
+historical files unchanged. Vetted MIT fla-core0.6.0/einops0.8.2 wheels were only
+reviewed/extracted. B stays candidate,A mandatory baseline,C-MoE deferred.
+
+Next proposal is a separately bounded CUDA memory-observability diagnostic.
+Do not automatically retry,lower thresholds,train,scale or restart MQAR.
+
+---
+
+Previous status retained verbatim below.
+
 # Foundation architecture selection — 2026-11-17
 
 **B is the target family, A-GQA is the required baseline/fallback, C-MoE is deferred.**
