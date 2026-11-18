@@ -1,0 +1,3 @@
+{"elapsed_s": 4.220684952000738, "kind": "stage", "name": "CUDA and vetted FLA import"}
+{"elapsed_s": 4.7929405300019425, "error_type": "GateFailure", "kind": "error", "name": "Less than5120MiB freeVRAM at intake"}
+{"elapsed_s": 4.794063051005651, "kind": "final", "status": "FAILED"}

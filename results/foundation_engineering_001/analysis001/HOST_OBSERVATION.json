@@ -1,0 +1,40 @@
+{
+  "UTC": "2026-11-18T12:17:24Z",
+  "scope": "Post-run read-only metadata; no CUDA import/init or kernels. Not intake CUDA freebytes.",
+  "python": "3.12.13 (main, May 10 2026, 19:30:01) [Clang 22.1.3 ]",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "libraries_by_distribution_metadata": {
+    "torch": "2.13.0",
+    "triton": "3.7.1",
+    "pytest": "9.1.1",
+    "fla-core": "not installed in project venv",
+    "einops": "not installed in project venv",
+    "transformers": "not installed in project venv",
+    "flash-attn": "not installed in project venv",
+    "causal-conv1d": "not installed in project venv"
+  },
+  "proc_meminfo": "MemTotal:        9153668 kB\nMemFree:         5881748 kB\nMemAvailable:    7365808 kB\nBuffers:          120564 kB\nCached:          1423040 kB\nSwapCached:       212284 kB\nActive:           751392 kB\nInactive:        2016432 kB\nActive(anon):     244260 kB\nInactive(anon):  1008692 kB\nActive(file):     507132 kB\nInactive(file):  1007740 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:      12582912 kB\nSwapFree:       11784380 kB\nDirty:               192 kB\nWriteback:             0 kB\nAnonPages:       1092636 kB\nMapped:           359496 kB\nShmem:             28732 kB\nKReclaimable:     177952 kB\nSlab:             242856 kB\nSReclaimable:     177952 kB\nSUnreclaim:        64904 kB\nKernelStack:        5456 kB\nPageTables:        17144 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    17159744 kB\nCommitted_AS:    4609960 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       31612 kB\nVmallocChunk:          0 kB\nPercpu:             1920 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:      2048 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       64512 kB\nDirectMap2M:     6225920 kB\nDirectMap1G:    12582912 kB\n",
+  "torch_build_version_source": "from typing import Optional\n\n__all__ = ['__version__', 'debug', 'cuda', 'git_version', 'hip', 'rocm', 'xpu']\n__version__ = '2.13.0+cu130'\ndebug = False\ncuda: Optional[str] = '13.0'\ngit_version = 'cf30153c4c131c8164ee7798e5022d810682e2cb'\nhip: Optional[str] = None\nrocm: Optional[str] = None\nxpu: Optional[str] = None\n",
+  "nvidia_smi": [
+    {
+      "command": [
+        "nvidia-smi",
+        "--query-gpu=timestamp,name,compute_cap,memory.total,memory.used,memory.free,temperature.gpu,clocks.sm,clocks.mem,driver_version",
+        "--format=csv"
+      ],
+      "returncode": 0,
+      "stdout": "timestamp, name, compute_cap, memory.total [MiB], memory.used [MiB], memory.free [MiB], temperature.gpu, clocks.current.sm [MHz], clocks.current.memory [MHz], driver_version\n2026/11/18 17:17:24.748, NVIDIA GeForce RTX 4050 Laptop GPU, 8.9, 6141 MiB, 0 MiB, 5920 MiB, 57, 225 MHz, 405 MHz, 591.62\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "nvidia-smi",
+        "--query-compute-apps=pid,process_name,used_memory",
+        "--format=csv"
+      ],
+      "returncode": 0,
+      "stdout": "pid, process_name, used_gpu_memory [MiB]\n",
+      "stderr": ""
+    }
+  ]
+}

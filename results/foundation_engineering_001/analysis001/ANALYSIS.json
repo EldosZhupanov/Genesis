@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "backend": "REFERENCE_ONLY",
+    "checks": 0,
+    "elapsed_s": 4.793295020004734,
+    "engineering": "NO-GO",
+    "errors": [
+      {
+        "message": "Less than5120MiB freeVRAM at intake",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_gate_gpu.py\", line 96, in main\n    if free<5120*2**20:raise GateFailure('Less than5120MiB freeVRAM at intake')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nGateFailure: Less than5120MiB freeVRAM at intake\n",
+        "type": "GateFailure"
+      }
+    ],
+    "measurements": 0,
+    "start_monotonic": 53034.986702195,
+    "status": "FAILED"
+  },
+  "recomputed_timing_rows": 0,
+  "paired_cells": [],
+  "comparisons": 0,
+  "optimizer_diagnostics": [],
+  "audit_errors": [],
+  "audit": "PASS",
+  "interpretation": "Descriptive untrained eager prototypes;not modelquality/energy/architecture-only speed evidence",
+  "failed_or_incomplete_measurements_are_not_excluded": true
+}
