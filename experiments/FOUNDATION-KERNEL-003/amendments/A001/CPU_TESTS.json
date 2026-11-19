@@ -1,0 +1,39 @@
+{
+  "command": ".venv/bin/python -m pytest -q tests/test_foundation_kernel003_a001.py tests/test_foundation_kernel003.py tests/test_foundation_engineering.py",
+  "passed": 44,
+  "elapsed_s": 7.4,
+  "exit_code": 0,
+  "selection": "Only explicitly named CPU test modules; no legacy optimizer or CUDA availability-decorator collection",
+  "no_optimizer": true,
+  "dependency_map": {
+    "CPU_math": "src/genesis/foundation_gdn.py scan/triangular_chunk -> immutable32fixtures",
+    "pure_helpers": "tools/foundation_kernel003.py cases/error_metrics/memory_estimate/verify_wheels",
+    "process_journal": "tools/foundation_cuda_diagnostic.py append/native_queries/kill_owned_group",
+    "active_runtime": "tools/foundation_kernel003_a001.py -> pinned official FLA genericTriton (deferred import only inside watched GPUworker)"
+  },
+  "source_sha256": {
+    "tools/foundation_kernel003_a001.py": "c2be67a54174999dafead21b258f55fe0d3bb3e04121f9a3f7a033560014f193",
+    "tests/test_foundation_kernel003_a001.py": "b3bf338ce99c826b84ec9a4b077dce351a1170eddd38eeb26349068146e04960"
+  },
+  "earlier_checks": [
+    {
+      "passed": 38,
+      "elapsed_s": 9.59
+    },
+    {
+      "passed": 39,
+      "elapsed_s": 8.33
+    },
+    {
+      "passed": 43,
+      "elapsed_s": 7.66
+    },
+    {
+      "passed": 43,
+      "failed": 1,
+      "elapsed_s": 6.66,
+      "finding": "CPU mocked worker caught witness event path keyword collision with append(path); corrected to witness_path before GPU"
+    }
+  ],
+  "mock_test_scope": "Worker-control-flow with fake CUDA+CPU SDPA+injected failure, not GPUqualification"
+}

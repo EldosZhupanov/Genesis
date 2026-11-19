@@ -1,0 +1,29 @@
+{
+  "status": "PASS_PRE_RUN",
+  "reviewer": "/root/cuda002_reviewer",
+  "mode": "Independent read-only CPU/text review",
+  "scope": "Exactly one approved512MiB/1024MiB/300s primitiveGPUcampaign; not a GPUresult",
+  "source_sha256": {
+    "tools/foundation_kernel003_a001.py": "c2be67a54174999dafead21b258f55fe0d3bb3e04121f9a3f7a033560014f193",
+    "tests/test_foundation_kernel003_a001.py": "b3bf338ce99c826b84ec9a4b077dce351a1170eddd38eeb26349068146e04960",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/AMENDMENT.md": "ed735a3698c1f0b4ec47f28f1181f1cab6c0258ba3742fd76684bf900b676d05",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/CONFIG.json": "23cc715305428f20dd404742a893be21d6c4b4c09fff7199f27032e14ce5c2bc",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/PRESERVED_FILES.json": "bce716b774e1720f9bba61e7829ba2517918ac541b2cedfc4b651c7b7baa8a99",
+    "tools/foundation_kernel003.py": "665618205017d05cf85dde07480bfbd8c732ab6565b7fc1b9c2b44991ad71629",
+    "tools/foundation_cuda_diagnostic.py": "f7a708337e5ab4b99a0a8b98524cfdfc6b27daeb62c14723bd69a19b5a904d6f",
+    "tools/audit_foundation_kernel003.py": "4af29dedb5d27b2ba84600ae88ab3e3ff383a27b766ed3882985bc83ffeb4f65",
+    "src/genesis/foundation_gdn.py": "24df643d8d355124f9fcf20e1e735b8a0d55aaeac6cf78ca3b14cbacc73a4f42",
+    "experiments/FOUNDATION-KERNEL-003/preflight/INDEX.json": "51995661179c3b5a422b98f998fda4c93c07ab36e22f1c720c676b09dd769b1d"
+  },
+  "checks": {
+    "independent_CPU_tests": "17passed2.52s",
+    "combined_CPU_tests": "44passed7.40s",
+    "protected_files": "524/524PASS",
+    "dependencies": "405FLA+31einops RECORD/extracted byte checks and exact versions",
+    "diff_check": "PASS",
+    "campaign_claim_before_review": false
+  },
+  "reported_blockers": "Allresolved beforefreeze; CPUmockcaughtwitness_path collision; noGPUbudgetspent",
+  "reviewer_gpu_or_native_queries": false,
+  "reviewer_fla_or_triton_imports": false
+}
