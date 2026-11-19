@@ -33,3 +33,33 @@ Do not call lower KV payload an observed speed/energy win.
 **Current decision:** A remains mandatory baseline and viable fallback family;
 B remains the preferred candidate for qualification,not an earned winner;
 C-MoE and other extra mechanisms remain deferred. No new MQAR series is proposed.
+
+
+---
+
+## Versioned addition002 — 2026-11-19: CUDA readiness diagnostic
+
+[Diagnostic002](FOUNDATION_CUDA_DIAGNOSTIC_002.md) completed three fresh processes
+in16.474064291s. CUDAfree5072MiB exact,total6140.5MiB;allocator0/0. Native
+driver/runtime agree with torch. NVIDIAfree5920MiB before firstmem_get_info,
+5840MiB after it,5920MiB afterexit;paired APIgap768MiB. All3miss old5120minimum
+by48MiB. The80MiB externalstagechange is observable;the underlying mechanism
+behind the768MiB discrepancy remains unresolved. Empty WSL process queries are
+not reliable isolation evidence. No model/FLA/Triton/JIT/training or largeallocation.
+
+This completes the previously proposed observability diagnostic. Oldgate001
+NO-GO remains unchanged. See [intakeproposal](CUDA_INTAKE_OBSERVABILITY_PROPOSAL_002.md):
+exactbytes beforethreshold,distinct readiness/limit/OOM statuses,and owned-group
+cleanup. No patch to oldgate/model source was applied.
+
+Next: GO_DESIGN_ONLY for a new small primitive-level kernel qualification,with
+its own justified memory cap/headroom and prospective freeze. Test one vetted
+GDN operator against CPU oracle before fullmodels. Current5072MiB does not meet
+the old5120rule,but is not evidence that small kernels or A/B cannot fit. Do not
+round it up,quietlylower the oldthreshold,automaticallyrepeatgate001 or train.
+A remains requiredbaseline,B unqualifiedcandidate,C deferred.
+
+The owner's new [strategic direction](GENESIS_STRATEGIC_DIRECTION_001.md) is retained:
+Core +Training Factory +Intelligence System,with useful measured capability per
+compute as the objective. After engineering qualification,prioritize real-text
+A/B quality,data/tokenizer and evaluation;not another primary MQAR series.

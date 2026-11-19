@@ -199,3 +199,18 @@ checks/timings or optimizersteps. NO-GO for engineering readiness, not B rejecti
 No training/push;386historicalhashes unchanged. See FOUNDATION_ENGINEERING_GATE_001
 and FOUNDATION_NEXT_STEPS: new bounded memory-observability proposal, no automatic
 retry or threshold relaxation.
+
+
+## 2026-11-19 — FOUNDATION CUDA DIAGNOSTIC002 and strategic direction
+
+Prospective2f537bb -> raw7e98c3f. Threefreshworkers16.474064291s. ExactCUDAfree
+5072MiB,total6140.5MiB;allocator0/0,nativeDriver/Runtimeagree. All3failunchanged
+5120minimumby48MiB. Externalfree5920beforequery/5840after/5920afterexit;pairedgap
+768MiB,not initialunpaired848MiBnarration. Rawanalysiscorrect;interpretation
+correctionretained.80MiBexternalstagechangeobserved;exactunderlyingcauseunresolved.
+NoGPUtensors/modelkernels/FLA/Triton/JIT/training/install/push.435oldhashesremain.
+NEXT_STEPSversion002appendpreservespriorbytes. Next GO_DESIGN_ONLYforsmallnew
+kernelgatewithnewworkloadjustifiedbudget;oldgate001andthresholdunchanged.
+Owner's suppliedstrategicreport retained asdirection—not automaticallyverified
+claims—in GENESIS_STRATEGIC_DIRECTION_001.md. Core,TrainingFactory,Intelligence
+System;A/Bqualitypercompute,realtext,tools andevaluation afternecessarygates.

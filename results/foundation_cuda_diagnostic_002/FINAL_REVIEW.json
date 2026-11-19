@@ -1,0 +1,56 @@
+{
+  "reviewer": "/root/cuda002_reviewer",
+  "mode": "independent read-only;no GPU/SMI/native CUDA calls or edits",
+  "status": "PASS;no blocking findings",
+  "source_freeze": "2f537bb",
+  "raw_results_freeze": "7e98c3f",
+  "raw_audit": {
+    "analysis_rows_recomputed": 51,
+    "CSV_rows_recomputed": 51,
+    "raw_hashes": 15,
+    "protected_hashes": 435,
+    "frozen_metadata_source_hashes": 3,
+    "unique_sequential_worker_PIDs": 3,
+    "per_trial_worker_events": 15,
+    "per_trial_external_events": 34,
+    "all_external_statuses": 0,
+    "worker_lifecycle_upperbound_s": 30,
+    "campaign_wall_s": 16.474064290999877,
+    "native_CUDA_equal_to_torch": true,
+    "exact_free_bytes": 5318377472,
+    "total_bytes": 6438780928,
+    "below_old_threshold_bytes": 50331648,
+    "allocator_allocated_reserved": [
+      0,
+      0
+    ],
+    "stage_matched_smi_free_MiB": 5840,
+    "stage_matched_difference_MiB": 768,
+    "pre_post_smi_free_MiB": 5920,
+    "observed_external_free_drop_MiB": 80
+  },
+  "documentation_checks": {
+    "local_links": 8,
+    "next_steps_old_prefix_preserved": true,
+    "prior_status_suffix_preserved": true,
+    "research_log_old_prefix_preserved": true,
+    "raw_and_analysis_unchanged_since_7e98c3f": true,
+    "diff_check": "PASS",
+    "interpretation_corrections_explicit": true,
+    "causal_mechanism_partly_unresolved": true,
+    "old_threshold_unchanged": true,
+    "optimized_GDN_not_tested": true,
+    "strategy_is_owner_intent_not_automatic_fact_verification": true
+  },
+  "CPU_pre_run_independent": "11PASS0.57s;no extra final GPU/CPUtests",
+  "reviewed_files_sha256": {
+    "research/FOUNDATION_CUDA_DIAGNOSTIC_002.md": "7d871bf42e1c2582e41bdcd1a0a27b912e878d970eeefe7af55e0211b9cd0dcf",
+    "research/GENESIS_STRATEGIC_DIRECTION_001.md": "4b27e3f60ceeabf85140441a97fbb9ea5edbe53af83c345217f334255b3103fe",
+    "research/CUDA_INTAKE_OBSERVABILITY_PROPOSAL_002.md": "6a48e8011b98651d371ad65e34c69a4ed2197472a4360f69fe3c213ed2908020",
+    "research/FOUNDATION_NEXT_STEPS.md": "32c96efed0b970759f9b6c4e0c201baecc3c2f6a397620d055e68e9746f6dae1",
+    "results/foundation_cuda_diagnostic_002/README.md": "c33d34d97d1dd8618ee2db1c26b459bc19518b1f2ce283de97d8c34741588f8c",
+    "NOW.md": "4f3338c87289658fe9a2a5b183d6f4f2368bcac8f8a836b0b9ea49da9128d1f7",
+    "GENESIS_STATUS.md": "76998c6be1e69f8cf6ae34e67c302e212a468f04659e36f45c13c256a23b2619",
+    "research/research_log.md": "09b5f177ba05e1c3546b15a3bedf70b107b87966dec15814bd9635f0bf6fb519"
+  }
+}

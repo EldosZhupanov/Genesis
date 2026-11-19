@@ -1,0 +1,8 @@
+{
+  "path": "research/FOUNDATION_NEXT_STEPS.md",
+  "change": "append-only version002,explicitly authorized",
+  "old_prefix_bytes": 2427,
+  "old_prefix_sha256": "e109b64acd5a641744b825f2430fa9b401fdcd0e22f6586eed63b45fb28aa877",
+  "appended_bytes": 1717,
+  "prefix_byte_identical": true
+}

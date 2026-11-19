@@ -1,0 +1,17 @@
+{
+  "status": "PASS for integrity/docs;not GPUkernelqualification",
+  "protected_files": 435,
+  "protected_mismatches": [],
+  "rawfiles": 15,
+  "raw_mismatches": [],
+  "new_local_links": 8,
+  "missing_links": [],
+  "next_steps_prefix_preserved": true,
+  "old_status_preserved_verbatim": true,
+  "old_log_prefix_preserved": true,
+  "CPU_full_before_final_logging_hardening": "120PASS10deselected39.99s",
+  "final_targeted_CPU": "11PASS0.57s",
+  "campaign_wall_s": 16.474064290999877,
+  "GPU_model_kernels_or_training": "not run",
+  "git_diff_check": "PASS"
+}

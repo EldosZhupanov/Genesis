@@ -1,3 +1,34 @@
+# CUDA diagnostic002 and project direction — 2026-11-19
+
+**COMPLETED: old free-memory readiness failure reproduced in3/3 fresh processes.**
+
+[Full report/GPT-6 summary](research/FOUNDATION_CUDA_DIAGNOSTIC_002.md),
+[raw evidence and replay](results/foundation_cuda_diagnostic_002/README.md),
+[intake proposal](research/CUDA_INTAKE_OBSERVABILITY_PROPOSAL_002.md),
+[owner's strategic direction](research/GENESIS_STRATEGIC_DIRECTION_001.md).
+
+Exact CUDAfree5,318,377,472bytes=5072MiB,total6,438,780,928bytes=6140.5MiB;
+allocated/reserved0/0. DirectDriver/Runtime queries agree. NVIDIAfree5920MiB
+beforefirstmem_get_info,5840MiB after,5920MiB afterprocess exit. Matched-stage
+APIgap768MiB;externalfreechange80MiB. Old5120minimum missesby48MiB,3/3.
+Physical/context/WSLcauseof thepairedgap remainsunresolved;not tensorcacheusage.
+
+Source2f537bb,raw7e98c3f,parent16.474064291s<120. Three workers,45worker/102external
+events,51tablerows. No model/tensorallocation/FLA/Triton/JIT/training/install/push.
+435historicalprotectedfiles unchanged;NEXT_STEPS onlyversionedappend.
+CPU120PASS/10legacytraining-CUDAexcluded beforefinallogginghardening;finished
+targeted11PASS. Independentreview repairedpre-runinstrumentbugs andcorrected
+initial unpaired848MiB narration to paired768MiB;rawanalysisalwayscorrect.
+
+Project intent: Core +Training Factory +Intelligence System;quality,reliability
+and realtask success percompute. Next technical proposal is separately scoped
+smallkernelgate design,then realtext/data/evaluation—not automaticgate001retry.
+A remainsbaseline,B candidate,C deferred;optimizedGDN stillNOTTESTED.
+
+---
+
+Previous status retained verbatim below.
+
 # Foundation engineering gate001 — 2026-11-18
 
 **ENGINEERING NO-GO at CUDA memory intake. A/B CPU implementations passed;
