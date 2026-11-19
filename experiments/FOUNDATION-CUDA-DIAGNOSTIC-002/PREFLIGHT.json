@@ -1,0 +1,26 @@
+{
+  "CPU_full_regression": {
+    "command": "CUDA_VISIBLE_DEVICES='' .venv/bin/python -m pytest -q -k 'not test_small_batch_can_be_fitted and not test_runner_persistence_timeout_and_no_overwrite and not test_cuda_smoke and not test_cuda_query_loss_backward_smoke'",
+    "passed": 120,
+    "deselected": 10,
+    "elapsed_s": 39.99,
+    "scope": "before final two raw-error/cleanup-record hardening changes"
+  },
+  "final_targeted_regression": {
+    "command": "CUDA_VISIBLE_DEVICES='' .venv/bin/python -m pytest -q tests/test_foundation_cuda_diagnostic.py tests/test_foundation_watchdog.py",
+    "passed": 11,
+    "elapsed_s": 0.57,
+    "scope": "10newdiagnostic+1existingwatchdogtest"
+  },
+  "py_compile": "PASS final instrument",
+  "git_diff_check": "PASS",
+  "pre_run_review_repairs": [
+    "Per-worker budget now constrains external sampling",
+    "Owned group cleanup runs despiteleader exit and logs separately fromtimer signals",
+    "NVIDIA parse/timeouts retainraw beforestop",
+    "ActualAPIcallwindows",
+    "CUDA/NVIDIA UUID matching"
+  ],
+  "pre_run_test_bug": "Initial3fake tests had emitter argumentname collision withdevice identity name; corrected test adapter beforeCUDAaccess",
+  "GPU_campaigns_executed": 0
+}

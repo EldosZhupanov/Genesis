@@ -1,0 +1,21 @@
+{
+  "reviewer": "/root/cuda002_reviewer",
+  "status": "PASS before source freeze",
+  "mode": "independent read-only CPU;no GPU/SMI/native CUDA/import execution",
+  "CPU_targeted": "11PASS0.57s",
+  "protected_files": 435,
+  "installed_source_hashes": 3,
+  "diff_check": "PASS",
+  "resolved_findings": [
+    "Owned descendants terminated after leader exit;separatelydurablyloggedcleanup",
+    "External sampling constrained byworker deadline",
+    "Raw parse/timeout outputs retained before propagation",
+    "API groupwindows recorded",
+    "NVIDIA/CUDAUUIDmatching"
+  ],
+  "reviewed_source_sha256": {
+    "tools/foundation_cuda_diagnostic.py": "f7a708337e5ab4b99a0a8b98524cfdfc6b27daeb62c14723bd69a19b5a904d6f",
+    "tests/test_foundation_cuda_diagnostic.py": "b47a47df1de137df1c17a0fe881606c61e2ee11fddf93c28565167a1d4d7f8c3",
+    "experiments/FOUNDATION-CUDA-DIAGNOSTIC-002/PROTOCOL.md": "25c411dc5cced6ee000f6db3d813b91b9974a982707f72f375032f8153c8d165"
+  }
+}

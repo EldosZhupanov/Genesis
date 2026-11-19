@@ -1,0 +1,10 @@
+{
+  "method": "Static installed source inspection;no torch import/CUDA call",
+  "files": {
+    ".venv/lib/python3.12/site-packages/torch/cuda/__init__.py": "0dd55462968d927ea2dc58da0401688b151354c448c097b12c6e4e0560a66541",
+    ".venv/lib/python3.12/site-packages/torch/cuda/memory.py": "7dc1d9d2a00b571977e6ecc6997d7ccfa4f13b620c11faf1f3f82317c548ec99",
+    ".venv/lib/python3.12/site-packages/torch/version.py": "d7662da37d4b8b037c81e7ae20381a43893b379facf17988a6d4f17a93265140"
+  },
+  "observed": "is_available default uses _cuda_getDeviceCount,can cuInit;init calls_lazy_init->_cuda_init;mem_get_info current_device/cudart can lazyinit and wraps cudaMemGetInfo;allocated/reserved distinct counters",
+  "do_not_infer": "These call paths do not measure initialization overhead or establish its magnitude"
+}
