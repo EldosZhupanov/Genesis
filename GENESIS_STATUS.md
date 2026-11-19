@@ -1,3 +1,30 @@
+# FOUNDATION KERNEL003 — 2026-11-19
+
+**CONSTRAINT_BLOCKED / NO-GO for256MiB contract; optimized GPU NOT_TESTED.**
+
+[Report](research/FOUNDATION_KERNEL_GATE_003.md),
+[prospective protocol](experiments/FOUNDATION-KERNEL-003/PROTOCOL.md),
+[evidence](results/foundation_kernel_003/README.md),
+[next contract proposal](research/FOUNDATION_KERNEL_NEXT_STEPS.md).
+
+Official generic FLA0.6.0 wheel/hash/extracted sources verified. Default Triton3.7.1
+autotuner allocates256MiB L2-flush buffer alongside live tensors: violates proposed
+256MiB cap before any GDN compatibility test. Independently confirmed statically.
+CPU32cases/24gradienttensors;130testsPASS/10optimizer-CUDAexcluded.471priorfile
+hashes preserved. No GPU campaign, FLA import, JIT, optimized kernels or push.
+
+Incident retained: first CPU test filter accidentally ran legacy2AdamWsteps
+(0.142310526s CPU job); stopped then reran with proper exclusion. Old checkpoints
+unchanged. Legacy pytest collection queried CUDA availability; no kernels followed.
+
+Next proposal512MiB additional allocated,1GiB free headroom,300s unchanged;
+NOT activated. Needs new prospective contract and independent instrument review
+before one bounded GPU campaign. Do not launch modelGate004/training.
+
+---
+
+Previous status retained verbatim below.
+
 # CUDA diagnostic002 and project direction — 2026-11-19
 
 **COMPLETED: old free-memory readiness failure reproduced in3/3 fresh processes.**

@@ -214,3 +214,17 @@ kernelgatewithnewworkloadjustifiedbudget;oldgate001andthresholdunchanged.
 Owner's suppliedstrategicreport retained asdirection—not automaticallyverified
 claims—in GENESIS_STRATEGIC_DIRECTION_001.md. Core,TrainingFactory,Intelligence
 System;A/Bqualitypercompute,realtext,tools andevaluation afternecessarygates.
+
+
+## FOUNDATION-KERNEL-003 — 2026-11-19: static memory contract blocked
+
+Source765b8e7; officialFLA0.6.0 pinnedwheel/extractedbytes/5Gitfiles verified.
+Cold genericTriton3.7.1 autotuner requires256MiB L2flush tensor plus live inputs;
+proposed256MiB additionalallocatedcontract impossible. Independentagentconfirmed.
+Initial132.5195MiBestimate omittedflush;retained,revised388.5195MiB includes128MiB
+allowance.512MiB proposal only;1GiBfree/300s unchanged. GPU kernels/JIT/FLA import
+NOTTESTED; noGPUcampaign/push.32CPUcases24gradients471protectedhashes pass.
+CPU130PASS10excluded64.19s. Incidentretained:firstfilteromittedoldmicrotest,ran
+2CPUAdamWsteps0.142310526s;interrupted105PASS19excluded61.26s,thenfixedfilter.
+LegacyavailabilitydecoratorsqueriedCUDA;nogpukernels. Frozenoldresultsintact.
+See FOUNDATION_KERNEL_GATE_003.md / FOUNDATION_KERNEL_NEXT_STEPS.md.

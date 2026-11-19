@@ -1,34 +1,28 @@
 # Current state — 2026-11-19
 
-FOUNDATION CUDA DIAGNOSTIC002 COMPLETED. Read
-research/FOUNDATION_CUDA_DIAGNOSTIC_002.md,
-results/foundation_cuda_diagnostic_002/README.md,
-research/CUDA_INTAKE_OBSERVABILITY_PROPOSAL_002.md and version002addition in
-research/FOUNDATION_NEXT_STEPS.md. New owner's strategic intent is recorded in
-research/GENESIS_STRATEGIC_DIRECTION_001.md:Core,TrainingFactory,IntelligenceSystem;
-real useful capability percompute,not maximum architectural modules.
+FOUNDATION-KERNEL-003 STOPPED_AT_STATIC_PREFLIGHT / CONSTRAINT_BLOCKED.
+Read research/FOUNDATION_KERNEL_GATE_003.md,
+research/FOUNDATION_KERNEL_NEXT_STEPS.md and
+results/foundation_kernel_003/design001/{SUMMARY,metadata,verification}.json.
 
-Branch research/foundation-cuda-diagnostic-002 fromclean4cee8e4;no push.
-Prospective source/protocol2f537bb;raw7e98c3f. Parent16.474064291s<120,3/3fresh
-workerscompleted. No model/tensors/FLA/Triton/JIT/training/install/driverchanges
-or gate001retry. Models,checkpoints,frozenprotocols/rawrecordsunchanged435hashes.
+Branch research/foundation-kernel-gate-003 from134e74e; prospective frozen source
+765b8e7; static evidence/incident a88ab17. Independent final review PASS for static
+stop only (not runtime certification),43frozen sourcehashes verified.
+No GPU campaign, optimized FLA import/kernel/JIT or push. The installed
+Triton3.7.1 default autotuner allocates256MiB L2-flush buffer with live inputs.
+Thus proposed256MiB additional allocated cap cannot pass; no observed OOM/SM89
+incompatibility. Proposed512MiB new cap, retain1GiB free and300s, NOT activated.
+Maximum analytical estimate388.51953125MiB includes128MiB unmeasured allowance.
 
-All3 exactCUDAfree5318377472bytes=5072MiB,total6438780928bytes=6140.5MiB,
-allocatorallocated/reserved0/0. NativeDriver/Runtime statuses0/exactsamecounts;
-APIversions13010/13000,torch2.13.0+cu130,RTX4050SM89,driver591.62.
-Externalfree5920MiB beforefirstmem_get_info,5840MiB afterward,5920afterexit.
-Same-stage UUIDmatchedgap768MiB;old5120thresholdmissesby48MiB.
-Context/runtime/WSLaccountingcausepartlyunresolved;not a measured768MiBinitcost.
-WSLprocesslisting misses someactiveownworkers;emptylist isnot isolationproof.
-Initialunpaired848MiBprogressclaim corrected inreport;rawanalysisunchanged.
+Official fla-core0.6.0/einops0.8.2 bytes/SHA/RECORDs verified; five files match
+Git413ad2c655ece57b94bc9ddc51fdbd43cf09d984. CPU32cases/24gradients audited;
+471preexistingtrackedhashes intact. Final CPU130PASS10optimizer/CUDAexcluded64.19s.
+Incident: initial filter ran legacy two CPU AdamWsteps,0.142310526s job; preserved
+INCIDENT_001/result/checkpointhash. No historical checkpoint change. Legacy pytest
+collection queried CUDA availability; no GPU computation. Do not claim no optimizer
+execution at all. All optimized recurrent/chunk/grad/BF16 measurementsNOT_TESTED.
 
-CPU120PASS10deselected39.99s beforefinallogginghardening;finaltargeted11PASS0.57s.
-NoOOM. Oldgate001remainsNO-GO;A69,744,640p/B68,693,584pCPUreferencequalified,
-optimizedGDNandS-GPUperformanceNOTTESTED.
-
-Next recommendation: GO_DESIGN_ONLY for new bounded primitivekernelqualification
-with explicit justifiedmemorycap/headroom,exactbyteintakeandCPUoracle. Do not
-quietlylower5120,rerungate001,train/scale/addseeds automatically. A requiredbaseline,
-B targetcandidate,C-MoEdeferred. AdditionalGPUexecution needs its ownboundedtask.
-After engineering qualification prioritize licensedrealtext,tokenizer,languageA/B
-and evaluation. No new MQARseries or architecturalmoduleexpansion is scheduled.
+Next: accept and prospectively freeze amended memory contract, independently review
+currently unexecuted/guarded harness, then ONE bounded generic FLA campaign.
+No Gate004/model run, training, architecture expansion or automatic retry.
+A remains baseline,B candidate,C deferred; strategic direction unchanged.
