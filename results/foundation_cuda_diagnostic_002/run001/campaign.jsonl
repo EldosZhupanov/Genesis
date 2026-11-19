@@ -1,0 +1,4 @@
+{"exit_code": 0, "monotonic_ns": 1410597698869, "pid": 39277, "source": "campaign", "stage": "trial_complete", "trial": 1, "worker_pid": 39286}
+{"exit_code": 0, "monotonic_ns": 1415345325553, "pid": 39277, "source": "campaign", "stage": "trial_complete", "trial": 2, "worker_pid": 39368}
+{"exit_code": 0, "monotonic_ns": 1420228884682, "pid": 39277, "source": "campaign", "stage": "trial_complete", "trial": 3, "worker_pid": 39482}
+{"monotonic_ns": 1420415208332, "pid": 39277, "source": "campaign", "stage": "completed", "trials": 3}

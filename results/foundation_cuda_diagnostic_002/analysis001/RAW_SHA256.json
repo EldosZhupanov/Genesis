@@ -1,0 +1,17 @@
+{
+  "results/foundation_cuda_diagnostic_002/run001/WATCHDOG.json": "5315c0ef758e31de63be096a0f3d987ae39a0ff063bb8697a2b618ba17dac2b8",
+  "results/foundation_cuda_diagnostic_002/run001/campaign.jsonl": "392fe97f4827677d04661ad67dff412d363bda26ace78ed7b489dc6beb29f178",
+  "results/foundation_cuda_diagnostic_002/run001/launcher.jsonl": "db98acd8f28981196ecf534c68999b219a2d9e5e65924a026a1804e4f61b153b",
+  "results/foundation_cuda_diagnostic_002/run001/metadata.json": "4c6e740a5d7da0c78c970b625436bb611d8ba2a246a6bf7a50ba869a2b790a8d",
+  "results/foundation_cuda_diagnostic_002/run001/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/foundation_cuda_diagnostic_002/run001/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/foundation_cuda_diagnostic_002/run001/trial01/external.jsonl": "5f2c27b6194e5cbea2c3489f7525b406669f4e7a818fa67008f713cd8894536e",
+  "results/foundation_cuda_diagnostic_002/run001/trial01/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/foundation_cuda_diagnostic_002/run001/trial01/worker.jsonl": "47feca67253d7613ceaef97874053ef9ea1aa46d2f05a942359f1ff2cc09e62b",
+  "results/foundation_cuda_diagnostic_002/run001/trial02/external.jsonl": "2512d72971651a716047ef46f5726da2ab16f310aa791398e20299a2532ce2ab",
+  "results/foundation_cuda_diagnostic_002/run001/trial02/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/foundation_cuda_diagnostic_002/run001/trial02/worker.jsonl": "428bf3d548c3533984c3d0d88d61503b41d094e4be7bbad744836ec570ceefc6",
+  "results/foundation_cuda_diagnostic_002/run001/trial03/external.jsonl": "c92b81a93be9192799553003fd360138d77e28c48f241bed0acb72676b4df70b",
+  "results/foundation_cuda_diagnostic_002/run001/trial03/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/foundation_cuda_diagnostic_002/run001/trial03/worker.jsonl": "a685007ac80a8a5d37582000070c12074cc55d3fc48d566a1cc6141a298b448e"
+}

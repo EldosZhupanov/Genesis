@@ -1,0 +1,14 @@
+{
+  "budget_s": 120,
+  "SIGTERM": false,
+  "SIGKILL": false,
+  "owned_group_cleanup": {
+    "signal": "SIGKILL",
+    "monotonic_ns": 1420423939614,
+    "owned_pgid": 39277,
+    "outcome": "GROUP_ALREADY_ABSENT"
+  },
+  "elapsed_s": 16.474064290999877,
+  "exit_code": 0,
+  "status": "COMPLETED"
+}

@@ -1,0 +1,31 @@
+{
+  "experiment_id": "FOUNDATION_CUDA_DIAGNOSTIC_002",
+  "git_commit": "2f537bbd503fb808e4ba60c5ce8705a3ad6969ef",
+  "git_dirty": false,
+  "command": [
+    "tools/foundation_cuda_diagnostic.py",
+    "run",
+    "--output",
+    "results/foundation_cuda_diagnostic_002/run001"
+  ],
+  "budget_s": 120,
+  "processes": 3,
+  "UTC": "2026-11-19T08:27:22Z",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "proc_version": "Linux version 6.6.114.1-microsoft-standard-WSL2 (root@507f3e43091d) (gcc (GCC) 13.2.0, GNU ld (GNU Binutils) 2.41) #1 SMP PREEMPT_DYNAMIC Mon Dec  1 20:46:23 UTC 2025\n",
+  "python": "3.12.13 (main, May 10 2026, 19:30:01) [Clang 22.1.3 ]",
+  "seeds": "N/A deterministic staged diagnostic",
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": null,
+    "CUDA_MODULE_LOADING": null,
+    "PYTORCH_NVML_BASED_CUDA_CHECK": null,
+    "PYTORCH_ALLOC_CONF": null,
+    "PYTORCH_CUDA_ALLOC_CONF": null,
+    "LD_LIBRARY_PATH": null
+  },
+  "source_sha256": {
+    "tools/foundation_cuda_diagnostic.py": "f7a708337e5ab4b99a0a8b98524cfdfc6b27daeb62c14723bd69a19b5a904d6f",
+    "tools/foundation_gate_watch.py": "8eb9eff94293920a560ca8eaee1695474461d7e1c1c9510be527d9698e04d7ea",
+    "experiments/FOUNDATION-CUDA-DIAGNOSTIC-002/PROTOCOL.md": "25c411dc5cced6ee000f6db3d813b91b9974a982707f72f375032f8153c8d165"
+  }
+}

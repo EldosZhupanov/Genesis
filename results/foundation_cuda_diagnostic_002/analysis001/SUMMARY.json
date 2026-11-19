@@ -1,0 +1,185 @@
+{
+  "trials": [
+    {
+      "trial": "trial01",
+      "worker_pid": 39286,
+      "uuid": "462b4d1e-8acd-8721-7759-470ae5e4bc33",
+      "free_bytes": 5318377472,
+      "total_bytes": 6438780928,
+      "free_MiB": 5072.0,
+      "total_MiB": 6140.5,
+      "shortfall_bytes": 50331648,
+      "shortfall_MiB": 48.0,
+      "allocated_bytes": 0,
+      "reserved_bytes": 0,
+      "smi_free_bytes_from_MiB": 6123683840,
+      "smi_minus_cuda_free_bytes": 805306368,
+      "smi_minus_cuda_free_MiB": 768.0,
+      "native": {
+        "driver": {
+          "free_bytes": 5318377472,
+          "memory_status": 0,
+          "path": "/usr/lib/wsl/drivers/nvam.inf_amd64_86020dbcbcfc8efd/libcuda.so.1.1",
+          "total_bytes": 6438780928,
+          "version_api_integer": 13010,
+          "version_status": 0
+        },
+        "runtime": {
+          "free_bytes": 5318377472,
+          "memory_status": 0,
+          "path": "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/nvidia/cu13/lib/libcudart.so.13",
+          "total_bytes": 6438780928,
+          "version_api_integer": 13000,
+          "version_status": 0
+        }
+      },
+      "events": 15,
+      "external_events": 34,
+      "external_gpu_readings": [
+        6123683840,
+        6207569920
+      ],
+      "compute_process_query_outputs": [
+        "",
+        "39286, [Not Found], [N/A]\n"
+      ],
+      "API_call_windows_ms": {
+        "torch_imported": 1386.935967,
+        "torch_setup": 0.181324,
+        "availability_checked": 96.467621,
+        "cuda_initialized": 1.963151,
+        "cuda_memory": 229.331788,
+        "allocator_allocated": 0.239409,
+        "allocator_reserved": 0.149454,
+        "native_api_queries": 2.844054,
+        "device_identity": 0.075163
+      }
+    },
+    {
+      "trial": "trial02",
+      "worker_pid": 39368,
+      "uuid": "462b4d1e-8acd-8721-7759-470ae5e4bc33",
+      "free_bytes": 5318377472,
+      "total_bytes": 6438780928,
+      "free_MiB": 5072.0,
+      "total_MiB": 6140.5,
+      "shortfall_bytes": 50331648,
+      "shortfall_MiB": 48.0,
+      "allocated_bytes": 0,
+      "reserved_bytes": 0,
+      "smi_free_bytes_from_MiB": 6123683840,
+      "smi_minus_cuda_free_bytes": 805306368,
+      "smi_minus_cuda_free_MiB": 768.0,
+      "native": {
+        "driver": {
+          "free_bytes": 5318377472,
+          "memory_status": 0,
+          "path": "/usr/lib/wsl/drivers/nvam.inf_amd64_86020dbcbcfc8efd/libcuda.so.1.1",
+          "total_bytes": 6438780928,
+          "version_api_integer": 13010,
+          "version_status": 0
+        },
+        "runtime": {
+          "free_bytes": 5318377472,
+          "memory_status": 0,
+          "path": "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/nvidia/cu13/lib/libcudart.so.13",
+          "total_bytes": 6438780928,
+          "version_api_integer": 13000,
+          "version_status": 0
+        }
+      },
+      "events": 15,
+      "external_events": 34,
+      "external_gpu_readings": [
+        6123683840,
+        6207569920
+      ],
+      "compute_process_query_outputs": [
+        ""
+      ],
+      "API_call_windows_ms": {
+        "torch_imported": 1131.853951,
+        "torch_setup": 0.187607,
+        "availability_checked": 80.512602,
+        "cuda_initialized": 1.289907,
+        "cuda_memory": 171.816593,
+        "allocator_allocated": 0.205581,
+        "allocator_reserved": 0.151999,
+        "native_api_queries": 2.934025,
+        "device_identity": 0.080423
+      }
+    },
+    {
+      "trial": "trial03",
+      "worker_pid": 39482,
+      "uuid": "462b4d1e-8acd-8721-7759-470ae5e4bc33",
+      "free_bytes": 5318377472,
+      "total_bytes": 6438780928,
+      "free_MiB": 5072.0,
+      "total_MiB": 6140.5,
+      "shortfall_bytes": 50331648,
+      "shortfall_MiB": 48.0,
+      "allocated_bytes": 0,
+      "reserved_bytes": 0,
+      "smi_free_bytes_from_MiB": 6123683840,
+      "smi_minus_cuda_free_bytes": 805306368,
+      "smi_minus_cuda_free_MiB": 768.0,
+      "native": {
+        "driver": {
+          "free_bytes": 5318377472,
+          "memory_status": 0,
+          "path": "/usr/lib/wsl/drivers/nvam.inf_amd64_86020dbcbcfc8efd/libcuda.so.1.1",
+          "total_bytes": 6438780928,
+          "version_api_integer": 13010,
+          "version_status": 0
+        },
+        "runtime": {
+          "free_bytes": 5318377472,
+          "memory_status": 0,
+          "path": "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/nvidia/cu13/lib/libcudart.so.13",
+          "total_bytes": 6438780928,
+          "version_api_integer": 13000,
+          "version_status": 0
+        }
+      },
+      "events": 15,
+      "external_events": 34,
+      "external_gpu_readings": [
+        6123683840,
+        6207569920
+      ],
+      "compute_process_query_outputs": [
+        ""
+      ],
+      "API_call_windows_ms": {
+        "torch_imported": 1271.707318,
+        "torch_setup": 0.260525,
+        "availability_checked": 79.781347,
+        "cuda_initialized": 1.404369,
+        "cuda_memory": 175.077863,
+        "allocator_allocated": 0.178188,
+        "allocator_reserved": 0.223645,
+        "native_api_queries": 2.211663,
+        "device_identity": 0.062639
+      }
+    }
+  ],
+  "threshold_bytes": 5368709120,
+  "below_threshold_trials": 3,
+  "campaign_watchdog": {
+    "budget_s": 120,
+    "SIGTERM": false,
+    "SIGKILL": false,
+    "owned_group_cleanup": {
+      "signal": "SIGKILL",
+      "monotonic_ns": 1420423939614,
+      "owned_pgid": 39277,
+      "outcome": "GROUP_ALREADY_ABSENT"
+    },
+    "elapsed_s": 16.474064290999877,
+    "exit_code": 0,
+    "status": "COMPLETED"
+  },
+  "pairing": "CUDA UUID matched to NVIDIA UUID;external values roundedMiB,not simultaneous",
+  "scope": "Initialization/API diagnostic only;no tensor allocations,kernel qualification or model fit tests"
+}
