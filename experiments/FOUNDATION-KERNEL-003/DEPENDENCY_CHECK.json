@@ -1,0 +1,30 @@
+{
+  "packages": [
+    {
+      "package": "fla-core",
+      "sha256": "b0708b70e0b119cd58a0a5146ea56cb175cef6ed969d8ac60267e3e077ce3ebd",
+      "records": 405
+    },
+    {
+      "package": "einops",
+      "sha256": "54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193",
+      "records": 31
+    }
+  ],
+  "original_intake_sha256": "32c271629bd1b8e5995c77521fb386d2cd2c87bea6c367c1c5c564a1ef463e8c",
+  "installed_versions": {
+    "torch": "2.13.0",
+    "triton": "3.7.1",
+    "numpy": "2.5.4"
+  },
+  "official_git_revision": "413ad2c655ece57b94bc9ddc51fdbd43cf09d984",
+  "upstream_focused_byte_matches": {
+    "fla/ops/gated_delta_rule/chunk.py": "d5334e3c70ad775b349fd0abd8f01703dfc82373521ac927b3bbd5ec76d961a6",
+    "fla/ops/gated_delta_rule/fused_recurrent.py": "3d2656ecb10178edfe9281a9f9d6ed9f625d0e828f259a990931fe3bbebbd166",
+    "fla/ops/gated_delta_rule/chunk_fwd.py": "09ab23a57ee31dcda63785ad7e5bd0ff803efebab93ff69c0d05b103b5ae24f6",
+    "fla/ops/common/chunk_delta_h.py": "ac9d7c0b841e8bab354ac1e6336b289460709fa5cfa3d466e0d87577b3e5d651",
+    "fla/backends.py": "05b20ee02d6b242f98db4fdd281f8861fc8f973a45d05ed07911a48774a84971"
+  },
+  "prior_review": "../FOUNDATION-ENGINEERING-001/DEPENDENCY_REVIEW.json",
+  "prior_record_counts_note": "Earlier reviewer summary404/30 hash-bearing records; current verifier counts405/31 including unhashed RECORD itself."
+}

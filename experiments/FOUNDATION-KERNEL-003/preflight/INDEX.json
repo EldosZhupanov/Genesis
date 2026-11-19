@@ -1,0 +1,437 @@
+{
+  "cases": [
+    {
+      "T": 16,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T16_unit_zero",
+      "regime": "unit",
+      "sha256": "bfe228e2687925e8ef15289edd229d5d0069cc03dbd3d694bfd2d60c3979db3f",
+      "state": "zero"
+    },
+    {
+      "T": 16,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T16_unit_nonzero",
+      "regime": "unit",
+      "sha256": "6208a77c08e871c7bd3fd184d47526f9014727b9f9ffeb8c3c50b47af74196d7",
+      "state": "nonzero"
+    },
+    {
+      "T": 16,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T16_negative_zero",
+      "regime": "negative",
+      "sha256": "8c593336af4506f43217d48f63312352b2fd10b329bbec0d1277eab4cb7366b9",
+      "state": "zero"
+    },
+    {
+      "T": 16,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T16_negative_nonzero",
+      "regime": "negative",
+      "sha256": "54473a078f94bbd147eb6ffeaba56bfee90cfa6664c5e404968899e62fada8b2",
+      "state": "nonzero"
+    },
+    {
+      "T": 64,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T64_unit_zero",
+      "regime": "unit",
+      "sha256": "3562bfc4c5cb8c48f1c08979ea20bf352eae20fb5779ab1ed24415ea4d699eab",
+      "state": "zero"
+    },
+    {
+      "T": 64,
+      "dtype": "fp32",
+      "gradient": true,
+      "id": "fp32_T64_unit_nonzero",
+      "regime": "unit",
+      "sha256": "992a85f3db619371dae354ead8e0679aca4405785b8b86c8d34ddf571ba46f09",
+      "state": "nonzero"
+    },
+    {
+      "T": 64,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T64_negative_zero",
+      "regime": "negative",
+      "sha256": "c8edabb00eba4783e8672dad42ebcb50dda318b668da0e822f788946d6eb97b2",
+      "state": "zero"
+    },
+    {
+      "T": 64,
+      "dtype": "fp32",
+      "gradient": true,
+      "id": "fp32_T64_negative_nonzero",
+      "regime": "negative",
+      "sha256": "c9b18b98093a8d78083370de7958a26837ef4d463797796fb94181eeae3459a3",
+      "state": "nonzero"
+    },
+    {
+      "T": 128,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T128_unit_zero",
+      "regime": "unit",
+      "sha256": "514c25b72dd462cfb1f68e0287a79246939e4a915b08cdf11a17dc43b4be93ab",
+      "state": "zero"
+    },
+    {
+      "T": 128,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T128_unit_nonzero",
+      "regime": "unit",
+      "sha256": "dc987970af3f51e6cbab1985b92627f30a9dc5a186e3d380eec8f2aaa2ffe469",
+      "state": "nonzero"
+    },
+    {
+      "T": 128,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T128_negative_zero",
+      "regime": "negative",
+      "sha256": "b1037952592704683869c7a97c81e82f8059dbb3d58b8722b3fb9416c60f6f2b",
+      "state": "zero"
+    },
+    {
+      "T": 128,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T128_negative_nonzero",
+      "regime": "negative",
+      "sha256": "22f5229d3d1fbe92c85f0c898d93048cfcb468176da120dc4031aaf4c918d2c2",
+      "state": "nonzero"
+    },
+    {
+      "T": 256,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T256_unit_zero",
+      "regime": "unit",
+      "sha256": "29369272704822f9f3c92c82342daacbe6ad99df4da3be5a7c6db3e3e6a0ee97",
+      "state": "zero"
+    },
+    {
+      "T": 256,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T256_unit_nonzero",
+      "regime": "unit",
+      "sha256": "36e9f99061d5739258180a5441a63277d4e9bc12cc41fe0b0b665a9f43523865",
+      "state": "nonzero"
+    },
+    {
+      "T": 256,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T256_negative_zero",
+      "regime": "negative",
+      "sha256": "feeb55c27ffb152bb90617bda1f601692b40fd15153bfd83b40a2bf744965952",
+      "state": "zero"
+    },
+    {
+      "T": 256,
+      "dtype": "fp32",
+      "gradient": false,
+      "id": "fp32_T256_negative_nonzero",
+      "regime": "negative",
+      "sha256": "49514738bf8bf9114d5b245084d8c29473cb3d72acc84a3ecf66949be8f947cb",
+      "state": "nonzero"
+    },
+    {
+      "T": 16,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T16_unit_zero",
+      "regime": "unit",
+      "sha256": "9ddf76bb7655f2a088d5057ce943f30f66087f8dab81cb75f6ba0d6fd34c9ba6",
+      "state": "zero"
+    },
+    {
+      "T": 16,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T16_unit_nonzero",
+      "regime": "unit",
+      "sha256": "4be8ba3f65c820e655bde0c80be2b469cdb786eb37e5b345709b4f3536c630f6",
+      "state": "nonzero"
+    },
+    {
+      "T": 16,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T16_negative_zero",
+      "regime": "negative",
+      "sha256": "276d44e3a31a0a0daf13d9334658fa08b205bc9271653ad7ad776da0a374373d",
+      "state": "zero"
+    },
+    {
+      "T": 16,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T16_negative_nonzero",
+      "regime": "negative",
+      "sha256": "1276f6a1b0d0e59ff252e9df01c3a790bdcfe5cc952a4296a7854d06820c8fd2",
+      "state": "nonzero"
+    },
+    {
+      "T": 64,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T64_unit_zero",
+      "regime": "unit",
+      "sha256": "58f011a60a1f6ae3babbc49b85ebad5aa37ca4a997ca89fb56de553e5e480d14",
+      "state": "zero"
+    },
+    {
+      "T": 64,
+      "dtype": "bf16",
+      "gradient": true,
+      "id": "bf16_T64_unit_nonzero",
+      "regime": "unit",
+      "sha256": "42e288c7c4e628dd86ac006618c0a1e0c4b92ee39bca5578f5d99b3b712b27a5",
+      "state": "nonzero"
+    },
+    {
+      "T": 64,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T64_negative_zero",
+      "regime": "negative",
+      "sha256": "9b338ebf1b8f19722648c5f321e1c851529bb2238ba10368dd7314fcf6b191b0",
+      "state": "zero"
+    },
+    {
+      "T": 64,
+      "dtype": "bf16",
+      "gradient": true,
+      "id": "bf16_T64_negative_nonzero",
+      "regime": "negative",
+      "sha256": "7a1cbf3f5b0a31850f0d4aa9d32b333aea4328b67d4db58c8eebc83ac7dc402f",
+      "state": "nonzero"
+    },
+    {
+      "T": 128,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T128_unit_zero",
+      "regime": "unit",
+      "sha256": "22f2a17c0bcae23836e0ac754467cdb968a505bdbad6a5b1a22f75a5c3a391a7",
+      "state": "zero"
+    },
+    {
+      "T": 128,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T128_unit_nonzero",
+      "regime": "unit",
+      "sha256": "19d02baf3716b3d750abfecae83030f8df67fcd12c696b9392399a9061783e62",
+      "state": "nonzero"
+    },
+    {
+      "T": 128,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T128_negative_zero",
+      "regime": "negative",
+      "sha256": "6389d0b54b8f0643ea66b96cadfd07b7c639ef438a980a070ccd7b1f1163f504",
+      "state": "zero"
+    },
+    {
+      "T": 128,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T128_negative_nonzero",
+      "regime": "negative",
+      "sha256": "f6303766effd6de07cc7d8e9dc0581c3ca58f7721a321a82faa1b3bc02c95428",
+      "state": "nonzero"
+    },
+    {
+      "T": 256,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T256_unit_zero",
+      "regime": "unit",
+      "sha256": "db943b393222eca8231e51e44b5e6b57d03c7a19e86426cfbf694983f588aa25",
+      "state": "zero"
+    },
+    {
+      "T": 256,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T256_unit_nonzero",
+      "regime": "unit",
+      "sha256": "c00a347817b7f95718b66ca19d490e917087b6e0de7b23118070e5655770e6db",
+      "state": "nonzero"
+    },
+    {
+      "T": 256,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T256_negative_zero",
+      "regime": "negative",
+      "sha256": "4c288c3fd81de3386f2da96b1bc83d88f053f0996c167c91961734814c9f50c8",
+      "state": "zero"
+    },
+    {
+      "T": 256,
+      "dtype": "bf16",
+      "gradient": false,
+      "id": "bf16_T256_negative_nonzero",
+      "regime": "negative",
+      "sha256": "b8b5b49ccd4969b767b1912aff549219b60fa412965422e052bd31a6066ebcd9",
+      "state": "nonzero"
+    }
+  ],
+  "cpu_threads": 2,
+  "oracle": "existing scan and independent triangular_chunk; FP64",
+  "status": "CPU_PREFLIGHT_PASS",
+  "torch": "2.13.0+cu130",
+  "initial_estimate_omitted_triton_autotune_l2_flush": [
+    {
+      "T": 16,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 134578432,
+      "modelled_workspace_adjoint_bytes": 327680,
+      "payload_bytes": 33024,
+      "qkv_itemsize": 4
+    },
+    {
+      "T": 16,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 134570240,
+      "modelled_workspace_adjoint_bytes": 327680,
+      "payload_bytes": 24832,
+      "qkv_itemsize": 2
+    },
+    {
+      "T": 64,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 135414784,
+      "modelled_workspace_adjoint_bytes": 1114112,
+      "payload_bytes": 82944,
+      "qkv_itemsize": 4
+    },
+    {
+      "T": 64,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 135382016,
+      "modelled_workspace_adjoint_bytes": 1114112,
+      "payload_bytes": 50176,
+      "qkv_itemsize": 2
+    },
+    {
+      "T": 128,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 136595456,
+      "modelled_workspace_adjoint_bytes": 2228224,
+      "payload_bytes": 149504,
+      "qkv_itemsize": 4
+    },
+    {
+      "T": 128,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 136529920,
+      "modelled_workspace_adjoint_bytes": 2228224,
+      "payload_bytes": 83968,
+      "qkv_itemsize": 2
+    },
+    {
+      "T": 256,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 138956800,
+      "modelled_workspace_adjoint_bytes": 4456448,
+      "payload_bytes": 282624,
+      "qkv_itemsize": 4
+    },
+    {
+      "T": 256,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 138825728,
+      "modelled_workspace_adjoint_bytes": 4456448,
+      "payload_bytes": 151552,
+      "qkv_itemsize": 2
+    }
+  ],
+  "memory_estimates": [
+    {
+      "T": 16,
+      "qkv_itemsize": 4,
+      "payload_bytes": 33024,
+      "modelled_workspace_adjoint_bytes": 327680,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403013888
+    },
+    {
+      "T": 16,
+      "qkv_itemsize": 2,
+      "payload_bytes": 24832,
+      "modelled_workspace_adjoint_bytes": 327680,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403005696
+    },
+    {
+      "T": 64,
+      "qkv_itemsize": 4,
+      "payload_bytes": 82944,
+      "modelled_workspace_adjoint_bytes": 1114112,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403850240
+    },
+    {
+      "T": 64,
+      "qkv_itemsize": 2,
+      "payload_bytes": 50176,
+      "modelled_workspace_adjoint_bytes": 1114112,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403817472
+    },
+    {
+      "T": 128,
+      "qkv_itemsize": 4,
+      "payload_bytes": 149504,
+      "modelled_workspace_adjoint_bytes": 2228224,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 405030912
+    },
+    {
+      "T": 128,
+      "qkv_itemsize": 2,
+      "payload_bytes": 83968,
+      "modelled_workspace_adjoint_bytes": 2228224,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 404965376
+    },
+    {
+      "T": 256,
+      "qkv_itemsize": 4,
+      "payload_bytes": 282624,
+      "modelled_workspace_adjoint_bytes": 4456448,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 407392256
+    },
+    {
+      "T": 256,
+      "qkv_itemsize": 2,
+      "payload_bytes": 151552,
+      "modelled_workspace_adjoint_bytes": 4456448,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 407261184
+    }
+  ],
+  "memory_design_status": "FAIL_STATIC_BEFORE_GPU"
+}

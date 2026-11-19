@@ -1,0 +1,18 @@
+{
+  "reviewer": "/root/cuda002_reviewer",
+  "mode": "independent read-only CPU/text; no FLA/Triton imports or GPU/native/SMI execution",
+  "verdict": "BLOCKED_STATIC_MEMORY",
+  "confirmed": [
+    "official FLA cold autotune reaches standard Triton benchmark",
+    "NVIDIA driver get_empty_cache_for_benchmark allocates256MiB torch CUDA buffer",
+    "nonzero live inputs plus buffer exceed256MiB additional allocated contract",
+    "existing CPU scan/triangular objective and gradient witnesses matched; zero-gradient counterexamples rejected"
+  ],
+  "corrections_before_freeze": [
+    "GPU entrypoints refuse known-invalid memory design before imports/APIs",
+    "token final state comparison added",
+    "final memory observation/timeout cannot preserve GO",
+    "parent reconciliation rejects GO after watchdog, child failure, or external observation failure"
+  ],
+  "scope_limit": "Does not certify GPU execution, full runtime tool or512MiB actual safety."
+}
