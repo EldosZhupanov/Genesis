@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "algorithm": "sha256",
+  "created_utc": "2026-11-19T08:36:35.698555+00:00",
+  "commit": "737948e06f40eb3535a8527a6872613e8303a685",
+  "branch": "research/foundation-cuda-diagnostic-002",
+  "files": [
+    {
+      "path": "GENESIS_STATUS.md",
+      "bytes": 19350,
+      "sha256": "76998c6be1e69f8cf6ae34e67c302e212a468f04659e36f45c13c256a23b2619"
+    },
+    {
+      "path": "NOW.md",
+      "bytes": 2090,
+      "sha256": "4f3338c87289658fe9a2a5b183d6f4f2368bcac8f8a836b0b9ea49da9128d1f7"
+    },
+    {
+      "path": "experiments/FOUNDATION-CUDA-DIAGNOSTIC-002/LOCAL_SOURCE_REVIEW.json",
+      "bytes": 809,
+      "sha256": "0e5e943ead583c76c4eff3eed5c82838ac486e7a8d74da052bbf25edebcef951"
+    },
+    {
+      "path": "experiments/FOUNDATION-CUDA-DIAGNOSTIC-002/PREFLIGHT.json",
+      "bytes": 1228,
+      "sha256": "c2097954f4040141e8767b6f94fd609c49c015e9b18bb619db0539ed2862d7bf"
+    },
+    {
+      "path": "experiments/FOUNDATION-CUDA-DIAGNOSTIC-002/PRE_RUN_REVIEW.json",
+      "bytes": 963,
+      "sha256": "6c47180b92f52db7089c01f98c3759dc0bd5749e1c8357c5df3fa8184e4497e5"
+    },
+    {
+      "path": "experiments/FOUNDATION-CUDA-DIAGNOSTIC-002/PROTECTED.json",
+      "bytes": 51403,
+      "sha256": "c98476b787f392b455d247ba3a3ba496a52412b193b16ee8cfc46e413b19a4a2"
+    },
+    {
+      "path": "experiments/FOUNDATION-CUDA-DIAGNOSTIC-002/PROTOCOL.md",
+      "bytes": 7161,
+      "sha256": "25c411dc5cced6ee000f6db3d813b91b9974a982707f72f375032f8153c8d165"
+    },
+    {
+      "path": "research/CUDA_INTAKE_OBSERVABILITY_PROPOSAL_002.md",
+      "bytes": 2751,
+      "sha256": "6a48e8011b98651d371ad65e34c69a4ed2197472a4360f69fe3c213ed2908020"
+    },
+    {
+      "path": "research/FOUNDATION_CUDA_DIAGNOSTIC_002.md",
+      "bytes": 10576,
+      "sha256": "7d871bf42e1c2582e41bdcd1a0a27b912e878d970eeefe7af55e0211b9cd0dcf"
+    },
+    {
+      "path": "research/FOUNDATION_NEXT_STEPS.md",
+      "bytes": 4144,
+      "sha256": "32c96efed0b970759f9b6c4e0c201baecc3c2f6a397620d055e68e9746f6dae1"
+    },
+    {
+      "path": "research/GENESIS_STRATEGIC_DIRECTION_001.md",
+      "bytes": 3739,
+      "sha256": "4b27e3f60ceeabf85140441a97fbb9ea5edbe53af83c345217f334255b3103fe"
+    },
+    {
+      "path": "research/research_log.md",
+      "bytes": 19058,
+      "sha256": "09b5f177ba05e1c3546b15a3bedf70b107b87966dec15814bd9635f0bf6fb519"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/FINAL_REVIEW.json",
+      "bytes": 2487,
+      "sha256": "30b3bf9fa3a82587771a14671aece2fbf46c62bdbbc056f33c79438ce9755703"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/NEXT_STEPS_APPEND.json",
+      "bytes": 288,
+      "sha256": "614b01eb0ae1d07c504a1a756e9c588792484521fbabfe6d3db223bf24acfcb9"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/README.md",
+      "bytes": 2823,
+      "sha256": "c33d34d97d1dd8618ee2db1c26b459bc19518b1f2ce283de97d8c34741588f8c"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/VERIFICATION.json",
+      "bytes": 558,
+      "sha256": "629cd6b21031aec2c39b955dcac9402ed01654a57d3a071d3cab1a2ef2eda3b2"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/analysis001/ANALYSIS.json",
+      "bytes": 28263,
+      "sha256": "aeb9020f28f930f3e66970f5979686cfeda339fa029953e8a639d327f17ba029"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/analysis001/MEMORY_BY_STAGE.csv",
+      "bytes": 8234,
+      "sha256": "dc80e376d517d64c407999562b42dd20cdbf9f1e1c4eb1b040e9c16f9d79175c"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/analysis001/PRESERVATION.json",
+      "bytes": 61,
+      "sha256": "a2d5c144f647edc58ede34f64b5ba920c4d1896e610264e11d7c98b9c184e1a1"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/analysis001/RAW_SHA256.json",
+      "bytes": 2057,
+      "sha256": "9f3ebaccacca4d994436f9666639bfab5aaaab7249a2923ec8126ff8ae8bc035"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/analysis001/SUMMARY.json",
+      "bytes": 5770,
+      "sha256": "55f771259da8e72d9633d319db2fe8cd6f51470f6d50d1ea38ab4ed6040c9409"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/WATCHDOG.json",
+      "bytes": 295,
+      "sha256": "5315c0ef758e31de63be096a0f3d987ae39a0ff063bb8697a2b618ba17dac2b8"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/campaign.jsonl",
+      "bytes": 535,
+      "sha256": "392fe97f4827677d04661ad67dff412d363bda26ace78ed7b489dc6beb29f178"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/launcher.jsonl",
+      "bytes": 247,
+      "sha256": "db98acd8f28981196ecf534c68999b219a2d9e5e65924a026a1804e4f61b153b"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/metadata.json",
+      "bytes": 1341,
+      "sha256": "4c6e740a5d7da0c78c970b625436bb611d8ba2a246a6bf7a50ba869a2b790a8d"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/trial01/external.jsonl",
+      "bytes": 18883,
+      "sha256": "5f2c27b6194e5cbea2c3489f7525b406669f4e7a818fa67008f713cd8894536e"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/trial01/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/trial01/worker.jsonl",
+      "bytes": 3484,
+      "sha256": "47feca67253d7613ceaef97874053ef9ea1aa46d2f05a942359f1ff2cc09e62b"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/trial02/external.jsonl",
+      "bytes": 18694,
+      "sha256": "2512d72971651a716047ef46f5726da2ab16f310aa791398e20299a2532ce2ab"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/trial02/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/trial02/worker.jsonl",
+      "bytes": 3484,
+      "sha256": "428bf3d548c3533984c3d0d88d61503b41d094e4be7bbad744836ec570ceefc6"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/trial03/external.jsonl",
+      "bytes": 18694,
+      "sha256": "c92b81a93be9192799553003fd360138d77e28c48f241bed0acb72676b4df70b"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/trial03/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/foundation_cuda_diagnostic_002/run001/trial03/worker.jsonl",
+      "bytes": 3484,
+      "sha256": "a685007ac80a8a5d37582000070c12074cc55d3fc48d566a1cc6141a298b448e"
+    },
+    {
+      "path": "tests/test_foundation_cuda_diagnostic.py",
+      "bytes": 5959,
+      "sha256": "b47a47df1de137df1c17a0fe881606c61e2ee11fddf93c28565167a1d4d7f8c3"
+    },
+    {
+      "path": "tools/foundation_cuda_diagnostic.py",
+      "bytes": 19030,
+      "sha256": "f7a708337e5ab4b99a0a8b98524cfdfc6b27daeb62c14723bd69a19b5a904d6f"
+    }
+  ]
+}
