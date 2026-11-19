@@ -1,0 +1,66 @@
+{
+  "status": "COMPLETE",
+  "config": {
+    "lr": 0.001,
+    "steps": 2,
+    "supervision": 1
+  },
+  "completed_steps": 2,
+  "parameters": 1101888,
+  "train_seconds_excluding_validation": 0.08645487600006163,
+  "train_memory_segments": [
+    {
+      "allocated": null,
+      "reserved": null,
+      "peak_allocated": null,
+      "peak_reserved": null
+    }
+  ],
+  "tokens": 64,
+  "supervised_queries": 2,
+  "checkpoint_sha256": "3f1932f0dfcafac577bda6f41fbbbbb663f19e0edb77834c19988929c358a8f4",
+  "metrics": {
+    "groups": {
+      "all": {
+        "correct": 1,
+        "total": 1,
+        "constant_correct": 1,
+        "key_only_correct": 1,
+        "random_expected_correct": 0.25,
+        "sequence_correct": 1,
+        "sequences": 1,
+        "accuracy": 1.0,
+        "dictionary_correct": 1
+      },
+      "tiny": {
+        "correct": 1,
+        "total": 1,
+        "constant_correct": 1,
+        "key_only_correct": 1,
+        "random_expected_correct": 0.25,
+        "sequence_correct": 1,
+        "sequences": 1,
+        "accuracy": 1.0,
+        "dictionary_correct": 1
+      }
+    },
+    "constant_value": 131,
+    "query_pairs": {
+      "total": 0,
+      "both_correct": 0,
+      "prediction_changed": 0
+    },
+    "pair_rows": []
+  },
+  "evaluation": {
+    "seconds": 0.008496840000134398,
+    "memory": {
+      "allocated": null,
+      "reserved": null,
+      "peak_allocated": null,
+      "peak_reserved": null
+    }
+  },
+  "tiny_gate_passed": true,
+  "wall_seconds": 0.14231052600007388
+}

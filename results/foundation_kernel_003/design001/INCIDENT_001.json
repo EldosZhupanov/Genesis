@@ -1,0 +1,17 @@
+{
+  "status": "RETAINED_SCOPE_VIOLATION",
+  "cause": "Initial -k filter omitted legacy test_train_save_predict_micro_contract",
+  "instruction": "No neural training or optimizer loop",
+  "action": "Interrupted initial suite; repeated with all5CPUoptimizer+5CUDAcases excluded",
+  "cpu_steps": 2,
+  "tokens": 64,
+  "supervised_queries": 2,
+  "train_seconds": 0.08645487600006163,
+  "job_wall_seconds": 0.14231052600007388,
+  "temporary_checkpoint_sha256": "3f1932f0dfcafac577bda6f41fbbbbb663f19e0edb77834c19988929c358a8f4",
+  "original_temporary_result": "/tmp/pytest-of-eldos/pytest-9/test_train_save_predict_micro_current/job/result.json",
+  "legacy_result_sha256": "c1f80f0c7f976983eb5edb9729632deec2584120b6c042ccbd01e3a9980b6683",
+  "historical_checkpoints_modified": false,
+  "gpu_kernels_executed": false,
+  "collection_note": "Old pytest skip decorators call CUDA availability during collection; not kernel execution."
+}

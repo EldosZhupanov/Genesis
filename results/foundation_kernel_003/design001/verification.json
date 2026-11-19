@@ -1,0 +1,28 @@
+{
+  "initial_interrupted_suite": {
+    "command": ".venv/bin/python -m pytest -q -k 'not small_batch_can_be_fitted and not cuda'",
+    "passed": 105,
+    "deselected": 19,
+    "elapsed_s": 61.26,
+    "exit_code": 2,
+    "reason": "Stopped to exclude legacy2stepCPUoptimizerunit; see INCIDENT_001.json"
+  },
+  "final_cpu_suite": {
+    "command": ".venv/bin/python -m pytest -q -k 'not small_batch_can_be_fitted and not train_save_predict_micro_contract and not cuda_smoke and not cuda_query_loss_backward_smoke'",
+    "passed": 130,
+    "deselected": 10,
+    "elapsed_s": 64.19,
+    "exit_code": 0
+  },
+  "audit": {
+    "audit": "PASS",
+    "research_status": "BLOCKED_STATIC_MEMORY",
+    "protected_files": 471,
+    "cpu_cases": 32,
+    "gradient_tensors": 24,
+    "gpu_cases": 0,
+    "fla_imported": false,
+    "triton_imported": false,
+    "cuda_initialized": false
+  }
+}

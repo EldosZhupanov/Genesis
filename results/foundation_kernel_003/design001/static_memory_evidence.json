@@ -1,0 +1,41 @@
+{
+  "backends/nvidia/driver.py": {
+    "sha256": "992ba21e12ee170a904f3a1caca24a78ce3dd66b661087faea5973b995480f63",
+    "excerpts": [
+      {
+        "line": 366,
+        "text": "        return ty_to_cpp(ty)\n\n    def get_benchmarker(self):\n        from triton.testing import do_bench\n        return do_bench\n\n    def get_empty_cache_for_benchmark(self):\n        import torch"
+      },
+      {
+        "line": 370,
+        "text": "        return do_bench\n\n    def get_empty_cache_for_benchmark(self):\n        import torch\n\n        # We maintain a buffer of 256 MB that we clear\n        # before each kernel call to make sure that the L2 cache\n        # doesn't contain any input data before the run"
+      },
+      {
+        "line": 376,
+        "text": "        # before each kernel call to make sure that the L2 cache\n        # doesn't contain any input data before the run\n        cache_size = 256 * 1024 * 1024\n        return torch.empty(int(cache_size // 4), dtype=torch.int, device='cuda')\n\n    def clear_cache(self, cache):\n        cache.zero_()"
+      },
+      {
+        "line": 377,
+        "text": "        # doesn't contain any input data before the run\n        cache_size = 256 * 1024 * 1024\n        return torch.empty(int(cache_size // 4), dtype=torch.int, device='cuda')\n\n    def clear_cache(self, cache):\n        cache.zero_()"
+      }
+    ]
+  },
+  "testing.py": {
+    "sha256": "15e46e471ac9ecd221e9837e07eb626e88f0047c079612be44c28168a5427002",
+    "excerpts": [
+      {
+        "line": 152,
+        "text": "    di.synchronize()\n\n    cache = runtime.driver.active.get_empty_cache_for_benchmark()\n\n    # Estimate the runtime of the function\n    start_event = di.Event(enable_timing=True)\n    end_event = di.Event(enable_timing=True)\n    start_event.record()"
+      }
+    ]
+  },
+  "runtime/autotuner.py": {
+    "sha256": "40f5e142806219942585a16742e9f3721d5bfef88145b571cf389f9aec6460bb",
+    "excerpts": [
+      {
+        "line": 125,
+        "text": "    def do_bench(self):\n        if self._do_bench is None:\n            return driver.active.get_benchmarker()\n        return self._do_bench\n\n    def _bench(self, *args, config, **meta):\n        from ..compiler.errors import CompileTimeAssertionFailure\n"
+      }
+    ]
+  }
+}

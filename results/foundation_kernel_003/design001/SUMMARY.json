@@ -1,0 +1,22 @@
+{
+  "CUDA_EXECUTION": "FAIL",
+  "cuda_execution_observed": "NOT_TESTED",
+  "CUDA_EXECUTION_reason": "Qualification blocked before execution; no runtime CUDA failure observed",
+  "FLA_IMPORT": "NOT_TESTED",
+  "RECURRENT_KERNEL": "NOT_TESTED",
+  "CHUNK_KERNEL": "NOT_TESTED",
+  "GRADIENTS": "NOT_TESTED",
+  "BF16": "NOT_TESTED",
+  "MEMORY_BUDGET": "FAIL",
+  "memory_failure_kind": "STATIC_CONTRACT_INCOMPATIBLE_NOT_OBSERVED_OOM",
+  "OVERALL_KERNEL_GATE": "NO-GO",
+  "reason": "Default Triton cold autotuner allocates256MiB while nonzero tensors remain live",
+  "gpu_campaign_launched": false,
+  "actual_cuda_free_total_bytes": null,
+  "actual_gpu_timings": null,
+  "jit_compilation_s": null,
+  "actual_peak_allocated_reserved_bytes": null,
+  "proposed_additional_allocated_bytes": 536870912,
+  "current_additional_allocated_cap_bytes": 268435456,
+  "new_contract_activated": false
+}
