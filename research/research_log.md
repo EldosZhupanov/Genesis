@@ -228,3 +228,17 @@ CPU130PASS10excluded64.19s. Incidentretained:firstfilteromittedoldmicrotest,ran
 2CPUAdamWsteps0.142310526s;interrupted105PASS19excluded61.26s,thenfixedfilter.
 LegacyavailabilitydecoratorsqueriedCUDA;nogpukernels. Frozenoldresultsintact.
 See FOUNDATION_KERNEL_GATE_003.md / FOUNDATION_KERNEL_NEXT_STEPS.md.
+
+
+## FOUNDATION-KERNEL-003 A001 — 2026-11-19: PARTIAL at external observation
+
+Owneraccepted512MiB/1GiBfree/300s,onecampaign,nooptimizer/retries. Prospective
+source/config/reviewd0fabef,44CPUtestsPASS7.40s,independent17PASS2.52s.
+CPUfullworkermockcaughtwitness_pathlogcollisionbeforeGPU;fixedandreviewed.
+MandatoryfirstSMIqueryhit1stimeout(actualcall1.609547184s),parent2.165812110s;
+workerneverspawned. PlannedcleanupqueriesreturnedRTX4050 driver591.62/free5920MiB/
+51C. ThoseNVIDIAvaluesdonotreplaceCUDAbytes;allGPUoperator/memory/timingsNOT_TESTED.
+Oneclaimretained;noautomaticretry,nofurtherGPUprobes/nooptimizer/training/push.
+524oldhashesintact;independent49source+10reviewhashes andchronologyPASS.
+See FOUNDATION_KERNEL_GATE_003_A001.md andnextA002proposal3squerieswithsame
+resourcecontract,CPUparentmocks,freshreviewandnewexplicitcampaignauthorization.

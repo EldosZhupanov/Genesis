@@ -1,3 +1,28 @@
+# FOUNDATION KERNEL003 A001 — 2026-11-19
+
+**PARTIAL: initial external query timeout; GPU worker never launched.**
+
+[Report](research/FOUNDATION_KERNEL_GATE_003_A001.md),
+[raw record](results/foundation_kernel_003/A001/run001/README.md),
+[next proposal](research/FOUNDATION_KERNEL_NEXT_STEPS_A001.md).
+
+A001512MiB/1GiBfree/300s approved prospectively, frozen source d0fabef after
+44CPUtestsPASS and independentPASS_PRE_RUN. Oneattempt ended2.165812110s: initial
+SMI1s timeout (observed wholecall1.609547184s) beforeworkercreation. Plannedfinal
+external observations succeeded:RTX4050 driver591.62,free5920MiB,51C.
+CUDA bytes/allocator/SDPA/FLA/JIT/kernels/gradients/BF16/timingsNOT_TESTED.
+No training/optimizer/retry/push inthis task.524historicalhashes intact.
+CPU audit verified49frozen sources+10reviewhashes+524protectedfiles;2audit testsPASS.
+
+The observedfailure is a mandatoryobservabilitydeadline,notCUDA/GDNfailure.
+A001 claim remainsconsumed; do notuseleftoverbudget. ProposednewA0023squery
+allowance withsame512/1024/300 needsnewfreeze/review/explicitcampaignauthorization.
+No modelGate004 authorized or launched.
+
+---
+
+Previous status retained verbatim below.
+
 # FOUNDATION KERNEL003 — 2026-11-19
 
 **CONSTRAINT_BLOCKED / NO-GO for256MiB contract; optimized GPU NOT_TESTED.**
