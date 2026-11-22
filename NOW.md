@@ -1,24 +1,23 @@
 # Current state — 2026-11-22
 
-FOUNDATION-KERNEL-MISSING-001: GO_DESIGN_ONLY, no new GPU campaign.
-Read research/FOUNDATION_KERNEL_MISSING_STAGES_001.md and
-research/FOUNDATION_KERNEL_MISSING_STAGES_NEXT_STEPS_001.md.
-Branch research/foundation-kernel-missing-stages-001, base147f91f.
+FOUNDATION-FP32-BACKWARD-001: PARTIAL BEFORE GPU WORKER.
+Read research/FOUNDATION_FP32_BACKWARD_001.md and research/FOUNDATION_FP32_NEXT_STEPS.md.
+Branch research/foundation-fp32-backward-001; sourcebacb5cd,review0228dd8,raw47b7ab4.
 
-A002 is preserved as PARTIAL: FP32recurrent/chunk16/16each validated onSM89;
-backward/BF16/finalmemory/steadytiming unknown. No A002resume/retry/claimremoval.
-New cache audit462files/56completegroups/8autotune/456eligible/6excluded;
-FP32backward onlypartialcache, BF16cold. Full minimal T64closure scenario~73new
-compiles; historical-mean scenario337.6s vs approved300s. Independent resource
-review rejected execution. No PASS_PRE_RUN, no new claim, cache untouched.
+One new claim/attempt consumed. Mandatorybefore_deviceSMI completion/observation
+notregisteredsuccessfulbefore2.9sworkwindowwithin3stotalallowance.100bytesvalid
+GPUstdout exists; no causeattribution todriver vsparentlatency.0workers/0kernels/
+0numericalwitnesses.Outer8.44s,parent7.110147294s,cleanupowned[]/errors[].
+FP32_FORWARD inheritedvalidatedA002; backward/gradients/timing/BF16NOT_TESTED,
+MEMORYPARTIAL; overallprimitivePARTIAL. No CUDAintake/finalmemory inthiscampaign.
 
-CPUpreflight4cases/twooracles/6gradientspass;405/31dependencyrecordspass;
-1068oldtrackedprotectedhashes unchanged except3livefiles authorized to update.
-First CPUtests28PASS1FAIL(immediatechildstateR); retainrawfailure. Addedbounded
-observer test, next30PASS3.54s; independent30PASS3.31s. Oldtests/supervisorunchanged.
+13CPUtestsPASS2.11s; independent13PASS2.49s;2CPUoracles/sixgradientspreflightPASS.
+1088protected/462oldcache/456privateseed/75source/17rawhashesPASS. OldA002claims,
+raw/checkpoints/cache andmissing001intact. Privatecachecopiednotexecuted.
+Do not removeclaims, retryrun001, useleftoverseconds, startBF16/modelA/B/Gate004,
+train/optimize/addseeds/cloud/push. A mandatorybaseline,Bcandidate,Cdeferred.
 
-Nextproposal: separately approved FP32-only T64two-regime gradient+finalmemory+
-warmchunkforward/backward campaign, same512MiB/1024MiB/300s. Estimate~130–170s
-not guarantee; requires new launcher/sourcefreeze/review/authorization. BF16still
-separate; FP32-onlyPASS is not fullprimitiveGO. Do not run Gate004, train, optimize,
-add seeds, cloudjobs or push. A baseline,Bcandidate,Cdeferred.
+Nextproposalonly: newprospectiveorchestration withCUDAintakeworkerfirst and
+externalSMItelemetryseparate/nonblockingfornumericgate; retainallprimaryCUDA,
+math,memory/deadlinefailures. SameFP32matrix/tols/512MiB/1024MiB/300s, exact
+source-boundreview andnewexplicitone-attemptauthorization required.

@@ -1,3 +1,29 @@
+# FOUNDATION FP32 BACKWARD001 — 2026-11-22
+
+**PARTIAL before GPUworker; no backward/gradient measurement.**
+
+[Report](research/FOUNDATION_FP32_BACKWARD_001.md),
+[protocol](experiments/FOUNDATION-FP32-BACKWARD-001/PROTOCOL.md),
+[evidence](results/foundation_fp32_backward_001/README.md),
+[next proposal](research/FOUNDATION_FP32_NEXT_STEPS.md).
+
+Sourcebacb5cd, independentPASS_PRE_RUN0228dd8, oneattempt/raw47b7ab4.
+MandatorySMIcompletion/observationdeadline hit2.9swindow; valid100byteGPUline
+exists butsuccessfulcompletionnotregistered.0workers/0kernels/0witnesses.
+Outer8.44s,parent7.110147294s,ownprocessessettled,cleanup[];no retry/push.
+FP32forward inheritedA002; FP32backward/gradients/steadytiming/BF16NOT_TESTED,
+MEMORYPARTIAL, overallprimitivePARTIAL. NotOOM/unsupportedSM89/JITfailure.
+
+13newCPUtestsPASS2.11s, independent13PASS2.49s; twoCPUoracles/sixgradientsPASS.
+1088historical/462oldcache/456private/75source/17rawhashesverified. NativeCUDA
+preflightavailableSM89/5072MiBfree is separate from absentcampaignmemorydata.
+Need newprospectiveCUDAintake-firstorchestration, decoupleexternaltelemetry;
+newreview/explicitcampaignauthorization. NoBF16Gate/modelA/B/Gate004/training.
+
+---
+
+Previous status retained verbatim below.
+
 # FOUNDATION KERNEL MISSING-STAGES001 — 2026-11-22
 
 **GO_DESIGN_ONLY: no new GPU campaign. Cumulative primitive gate stays PARTIAL.**

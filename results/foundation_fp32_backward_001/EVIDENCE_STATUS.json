@@ -1,0 +1,25 @@
+{
+  "BF16": "NOT_TESTED",
+  "FP32_BACKWARD": "NOT_TESTED",
+  "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+  "FP32_GATE": "PARTIAL",
+  "GRADIENTS": "NOT_TESTED",
+  "MEMORY": "PARTIAL",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "STEADY_TIMING": "NOT_TESTED",
+  "cleanup_errors": [],
+  "parent_elapsed_s": 7.110147293999944,
+  "parent_first_error": {
+    "message": "Absolute supervisor/observation deadline",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 109, in limit\n    try:yield\n        ^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 201, in execute\n    time.sleep(.005)\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n",
+    "type": "TimeoutError"
+  },
+  "first_blocker": "EXTERNAL_OBSERVATION_COMPLETION_TIMEOUT_BEFORE_WORKER",
+  "worker_count": 0,
+  "new_gpu_kernel_calls": 0,
+  "runtime_cache_hits_misses": "NOT_TESTED",
+  "compiler_time_s": null,
+  "peak_allocated_bytes": null,
+  "peak_reserved_bytes": null,
+  "final_cuda_free_bytes": null
+}

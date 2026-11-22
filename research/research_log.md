@@ -264,3 +264,16 @@ CPUpreflight4cases/twooracles/sixgradientspass; firstCPUtests28pass1failure reta
 (immediatedescendantstateR), addedboundedobserver, next30pass3.54s, independent
 30pass3.31s. No frozenA002test/supervisor edits. FullprimitivePARTIAL/Gate004NO-GO.
 Proposalonly: newFP32-onlygradient+memory+timing protocol, separateapproval/review.
+
+
+## 2026-11-22 — FOUNDATION-FP32-BACKWARD-001: PARTIAL before GPU
+
+Sourcebacb5cd/review0228dd8, oneclaimUTC11:45:14Z/raw47b7ab4. Initialmandatory
+NVIDIAcompletion/observationnotregisteredbefore2.9swindow(3sincludingcleanup).
+100bytesvalidGPUstdout exists; rawcannotresolveexecutionvsparentobservationdelay.
+0workers/0kernels;outer8.44s,parent7.110147294s,owned[]/cleanupErrors[],noretry.
+13CPUtestsPASS2.11s, independent13PASS2.49s;1088protected/462oldcache/456private/
+75source/17rawhashesPASS. Backward/gradients/timing/BF16NOT_TESTED,MEMORYPARTIAL.
+Nextproposal: CUDAintakeworkerfirst, externaltelemetryseparate; newprospective
+review/explicitauthorization required. Oldsources/resultsintact; noBF16/Gate004/
+models/training/optimizer/cloud/push. OldA002forwardpositiveevidenceunchanged.

@@ -1,0 +1,39 @@
+{
+  "review": "PASS_RAW_FIDELITY",
+  "reviewer": "/root/fp32_backward_review",
+  "raw_commit": "47b7ab4",
+  "checked_hashes": {
+    "source": 75,
+    "historical": 1088,
+    "original_cache": 462,
+    "private_cache": 456,
+    "raw": 17,
+    "all": "PASS"
+  },
+  "worker_count": 0,
+  "witness_files": 0,
+  "worker_summary_absent": true,
+  "events_absent": true,
+  "first_failure": "Mandatorybefore_devicecompletion/observationTimeoutError whileparentpollsleep;2.9swindowinside3stotal",
+  "initial_stdout_bytes": 100,
+  "initial_stdout": "ValidsameGPUUUID/driver/free line; do notclaimnodata",
+  "attribution": "RawdoesnotdistinguishNVIDIAexecutiontimefromlateparentobservation",
+  "outer_wall_s": 8.44,
+  "watchdog_elapsed_s": 7.083205777,
+  "summary_elapsed_s": 7.110147294,
+  "first_cleanup_settled_elapsed_s": 2.944518589,
+  "owned_remaining": [],
+  "cleanup_errors": [],
+  "hard_marker_empty": true,
+  "statuses": {
+    "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+    "FP32_BACKWARD": "NOT_TESTED",
+    "GRADIENTS": "NOT_TESTED",
+    "MEMORY": "PARTIAL",
+    "STEADY_TIMING": "NOT_TESTED",
+    "BF16": "NOT_TESTED",
+    "OVERALL_PRIMITIVE_GATE": "PARTIAL"
+  },
+  "reviewer_correction": "Aninitialstdoutemptyassumptionwasfalsifiedby100bytesandcorrectedbeforefinalreview; evidenceunchanged",
+  "reviewer_scope": "Read-only independent audit; no edits, GPU/CUDAAPI/FLA/Triton/SMI execution"
+}

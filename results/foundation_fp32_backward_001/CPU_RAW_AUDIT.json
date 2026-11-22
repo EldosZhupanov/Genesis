@@ -1,0 +1,22 @@
+{
+  "audit": "PASS",
+  "scope": "Saved FP32 evidence only; no GPUreplay",
+  "fp32_gate": "PARTIAL",
+  "overall_primitive_gate": "PARTIAL",
+  "bf16": "NOT_TESTED",
+  "worker_count": 0,
+  "covered_cases": [],
+  "witness_files": 0,
+  "tensor_checks": 0,
+  "max_gradient_abs": null,
+  "max_gradient_tolerance_ratio": null,
+  "max_gradient_relative_l2": null,
+  "peak_allocated_bytes": null,
+  "peak_reserved_bytes": null,
+  "final_memory_saved": false,
+  "final_cuda_free_bytes": null,
+  "outer_wall_s": 8.44,
+  "timings": [],
+  "numerical_checks": [],
+  "cuda_initialized": false
+}

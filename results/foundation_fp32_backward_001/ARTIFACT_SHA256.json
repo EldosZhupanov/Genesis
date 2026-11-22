@@ -1,0 +1,33 @@
+{
+  "sha256": {
+    "results/foundation_fp32_backward_001/.gitattributes": "5064db478153814817004853f92dc6900ba3321f43ddf2cf6fe19689d0cad15c",
+    "results/foundation_fp32_backward_001/CAMPAIGN_CLAIM.json": "c57e650a6d0c7e83923c2de96358eb481dd4e88a8e1710bf1d4883758d5281f9",
+    "results/foundation_fp32_backward_001/CPU_RAW_AUDIT.json": "110542ed7242f6e80415892b1d41016d657d42ed335f114c140eaa8ddf1f6364",
+    "results/foundation_fp32_backward_001/EVIDENCE_STATUS.json": "cdbade586513e20519f10e7d99c22e3436d1bafe4809d9478f2313e580c1fce4",
+    "results/foundation_fp32_backward_001/FINAL_HANDOFF_REVIEW.json": "04eef28529e23f51baa3c1b2f108c1b8d8e67cc1d87e896aea2f191aef3bcd58",
+    "results/foundation_fp32_backward_001/INDEPENDENT_RAW_REVIEW.json": "106e6a2a7b1edbb130d2684d68f7f25e8c26e221027b36c6cc72fa4bbc4f1e1c",
+    "results/foundation_fp32_backward_001/LAUNCH_EXIT.json": "ccb0ac93326841f6f887e5953cbc30daae4b9431e2adeaf140e59fad614c27fd",
+    "results/foundation_fp32_backward_001/LAUNCH_exit_code.txt": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+    "results/foundation_fp32_backward_001/LAUNCH_outer_time.txt": "8cccdaebc66eb434a120d0e32b81f6806b7ec0cd4de9098fb20f82bf95fd90e7",
+    "results/foundation_fp32_backward_001/LAUNCH_stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_001/LAUNCH_stdout.log": "c85cfeb5690a450d7ae396a0450300028c6b86e058cf18de193fea969c9a7264",
+    "results/foundation_fp32_backward_001/RAW_SHA256.json": "c610d84ae80eca75a0a185f6f93b8ea7cf4c636a9286cd830dee9ba7c0b4c91a",
+    "results/foundation_fp32_backward_001/README.md": "97f895220c149e45d0aac3777109402e43ad5870093472b637d7f28827f7f67c",
+    "results/foundation_fp32_backward_001/preparation/.gitattributes": "5b691fe2a7ea4c907caa7921ec865954e9c67f84c9e0cab5e7a3599781244652",
+    "results/foundation_fp32_backward_001/preparation/CPU_PREFLIGHT_RECHECK.json": "5799543f144d03b7b0103bf215849f75b4167ed216e112fcea04bb3fc91e4e93",
+    "results/foundation_fp32_backward_001/preparation/CPU_TESTS_001.txt": "2bc8cd4315ff3ff831ce9acdc5791f23ac497e5d5deed65b2b6d302c2670a692",
+    "results/foundation_fp32_backward_001/preparation/CPU_TESTS_002.txt": "3d062fed619756e4cc9ce1239dcf4a843a59b1336813488084e5ff9e83e454d6",
+    "results/foundation_fp32_backward_001/preparation/ENVIRONMENT.json": "ad86599deb3a1e2aaa33776df0e57b4e832d95227fc2468ec34890f17b79d400",
+    "results/foundation_fp32_backward_001/run001/001_before_device.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_001/run001/001_before_device.stdout": "95d237c41be1d19a8f6ca2aed03df9cf041be80cdbff06c0b5d469ac08b67531",
+    "results/foundation_fp32_backward_001/run001/002_after_device.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_001/run001/002_after_device.stdout": "95d237c41be1d19a8f6ca2aed03df9cf041be80cdbff06c0b5d469ac08b67531",
+    "results/foundation_fp32_backward_001/run001/003_after_thermal.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_001/run001/003_after_thermal.stdout": "9268c83e1c320b23be681ced9b9247eeaf14c8a678ca795867d98b51661e95c1",
+    "results/foundation_fp32_backward_001/run001/HARD_DEADLINE.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_001/run001/SUMMARY.json": "170cd75818c793a038986a9c1f29a44a973cb5211d9d6e0eeab66b3654c1e449",
+    "results/foundation_fp32_backward_001/run001/WATCHDOG.json": "66c37984fdbed2a1dd5a5b928ddf5e255de6580bce9d5476f90d43cd5f5af5fe",
+    "results/foundation_fp32_backward_001/run001/metadata.json": "3e09878b9de3d2c16cee251a0025905234904ee995359ecd15c9ad4dd8c42108",
+    "results/foundation_fp32_backward_001/run001/parent.jsonl": "93c7ad1bf32770369047a19a70ddbbe57353510f420f5db5c28fce85a4ee1ffb"
+  }
+}
