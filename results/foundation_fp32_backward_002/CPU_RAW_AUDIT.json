@@ -1,0 +1,88 @@
+{
+  "audit": "PASS",
+  "scope": "Saved FP32 evidence only; no GPUreplay",
+  "fp32_gate": "NO-GO",
+  "overall_primitive_gate": "PARTIAL",
+  "bf16": "NOT_TESTED",
+  "worker_count": 1,
+  "covered_cases": [],
+  "witness_files": 0,
+  "tensor_checks": 0,
+  "max_gradient_abs": null,
+  "max_gradient_tolerance_ratio": null,
+  "max_gradient_relative_l2": null,
+  "peak_allocated_bytes": 173568,
+  "peak_reserved_bytes": 2097152,
+  "final_memory_saved": true,
+  "final_cuda_free_bytes": 5104467968,
+  "outer_wall_s": 20.02,
+  "timings": [],
+  "numerical_checks": [],
+  "cuda_initialized": false,
+  "cuda_intake": "PASS",
+  "cache_reuse": "PASS",
+  "telemetry_completeness": "PARTIAL",
+  "telemetry_results": [
+    {
+      "error": null,
+      "kind": "device",
+      "seconds": 0.16905886000131432,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33, NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141, 0, 5920\n"
+    },
+    {
+      "error": null,
+      "kind": "thermal",
+      "seconds": 0.400361107000208,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "54, 210, 405, 3.63\n"
+    }
+  ],
+  "compiler_invocations": 5,
+  "compiler_seconds": 0.13278884699684568,
+  "inherited_disk_hits": 5,
+  "cold_misses": 0,
+  "native_intake": [
+    {
+      "allocated": 0,
+      "capability": [
+        8,
+        9
+      ],
+      "monotonic_ns": 9093877277374,
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "native": {
+        "driver": {
+          "free_bytes": 5318377472,
+          "memory_status": 0,
+          "path": "/usr/lib/wsl/drivers/nvam.inf_amd64_86020dbcbcfc8efd/libcuda.so.1.1",
+          "total_bytes": 6438780928,
+          "version_api_integer": 13010,
+          "version_status": 0
+        },
+        "runtime": {
+          "free_bytes": 5318377472,
+          "memory_status": 0,
+          "path": "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/nvidia/cu13/lib/libcudart.so.13",
+          "total_bytes": 6438780928,
+          "version_api_integer": 13000,
+          "version_status": 0
+        }
+      },
+      "pid": 292917,
+      "reserved": 0,
+      "source": "worker",
+      "stage": "cuda_intake_verified",
+      "torch_free_bytes": 5318377472,
+      "torch_total_bytes": 6438780928,
+      "uuid": "462b4d1e-8acd-8721-7759-470ae5e4bc33"
+    }
+  ],
+  "first_stop": {
+    "message": "append() got multiple values for argument 'path'",
+    "phase": "FP32_BACKWARD",
+    "type": "TypeError"
+  }
+}

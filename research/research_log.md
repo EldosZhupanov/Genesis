@@ -277,3 +277,21 @@ NVIDIAcompletion/observationnotregisteredbefore2.9swindow(3sincludingcleanup).
 Nextproposal: CUDAintakeworkerfirst, externaltelemetryseparate; newprospective
 review/explicitauthorization required. Oldsources/resultsintact; noBF16/Gate004/
 models/training/optimizer/cloud/push. OldA002forwardpositiveevidenceunchanged.
+
+
+## 2026-11-22 — FOUNDATION-FP32-BACKWARD-002
+
+CUDA-first parent/intake correction executed once: source132a8bb3/reviewd34b3e3/
+rawa5ed971. IntakePASS and5verifiedCUBINhits. First blocker our inherited logger
+TypeError duplicatepath duringforwardwitnesssave, beforebackward.0gradients,
+0timings; overallPARTIAL, MEMORYPARTIAL (reachedforwardpathwithinbudget only).
+Outer20.02s, allocated173568B/reserved2097152B, finalfree5104467968B; no retry.
+Independentreview confirmed20raw/85source/1131historical/462cache preservation
+and admitted missing actualworkerlogging integration. Unjournaledforward passed
+separateCPUforensics, notbackfilled. Prospective uninstalled logger passes8CPUtests
+includingactualworkerCPUmock; noGPUproof. Full-suite negatives retained separately.
+Nextversion requires integratedCPUchecks, source-boundreview and separateapproval.
+No BF16/Gate004/modeltraining/optimizer/cloud/push.
+FinalCPUvalidation: original208PASS/5SKIP/2FAIL40warnings113.68s retained;
+isolatedoldA00220PASS2.84s, remaining198PASS/5SKIP25warnings50.77s.
+Splitprocess218PASS/5SKIP coversalltests; secondhistoricalalarmfailurecauseunresolved.

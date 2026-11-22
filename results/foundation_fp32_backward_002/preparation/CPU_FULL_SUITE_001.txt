@@ -1,0 +1,49 @@
+........................................................................ [ 33%]
+....................F..................F................................ [ 66%]
+.................ssss..............s...................................  [100%]
+=================================== FAILURES ===================================
+____________________________ test_config_and_import ____________________________
+
+    def test_config_and_import():
+        c=a.settings();assert c['external_query_timeout_s']==3
+>       assert 'torch' not in sys.modules and 'fla' not in sys.modules
+E       AssertionError: assert ('torch' not in {'sys': <module 'sys' (built-in)>, 'builtins': <module 'builtins' (built-in)>, '_frozen_importlib': <module '_frozen_importlib' (frozen)>, '_imp': <module '_imp' (built-in)>, ...})
+E        +  where {'sys': <module 'sys' (built-in)>, 'builtins': <module 'builtins' (built-in)>, '_frozen_importlib': <module '_frozen_importlib' (frozen)>, '_imp': <module '_imp' (built-in)>, ...} = sys.modules
+
+tests/test_foundation_kernel003_a002.py:20: AssertionError
+________________ test_pending_alarm_after_reap_has_no_stale_pid ________________
+
+tmp_path = PosixPath('/tmp/pytest-of-eldos/pytest-13/test_pending_alarm_after_reap_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7d3ee6377500>
+
+    def test_pending_alarm_after_reap_has_no_stale_pid(tmp_path,monkeypatch):
+        s=sup(tmp_path);real=os.waitpid
+        def pending(pid,flags):
+            got,status=real(pid,flags)
+            if got:os.kill(os.getpid(),signal.SIGALRM)
+            return got,status
+        monkeypatch.setattr(a.os,'waitpid',pending)
+        try:
+            s.execute(py('pass'),'reap',timeout=.5)
+>           assert not s.owned
+E           assert not {324478}
+E            +  where {324478} = <tools.foundation_kernel003_a002.Supervisor object at 0x7d3ee63765d0>.owned
+
+tests/test_foundation_kernel003_a002.py:213: AssertionError
+=============================== warnings summary ===============================
+tests/test_foundation_fp32_backward001.py: 9 warnings
+tests/test_foundation_fp32_backward002.py: 15 warnings
+tests/test_foundation_kernel003_a002.py: 14 warnings
+tests/test_foundation_kernel_missing001.py: 1 warning
+  /home/eldos/genesis_lab/tools/foundation_kernel003_a002.py:174: DeprecationWarning: This process (pid=322392) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    pid=os.fork()
+
+tests/test_foundation_kernel003_a002.py::test_pending_alarm_during_registration
+  /home/eldos/genesis_lab/tests/test_foundation_kernel003_a002.py:60: DeprecationWarning: This process (pid=322392) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    pid=real()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_foundation_kernel003_a002.py::test_config_and_import - Asse...
+FAILED tests/test_foundation_kernel003_a002.py::test_pending_alarm_after_reap_has_no_stale_pid
+2 failed, 208 passed, 5 skipped, 40 warnings in 113.68s (0:01:53)

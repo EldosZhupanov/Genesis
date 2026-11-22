@@ -1,0 +1,22 @@
+{
+  "CUDA_INTAKE": "PASS",
+  "FP32_BACKWARD": "NOT_TESTED",
+  "GRADIENTS": "NOT_TESTED",
+  "MEMORY": "PARTIAL",
+  "CACHE_REUSE": "PASS",
+  "STEADY_TIMING": "NOT_TESTED",
+  "TELEMETRY_COMPLETENESS": "PARTIAL",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "BF16": "NOT_TESTED",
+  "ENGINEERING_GATE": "NO-GO_HARNESS_LOGGING",
+  "RAW_FP32_BACKWARD_PHASE_STATUS": "FAIL",
+  "scientific_interpretation": "RawcoarsephaseFAILisloggerTypeErrorbeforebackwardcall,notevidenceofGDNnumericalfailure;rawunchanged",
+  "memory_scope": "LifetimeTorchpeakandsampleddevicefreefortheactuallyexecutedforwardpathonly;backwardmemorynotqualified",
+  "first_blocker": "HARNESS_TYPEERROR: append() got multiple values for argument 'path'",
+  "gpu_backward_calls": 0,
+  "gradient_tensors": 0,
+  "journaled_witnesses": 0,
+  "unjournaled_forward_files": 1,
+  "retry": false,
+  "observed_forward_memory": "PASS"
+}

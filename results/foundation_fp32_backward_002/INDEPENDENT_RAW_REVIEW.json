@@ -1,0 +1,38 @@
+{
+  "review": "PASS_RAW_FIDELITY",
+  "reviewer": "/root/fp32_002_review",
+  "raw_commit": "a5ed971",
+  "source_hashes": 85,
+  "protected_hashes": 1131,
+  "old_cache_hashes": 462,
+  "raw_hashes": 20,
+  "worker_count": 1,
+  "backward_begin_events": 0,
+  "gradient_tensors": 0,
+  "journaled_witnesses": 0,
+  "unjournaled_forward_files": 1,
+  "primary_error": "PythonloggerTypeError: duplicate path argument at frozen001save->emit->append; beforebackward",
+  "intake": {
+    "uuid": "462b4d1e-8acd-8721-7759-470ae5e4bc33",
+    "capability": [
+      8,
+      9
+    ],
+    "driver_api": 13010,
+    "runtime_api": 13000,
+    "free_bytes": 5318377472,
+    "total_bytes": 6438780928
+  },
+  "inherited_disk_hits": 5,
+  "compiler_cachecall_seconds": 0.13278884699684568,
+  "peak_allocated_bytes": 173568,
+  "peak_reserved_bytes": 2097152,
+  "final_cuda_free_bytes": 5104467968,
+  "telemetry": "BothpostworkerqueriesPASS, performanceconditioncompletenessPARTIAL",
+  "outer_wall_s": 20.02,
+  "owned_remaining": [],
+  "cleanup_errors": [],
+  "hard_marker_empty": true,
+  "negative_review_finding": "Pre-runreviewmissedworkerloggingintegration;13supervisormocksdidnotexerciseactualsave/emit chain",
+  "scope": "Independentread-onlyCPUaudit; noedits/noGPU/API/SMIexecution; rawFAILpreserved, scientificbackwardNOT_TESTED"
+}

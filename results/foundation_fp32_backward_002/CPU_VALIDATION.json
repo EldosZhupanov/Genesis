@@ -1,0 +1,30 @@
+{
+  "scope": "CPU only; no GPU replay",
+  "initial_full_without_separately_tested_logger": {
+    "passed": 208,
+    "skipped": 5,
+    "failed": 2,
+    "warnings": 40,
+    "seconds": 113.68
+  },
+  "split_legacy": {
+    "passed": 20,
+    "seconds": 2.84
+  },
+  "split_remaining_including_logger": {
+    "passed": 198,
+    "skipped": 5,
+    "warnings": 25,
+    "seconds": 50.77
+  },
+  "combined_passing_split": {
+    "passed": 218,
+    "skipped": 5
+  },
+  "limitations": [
+    "Original failed attempt retained unchanged",
+    "Legacy import assertion requires fresh process",
+    "Original alarm assertion failure cause unresolved despite isolated pass",
+    "Fork-after-Torch deprecation warnings retained; actual GPU parent stdlib-only"
+  ]
+}

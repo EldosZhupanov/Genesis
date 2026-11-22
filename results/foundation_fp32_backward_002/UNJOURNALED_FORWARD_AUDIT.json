@@ -1,0 +1,38 @@
+{
+  "audit": "PASS",
+  "scope": "Post-freeze CPUforensics ofoneunjournaledforwardfile; notgradientqualification",
+  "path": "results/foundation_fp32_backward_002/run001/witnesses/fp32_T64_unit_nonzero/repeat0/forward.pt",
+  "sha256": "39b32c8713b42d61790d98f7fe924f9951048aa67d23c55b0c90d56ab33fccc6",
+  "journaled": false,
+  "backward_tested": false,
+  "checks": {
+    "scan_output": {
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.504596360733475e-05,
+      "relative_l2": 0.00016244109330917117,
+      "max_tolerance_ratio": 0.16336010471905232
+    },
+    "scan_state": {
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.158330362307732e-05,
+      "relative_l2": 0.00020871311300646982,
+      "max_tolerance_ratio": 0.13445711357029683
+    },
+    "triangular_output": {
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.504596360733475e-05,
+      "relative_l2": 0.00016244109330918241,
+      "max_tolerance_ratio": 0.16336010471903162
+    },
+    "triangular_state": {
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.158330362310507e-05,
+      "relative_l2": 0.00020871311300649052,
+      "max_tolerance_ratio": 0.13445711357029855
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "Post-run derived artifacts and CPU-only proposal; not a retroactive GPU source freeze",
+  "source_commit": "132a8bb3edaaf6372d6e562882481f722c895b23",
+  "execution_approval_commit": "d34b3e3",
+  "raw_commit": "a5ed971",
+  "cpu_proposal_commit": "15346cf",
+  "sha256": {
+    "GENESIS_STATUS.md": "382b989f7aa9e5048d00e4d6e0b270557c25618c9daa9c861cf9128772120815",
+    "NOW.md": "dee83bda47f14cd951283d9cfb53a153b7af3972d5f6947bb839996105060e44",
+    "research/FOUNDATION_FP32_BACKWARD_002.md": "9a7ae7529711ad1d46a38845ceadc74ea397822e82b77b2de1401f81772c647a",
+    "research/FOUNDATION_FP32_NEXT_STEPS_002.md": "7996f026c30e8bde7f9f55b89f211c27d1f094749c8ff1603df42bf9be59a04a",
+    "research/research_log.md": "4ef287d327baef5a621824a3221c2068cdaa44712ce05ba226932d625c840177",
+    "results/foundation_fp32_backward_002/CPU_RAW_AUDIT.json": "259e940ba82734a1884da6800932588520c82e249e798e60a99714f0db967a43",
+    "results/foundation_fp32_backward_002/CPU_REPAIR_REVIEW.json": "bafe54f1996d3bac6ccbb3212216ed4558a71e4b7ccd1fdbe53e1c0031421c81",
+    "results/foundation_fp32_backward_002/CPU_VALIDATION.json": "d86131112573d3936dedf498a84a9822269b40242980df3aa91589bf50aba813",
+    "results/foundation_fp32_backward_002/EVIDENCE_STATUS.json": "53f089a2621726847510371aea7af81c19f3159caddf1c5c46a83801aef0ad68",
+    "results/foundation_fp32_backward_002/FINAL_PRESERVATION.json": "4b16edc1b0482c9e87e9180f658e1482027b4a7e00e50489488a21ad3bf4a7f7",
+    "results/foundation_fp32_backward_002/INDEPENDENT_RAW_REVIEW.json": "965f85d0b629b8a4f86fc1e324c8c99769acaae114f7aa2f26784d9a826f9187",
+    "results/foundation_fp32_backward_002/README.md": "5c8e36aae49fdd404e2f0d4221ec7018312b642ff60252bb12306c942cc42b06",
+    "results/foundation_fp32_backward_002/UNJOURNALED_FORWARD_AUDIT.json": "621167010513e4b26cd013f81317f0fa4e9d937b2f56af09a1047f6a77b75816",
+    "results/foundation_fp32_backward_002/preparation/CPU_FULL_SUITE_001.txt": "8cdf25409679cfc25c0df8e1cadcedbb6adbbaac60621e5bb21784c9612ac8dd",
+    "results/foundation_fp32_backward_002/preparation/CPU_LEGACY_ISOLATED_001.txt": "998117f5467347f091d4655a5a240bf47b238c0683b0f26199344e922fc87fbc",
+    "results/foundation_fp32_backward_002/preparation/CPU_LOGGER_REGRESSION_001.txt": "28b4950b82fe35a506dd4bc6a3a6bc9400bfb96bb08ad0cd34bbf10e44be0b9a",
+    "results/foundation_fp32_backward_002/preparation/CPU_SPLIT_REMAINING_001.txt": "52b985fdca75b2127345af22682974cc95f6a74179ccdf9222505e125d916f94",
+    "tests/test_foundation_eventlog_repair_proposal.py": "fa2f60d7dd09da1d003357398067467ea7c672a5e5fa07ff4fb7570f4b1a8274",
+    "tools/audit_fp32_002_unjournaled_forward.py": "5b13086d3c5b78da8b9ebb87a743d921b8be3450fd62dd49f6acceffa8d872ef",
+    "tools/foundation_eventlog_repair_proposal.py": "6a83ca595d398022d9f95720b2f569eba6b59263f63c131c0d3417c855e7f8aa",
+    "results/foundation_fp32_backward_002/FINAL_HANDOFF_REVIEW.json": "6a7b5e16e43b4db89d3f8cae8ff49a3434ceb985cd6e68b9cd40f56d9b212092"
+  }
+}

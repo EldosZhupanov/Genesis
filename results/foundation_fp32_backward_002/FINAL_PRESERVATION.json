@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "scope": "raw",
+      "files": 20,
+      "status": "PASS"
+    },
+    {
+      "scope": "source",
+      "files": 85,
+      "status": "PASS"
+    },
+    {
+      "scope": "historical",
+      "files": 1131,
+      "status": "PASS"
+    },
+    {
+      "scope": "original_cache",
+      "files": 462,
+      "status": "PASS"
+    },
+    {
+      "scope": "old_private_cache",
+      "files": 456,
+      "status": "PASS"
+    }
+  ],
+  "links": 11,
+  "scope": "CPU read-only hash and link checks; no GPU execution"
+}

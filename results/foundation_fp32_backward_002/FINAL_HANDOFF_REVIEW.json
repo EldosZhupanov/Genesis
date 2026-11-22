@@ -1,0 +1,25 @@
+{
+  "review": "PASS_FINAL_HANDOFF_FIDELITY",
+  "reviewer": "/root/fp32_002_review",
+  "scope": "Negative PARTIAL handoff only; NOT GPU qualification or approval for another campaign",
+  "document_sha256": {
+    "research/FOUNDATION_FP32_BACKWARD_002.md": "9a7ae7529711ad1d46a38845ceadc74ea397822e82b77b2de1401f81772c647a",
+    "research/FOUNDATION_FP32_NEXT_STEPS_002.md": "7996f026c30e8bde7f9f55b89f211c27d1f094749c8ff1603df42bf9be59a04a",
+    "results/foundation_fp32_backward_002/README.md": "5c8e36aae49fdd404e2f0d4221ec7018312b642ff60252bb12306c942cc42b06",
+    "NOW.md": "dee83bda47f14cd951283d9cfb53a153b7af3972d5f6947bb839996105060e44",
+    "GENESIS_STATUS.md": "382b989f7aa9e5048d00e4d6e0b270557c25618c9daa9c861cf9128772120815",
+    "research/research_log.md": "4ef287d327baef5a621824a3221c2068cdaa44712ce05ba226932d625c840177"
+  },
+  "preservation": {
+    "raw": 20,
+    "source": 85,
+    "historical": 1131,
+    "original_cache": 462,
+    "old_private_cache": 456,
+    "local_links": 11
+  },
+  "cpu_validation": "Initial208PASS5SKIP2FAIL retained; split218PASS5SKIP; alarm-cause unresolved; fork warnings retained",
+  "blockers": [],
+  "reviewer_actions": "Read-only; no edits, CUDA/API/SMI or broad test rerun",
+  "gpu_campaign_repeated": false
+}

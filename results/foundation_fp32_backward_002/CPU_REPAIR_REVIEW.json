@@ -1,0 +1,15 @@
+{
+  "review": "PASS_CPU_REPAIR_PROPOSAL_ONLY",
+  "reviewer": "/root/fp32_002_review",
+  "installed_in_gpu_gate": false,
+  "new_gpu_authorization": false,
+  "adapter": "tools/foundation_eventlog_repair_proposal.py",
+  "adapter_sha256": "6a83ca595d398022d9f95720b2f569eba6b59263f63c131c0d3417c855e7f8aa",
+  "tests": "tests/test_foundation_eventlog_repair_proposal.py",
+  "tests_sha256": "fa2f60d7dd09da1d003357398067467ea7c672a5e5fa07ff4fb7570f4b1a8274",
+  "independent_standalone_tests": "8PASS5.96s,no warnings",
+  "combined_tests": "34PASS11.95s with24fork-deprecationwarnings fromCPU-mockTorchthreadpoolbeforelaterforktests",
+  "warning_handling": "Retainfinding; runloggerCPU-mocksandforksupervisortestsinseparatefreshprocesses; actual002parentremainsstdlibonly",
+  "coverage": "Reproducefrozenloggerbug, passactualsave/emitchain, preservepayloadpath/rejectreservedkeys, fullactualworkerCPU-mock4gradient_pass/9witnesses/4timingcells",
+  "limitation": "MockGO/timingsareplumbing-only, notGPU/FLAqualification; repairnotboundinto002andnoGPUretry"
+}
