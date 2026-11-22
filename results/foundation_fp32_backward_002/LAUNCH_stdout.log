@@ -1,0 +1,45 @@
+{
+  "BF16": "NOT_TESTED",
+  "FP32_BACKWARD": "FAIL",
+  "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+  "FP32_GATE": "NO-GO",
+  "GRADIENTS": "NOT_TESTED",
+  "MEMORY": "PASS",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "STEADY_TIMING": "NOT_TESTED",
+  "elapsed_s": 17.031720394999866,
+  "first_error": {
+    "message": "append() got multiple values for argument 'path'",
+    "phase": "FP32_BACKWARD",
+    "type": "TypeError"
+  },
+  "CUDA_INTAKE": "PASS",
+  "CACHE_REUSE": "PASS",
+  "parent_first_error": {
+    "type": "RuntimeError",
+    "message": "worker exit 2",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 109, in limit\n    try:yield\n        ^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 209, in execute\n    if code:raise RuntimeError(f'{name} exit {code}')\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: worker exit 2\n"
+  },
+  "parent_elapsed_s": 19.405420360999415,
+  "cleanup_errors": [],
+  "TELEMETRY_COMPLETENESS": "PARTIAL",
+  "telemetry_scope": "Post-worker snapshots only; no thermal/clock measurement during timed operators",
+  "telemetry_results": [
+    {
+      "kind": "device",
+      "status": "PASS",
+      "seconds": 0.16905886000131432,
+      "error": null,
+      "stdout": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33, NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141, 0, 5920\n",
+      "stderr": ""
+    },
+    {
+      "kind": "thermal",
+      "status": "PASS",
+      "seconds": 0.400361107000208,
+      "error": null,
+      "stdout": "54, 210, 405, 3.63\n",
+      "stderr": ""
+    }
+  ]
+}

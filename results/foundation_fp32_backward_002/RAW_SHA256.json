@@ -1,0 +1,24 @@
+{
+  "sha256": {
+    "results/foundation_fp32_backward_002/CAMPAIGN_CLAIM.json": "f01f673bb462eccf8d514b4522bf95d358b70373d536466e42776183070adc53",
+    "results/foundation_fp32_backward_002/LAUNCH_EXIT.json": "f0a138f54780929ce801706b877497a2ef2b1d814c50abc8870aa7475a967e63",
+    "results/foundation_fp32_backward_002/LAUNCH_exit_code.txt": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+    "results/foundation_fp32_backward_002/LAUNCH_outer_time.txt": "7d3e52ed33ff643873587bab3dfa601ab4d2f7b0227e3abf918ea1f54158d769",
+    "results/foundation_fp32_backward_002/LAUNCH_stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_002/LAUNCH_stdout.log": "33e54ea3fddada91a4ed9372de49c8f7010030432119e31c0304e16313061973",
+    "results/foundation_fp32_backward_002/run001/001_worker.stderr": "5a46e4ed43af231900770905fe1d14be261bd7a0a24a6c3ba5091da1f6507ccd",
+    "results/foundation_fp32_backward_002/run001/001_worker.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_002/run001/002_telemetry_device.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_002/run001/002_telemetry_device.stdout": "95d237c41be1d19a8f6ca2aed03df9cf041be80cdbff06c0b5d469ac08b67531",
+    "results/foundation_fp32_backward_002/run001/003_telemetry_thermal.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_002/run001/003_telemetry_thermal.stdout": "e04e3dde11b7e9508551d3776e608093cc74f4387cc1c83636e2200afe213514",
+    "results/foundation_fp32_backward_002/run001/HARD_DEADLINE.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_002/run001/SUMMARY.json": "a715be5b360cfb967922e207f3250560cef79070a03d52693d934bbcd34173cc",
+    "results/foundation_fp32_backward_002/run001/WATCHDOG.json": "0269282de0164f1885523538b06c207d44af39cace29a8bab4b7cfc31ef82317",
+    "results/foundation_fp32_backward_002/run001/WORKER_SUMMARY.json": "3e16653eaf2fd167159e95a2b9ac43b8ee9f56ed6646581c8e8ca781f92f6047",
+    "results/foundation_fp32_backward_002/run001/events.jsonl": "5d0c720af9de0113f005d45409fa55b09d4a31ccec9d97264b4ac8c5dc492300",
+    "results/foundation_fp32_backward_002/run001/metadata.json": "e8d22ba4cc04e2828bfc68cd1d77578916507be0d4c1c0f632716119b8d6d2c4",
+    "results/foundation_fp32_backward_002/run001/parent.jsonl": "06d88f8da3ecba179d10ddc39fc1291b6d7fb19920933905c183c80d2be6d45d",
+    "results/foundation_fp32_backward_002/run001/witnesses/fp32_T64_unit_nonzero/repeat0/forward.pt": "39b32c8713b42d61790d98f7fe924f9951048aa67d23c55b0c90d56ab33fccc6"
+  }
+}

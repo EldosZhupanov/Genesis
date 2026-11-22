@@ -1,0 +1,202 @@
+{
+  "command": [
+    "tools/foundation_fp32_backward002.py",
+    "run",
+    "--output",
+    "results/foundation_fp32_backward_002/run001"
+  ],
+  "config": {
+    "backward_repeats": 2,
+    "budget_s": 300,
+    "cases": [
+      "fp32_T64_unit_nonzero",
+      "fp32_T64_negative_nonzero"
+    ],
+    "cleanup_s": 288,
+    "cooperative_s": 270,
+    "environment": {
+      "FLA_CACHE_MODE": "disabled",
+      "FLA_DISABLE_BACKEND_DISPATCH": "1",
+      "FLA_GLUON": "0",
+      "FLA_TILELANG": "0",
+      "FLA_USE_FAST_OPS": "0",
+      "FLA_USE_TMA": "0",
+      "TRITON_F32_DEFAULT": "ieee"
+    },
+    "execution_authorized": true,
+    "expected_gpu_uuid": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33",
+    "expected_runtime_torch": "2.13.0+cu130",
+    "expected_versions": {
+      "numpy": "2.5.4",
+      "torch": "2.13.0",
+      "triton": "3.7.1"
+    },
+    "experiment": "FOUNDATION-FP32-BACKWARD-002",
+    "external_query_timeout_s": 3,
+    "gradient_relative_l2_limit": {
+      "bf16": 0.08,
+      "fp32": 0.02
+    },
+    "inherited_fp32_forward": "A002validated16/16recurrentand16/16chunk; no fullsweep",
+    "max_additional_allocated_bytes": 536870912,
+    "max_campaigns": 1,
+    "memory_estimates": [
+      {
+        "T": 64,
+        "allocator_autotune_reserve_bytes": 134217728,
+        "estimated_allocated_bound_bytes": 403850240,
+        "modelled_workspace_adjoint_bytes": 1114112,
+        "payload_bytes": 82944,
+        "qkv_itemsize": 4,
+        "triton_autotune_l2_flush_bytes": 268435456
+      }
+    ],
+    "min_cuda_free_bytes": 1073741824,
+    "repeat_criterion": "Both repetitions independently pass both originalCPUoracles and original gradienttol+relativeL2 against eachother; bitwiseequalityreportedseparately",
+    "repeats": 5,
+    "shapes": {
+      "B": 1,
+      "H": 2,
+      "K": 32,
+      "T": 64,
+      "V": 32,
+      "chunk_size": 64
+    },
+    "telemetry_policy": "Post-worker only, ordinarycommanderrors reduce metadata completeness and nevermask primaryfailure; cleanup/absolute deadline fatal",
+    "tolerances": {
+      "bf16": {
+        "chunk": {
+          "atol": 0.015,
+          "rtol": 0.05
+        },
+        "gradient": {
+          "atol": 2e-05,
+          "rtol": 0.08
+        },
+        "recurrent": {
+          "atol": 0.004,
+          "rtol": 0.03
+        }
+      },
+      "fp32": {
+        "chunk": {
+          "atol": 0.0005,
+          "rtol": 0.003
+        },
+        "gradient": {
+          "atol": 2e-06,
+          "rtol": 0.02
+        },
+        "recurrent": {
+          "atol": 2e-05,
+          "rtol": 0.0002
+        }
+      }
+    },
+    "warmup": 2,
+    "work_s": 280
+  },
+  "environment": {
+    "FLA_CACHE_MODE": "disabled",
+    "FLA_DISABLE_BACKEND_DISPATCH": "1",
+    "FLA_GLUON": "0",
+    "FLA_TILELANG": "0",
+    "FLA_USE_FAST_OPS": "0",
+    "FLA_USE_TMA": "0",
+    "MKL_NUM_THREADS": "2",
+    "OMP_NUM_THREADS": "2",
+    "TRITON_CACHE_DIR": "/home/eldos/.cache/genesis/foundation_kernel_003_deps/triton_fp32_backward002_run001",
+    "TRITON_F32_DEFAULT": "ieee"
+  },
+  "experiment": "FOUNDATION-FP32-BACKWARD-002",
+  "git_commit": "d34b3e31412fc3e29c59f8eb5b079a9c70fd86d0",
+  "git_dirty": false,
+  "source_sha256": {
+    "experiments/FOUNDATION-FP32-BACKWARD-001/CACHE_SEED.json": "9d30a284835834c58737d2037792945ed6ef331a66eaf1436a5df5d05e51e0b5",
+    "experiments/FOUNDATION-FP32-BACKWARD-001/CONFIG.json": "28731354b6066b6d7191ea0d04224a9a62a2c61018276457961cc4c9979f956e",
+    "experiments/FOUNDATION-FP32-BACKWARD-001/CPU_ORACLES.pt": "9ab2443acf6fc025fa242c8bf1b7445eb19a88d9449fbaca93563480f052f2fa",
+    "experiments/FOUNDATION-FP32-BACKWARD-001/CPU_PREFLIGHT.json": "5e2523655df232cd522a0daeee4d648893969260ac6576202b517eb520a5f7cf",
+    "experiments/FOUNDATION-FP32-BACKWARD-001/PRESERVED_FILES.json": "305b1eb3569be3bf079cdc50a2b5163c8ec994ea5988e80ed48d78a6d6bacef3",
+    "experiments/FOUNDATION-FP32-BACKWARD-001/PROTOCOL.md": "c4cf7e16aa432567052abbcb806040e25b4afeeafe1867623022d31943324282",
+    "experiments/FOUNDATION-FP32-BACKWARD-001/SOURCE_SHA256.json": "3e29e0052ddfdf983c12dadda8dd937f331afa2445d836523f9ebbd8516c9ca9",
+    "experiments/FOUNDATION-FP32-BACKWARD-002/CACHE_SEED.json": "db1da6edc52e2a6b74e834d1293597ed33e8386e9ab3fdce58fd9ea190a1bebb",
+    "experiments/FOUNDATION-FP32-BACKWARD-002/CONFIG.json": "ec49f167886c9156d345a64a74c056a20b12219c8f21f97ca733162838218e02",
+    "experiments/FOUNDATION-FP32-BACKWARD-002/CPU_ORACLES.pt": "9ab2443acf6fc025fa242c8bf1b7445eb19a88d9449fbaca93563480f052f2fa",
+    "experiments/FOUNDATION-FP32-BACKWARD-002/CPU_PREFLIGHT.json": "5799543f144d03b7b0103bf215849f75b4167ed216e112fcea04bb3fc91e4e93",
+    "experiments/FOUNDATION-FP32-BACKWARD-002/PRESERVED_FILES.json": "3ca85d52ad00f086192b1741d2654bd0ada972b7632901f43806fc6f84efdfab",
+    "experiments/FOUNDATION-FP32-BACKWARD-002/PROTOCOL.md": "05eb827ea2077444bebf2fb1735eb13fcb3d35974bbc79c77160fd062eb2b7fd",
+    "experiments/FOUNDATION-FP32-BACKWARD-002/SOURCE_SHA256.json": "fbd6a95a74500d880dc6f3b23386f1c3a2e2904055c514faeb5dc77599074e8c",
+    "experiments/FOUNDATION-KERNEL-003/CONFIG.json": "ff1d9da92d19cc3de501f766f6302f3db9007d5cd0133c6860f3ff986b5fade3",
+    "experiments/FOUNDATION-KERNEL-003/DEPENDENCY_CHECK.json": "119d301f90777fb96046eb4720974891a37ee28cd8b1610dec61622018522015",
+    "experiments/FOUNDATION-KERNEL-003/INDEPENDENT_PREFLIGHT_REVIEW.json": "02a41b12e76eef0d22443aaa560d8a17b0ced437d5feebac5351f2aaf2035773",
+    "experiments/FOUNDATION-KERNEL-003/MEMORY_ESTIMATE.csv": "ce193a2b9a73b734b5b61a41076f47440c416d26048e3844972980de68d353a2",
+    "experiments/FOUNDATION-KERNEL-003/PRESERVED_FILES.json": "ffbdb93d98f05e193a5154902b14a65b3a5b5de6e6b5dcf7ad748f523c14c409",
+    "experiments/FOUNDATION-KERNEL-003/PROTOCOL.md": "8a524f9651e02f26501bd92161fe93f127e9f26f0b9eea6c6936a0d44eadc498",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/AMENDMENT.md": "ed735a3698c1f0b4ec47f28f1181f1cab6c0258ba3742fd76684bf900b676d05",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/CONFIG.json": "23cc715305428f20dd404742a893be21d6c4b4c09fff7199f27032e14ce5c2bc",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/CPU_PREFLIGHT.json": "e2989405eca6aac3e6aebfcc8906190dd88ccdd0c6b5835e44446f005dad96d6",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/CPU_TESTS.json": "5cbf66bd83225cd8ba675e198cab18af543376514226afe27ea0186eee3cec70",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/PRESERVED_FILES.json": "bce716b774e1720f9bba61e7829ba2517918ac541b2cedfc4b651c7b7baa8a99",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/PRE_RUN_REVIEW.json": "cbc86ce80891ac9a50c26c3127fc44933d8f8f71f09775ed755a696b5209fc26",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A002/AMENDMENT.md": "4e7f5a1cf69f842bb7e800e89e54d243f868755a15eb16e911147ddcc2c04e4c",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A002/CONFIG.json": "f3a500ddf1dc264f6bce9d87552fc6dc6a131f461ef5487a987509f3bba8f90c",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A002/PRESERVED_FILES.json": "23be494c42e6e1d5591918b43d11307f52621c5ff8d22f0b9a8f91a47f0d1f70",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A002/REVISION_R001.md": "b7fd67b6d13a4b9648896671568cda22905e74117f94650f1fb4cdc3deccb25c",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A002/SOURCE_SHA256.json": "fbb8865be97ed8e1871f399d4c8e2edc43fde8b7414e8b77eb06ed69a3618649",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A002/SOURCE_SHA256_R001.json": "030103b0aa5a930e4598e29e2f6c0e3632939859a716d98cc8f82bf291131726",
+    "experiments/FOUNDATION-KERNEL-003/preflight/INDEX.json": "51995661179c3b5a422b98f998fda4c93c07ab36e22f1c720c676b09dd769b1d",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T128_negative_nonzero.pt": "f6303766effd6de07cc7d8e9dc0581c3ca58f7721a321a82faa1b3bc02c95428",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T128_negative_zero.pt": "6389d0b54b8f0643ea66b96cadfd07b7c639ef438a980a070ccd7b1f1163f504",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T128_unit_nonzero.pt": "19d02baf3716b3d750abfecae83030f8df67fcd12c696b9392399a9061783e62",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T128_unit_zero.pt": "22f2a17c0bcae23836e0ac754467cdb968a505bdbad6a5b1a22f75a5c3a391a7",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T16_negative_nonzero.pt": "1276f6a1b0d0e59ff252e9df01c3a790bdcfe5cc952a4296a7854d06820c8fd2",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T16_negative_zero.pt": "276d44e3a31a0a0daf13d9334658fa08b205bc9271653ad7ad776da0a374373d",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T16_unit_nonzero.pt": "4be8ba3f65c820e655bde0c80be2b469cdb786eb37e5b345709b4f3536c630f6",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T16_unit_zero.pt": "9ddf76bb7655f2a088d5057ce943f30f66087f8dab81cb75f6ba0d6fd34c9ba6",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T256_negative_nonzero.pt": "b8b5b49ccd4969b767b1912aff549219b60fa412965422e052bd31a6066ebcd9",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T256_negative_zero.pt": "4c288c3fd81de3386f2da96b1bc83d88f053f0996c167c91961734814c9f50c8",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T256_unit_nonzero.pt": "c00a347817b7f95718b66ca19d490e917087b6e0de7b23118070e5655770e6db",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T256_unit_zero.pt": "db943b393222eca8231e51e44b5e6b57d03c7a19e86426cfbf694983f588aa25",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T64_negative_nonzero.pt": "7a1cbf3f5b0a31850f0d4aa9d32b333aea4328b67d4db58c8eebc83ac7dc402f",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T64_negative_zero.pt": "9b338ebf1b8f19722648c5f321e1c851529bb2238ba10368dd7314fcf6b191b0",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T64_unit_nonzero.pt": "42e288c7c4e628dd86ac006618c0a1e0c4b92ee39bca5578f5d99b3b712b27a5",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T64_unit_zero.pt": "58f011a60a1f6ae3babbc49b85ebad5aa37ca4a997ca89fb56de553e5e480d14",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T128_negative_nonzero.pt": "22f5229d3d1fbe92c85f0c898d93048cfcb468176da120dc4031aaf4c918d2c2",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T128_negative_zero.pt": "b1037952592704683869c7a97c81e82f8059dbb3d58b8722b3fb9416c60f6f2b",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T128_unit_nonzero.pt": "dc987970af3f51e6cbab1985b92627f30a9dc5a186e3d380eec8f2aaa2ffe469",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T128_unit_zero.pt": "514c25b72dd462cfb1f68e0287a79246939e4a915b08cdf11a17dc43b4be93ab",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T16_negative_nonzero.pt": "54473a078f94bbd147eb6ffeaba56bfee90cfa6664c5e404968899e62fada8b2",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T16_negative_zero.pt": "8c593336af4506f43217d48f63312352b2fd10b329bbec0d1277eab4cb7366b9",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T16_unit_nonzero.pt": "6208a77c08e871c7bd3fd184d47526f9014727b9f9ffeb8c3c50b47af74196d7",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T16_unit_zero.pt": "bfe228e2687925e8ef15289edd229d5d0069cc03dbd3d694bfd2d60c3979db3f",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T256_negative_nonzero.pt": "49514738bf8bf9114d5b245084d8c29473cb3d72acc84a3ecf66949be8f947cb",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T256_negative_zero.pt": "feeb55c27ffb152bb90617bda1f601692b40fd15153bfd83b40a2bf744965952",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T256_unit_nonzero.pt": "36e9f99061d5739258180a5441a63277d4e9bc12cc41fe0b0b665a9f43523865",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T256_unit_zero.pt": "29369272704822f9f3c92c82342daacbe6ad99df4da3be5a7c6db3e3e6a0ee97",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T64_negative_nonzero.pt": "c9b18b98093a8d78083370de7958a26837ef4d463797796fb94181eeae3459a3",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T64_negative_zero.pt": "c8edabb00eba4783e8672dad42ebcb50dda318b668da0e822f788946d6eb97b2",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T64_unit_nonzero.pt": "992a85f3db619371dae354ead8e0679aca4405785b8b86c8d34ddf571ba46f09",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T64_unit_zero.pt": "3562bfc4c5cb8c48f1c08979ea20bf352eae20fb5779ab1ed24415ea4d699eab",
+    "experiments/FOUNDATION-KERNEL-MISSING-001/CACHE_REVIEW.json": "381a7485c0e234ec1a08200efa9ec900bf1afec71f8e9fc6d50821da05e18661",
+    "experiments/FOUNDATION-KERNEL-MISSING-001/CONFIG.json": "80cc548626b465305653da68d6bfb65aae7ccee7af43700e4bc66ef2370e44fe",
+    "experiments/FOUNDATION-KERNEL-MISSING-001/COST_ESTIMATE.json": "f16b0f43c139465fcb435145918b4bcbfb68761fbef3ed0fc6f2efd6d1987a1a",
+    "experiments/FOUNDATION-KERNEL-MISSING-001/CPU_PREFLIGHT.json": "ce9b5d2eef4f53a26fbe29f0dd994a02f171593ebcf1a1a8e50244e922558b2d",
+    "experiments/FOUNDATION-KERNEL-MISSING-001/PRESERVED_FILES.json": "bed98d5c93c0a3cb2da6267f37f4583aae0265facd7830acd00194192b0d1c73",
+    "experiments/FOUNDATION-KERNEL-MISSING-001/PROTOCOL.md": "558dcd4019f5c15684b6a45408422458d8190646c91756ef11f870e668832f35",
+    "src/genesis/foundation_gdn.py": "24df643d8d355124f9fcf20e1e735b8a0d55aaeac6cf78ca3b14cbacc73a4f42",
+    "tests/test_foundation_fp32_backward001.py": "330d8884239fc6b7e5427140fb0e9b91a6013ad75106b8213e8b3d5554f17bb9",
+    "tests/test_foundation_fp32_backward002.py": "3c57b5315f3c73934eaf823a1bf78f7796d040cec84ca752202f2ffe9da75505",
+    "tests/test_foundation_kernel003_a002.py": "d84abce6c6960e2d0ab6cdd19db7cfb57d6f0ec604e07fe30cf522ef4ca8a98a",
+    "tests/test_foundation_kernel_missing001.py": "e51221c6adf056573ebf9c22f56cf1a5b22d4fc2e2bfc6223354f95417dfb573",
+    "tools/audit_foundation_fp32_backward001.py": "3b8391284772bf2c065b3d519e875cf5d89f58cc91e96778d068d48ac9cd138d",
+    "tools/audit_foundation_fp32_backward002.py": "12330d5d7754a2c3e663891271ff0e34a079705d5263fa471bb98e3e6bbb563b",
+    "tools/audit_foundation_kernel003.py": "4af29dedb5d27b2ba84600ae88ab3e3ff383a27b766ed3882985bc83ffeb4f65",
+    "tools/foundation_fp32_backward001.py": "b3654074c094a44480cdcea305de43fe832cea8db5d2bc53248e06a89a8f6886",
+    "tools/foundation_fp32_backward002.py": "de74c80a04da0c8c50ade589eee0d3e5f7c43e043d74105b3bb0bdd84ef0a2cf",
+    "tools/foundation_kernel003.py": "665618205017d05cf85dde07480bfbd8c732ab6565b7fc1b9c2b44991ad71629",
+    "tools/foundation_kernel003_a001.py": "c2be67a54174999dafead21b258f55fe0d3bb3e04121f9a3f7a033560014f193",
+    "tools/foundation_kernel003_a002.py": "23b1517d42747d5a7246cf1354555b5a28fcd740c30ce5c08af5f63359128cb9",
+    "tools/foundation_kernel_missing001.py": "27b43987243b6782c9f2616931aca5280657506cb777ad3116abf9517eda8d6f"
+  },
+  "started_monotonic": 9089.031717227
+}
