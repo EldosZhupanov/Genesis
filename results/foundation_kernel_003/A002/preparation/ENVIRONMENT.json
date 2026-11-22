@@ -1,0 +1,22 @@
+{
+  "observed_date": "2026-11-22",
+  "write_probe": "temporary write+fsync PASS; removed",
+  "dxg": true,
+  "nvidia_smi_returncode": 0,
+  "nvidia_smi_elapsed_s": 2.5224010479998924,
+  "gpu_uuid": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33",
+  "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "driver": "591.62",
+  "torch": "2.13.0+cu130",
+  "cuda_build": "13.0",
+  "cuda_available": true,
+  "compute_capability": [
+    8,
+    9
+  ],
+  "cuda_free_bytes": 5318377472,
+  "cuda_total_bytes": 6438780928,
+  "allocated": 0,
+  "reserved": 0,
+  "scope": "Explicitly authorized environment recovery; not GDN campaign"
+}

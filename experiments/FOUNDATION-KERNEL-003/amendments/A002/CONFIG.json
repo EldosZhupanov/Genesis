@@ -1,0 +1,419 @@
+{
+  "experiment": "FOUNDATION-KERNEL-003-A002",
+  "seed_rule": "33000+T+1000*(negative)",
+  "budget_s": 300,
+  "cooperative_s": 270,
+  "sigterm_s": 280,
+  "sigkill_s": 288,
+  "max_additional_allocated_bytes": 536870912,
+  "min_cuda_free_bytes": 1073741824,
+  "batch": 1,
+  "heads": 2,
+  "key_dim": 32,
+  "value_dim": 32,
+  "T": [
+    16,
+    64,
+    128,
+    256
+  ],
+  "chunk_size": 64,
+  "dtypes": [
+    "fp32",
+    "bf16"
+  ],
+  "qkv_dtype": "per case",
+  "g_beta_state_dtype": "float32",
+  "scale": 1.0,
+  "state_layout": "B,H,K,V",
+  "beta_precomputed": true,
+  "internal_beta_sigmoid": false,
+  "allow_neg_eigval_flag": false,
+  "tolerances": {
+    "fp32": {
+      "recurrent": {
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "chunk": {
+        "atol": 0.0005,
+        "rtol": 0.003
+      },
+      "gradient": {
+        "atol": 2e-06,
+        "rtol": 0.02
+      }
+    },
+    "bf16": {
+      "recurrent": {
+        "atol": 0.004,
+        "rtol": 0.03
+      },
+      "chunk": {
+        "atol": 0.015,
+        "rtol": 0.05
+      },
+      "gradient": {
+        "atol": 2e-05,
+        "rtol": 0.08
+      }
+    }
+  },
+  "environment": {
+    "FLA_DISABLE_BACKEND_DISPATCH": "1",
+    "FLA_TILELANG": "0",
+    "FLA_GLUON": "0",
+    "FLA_USE_TMA": "0",
+    "FLA_USE_FAST_OPS": "0",
+    "TRITON_F32_DEFAULT": "ieee",
+    "FLA_CACHE_MODE": "disabled"
+  },
+  "matrix": [
+    {
+      "id": "fp32_T16_unit_zero",
+      "dtype": "fp32",
+      "T": 16,
+      "regime": "unit",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T16_unit_nonzero",
+      "dtype": "fp32",
+      "T": 16,
+      "regime": "unit",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T16_negative_zero",
+      "dtype": "fp32",
+      "T": 16,
+      "regime": "negative",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T16_negative_nonzero",
+      "dtype": "fp32",
+      "T": 16,
+      "regime": "negative",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T64_unit_zero",
+      "dtype": "fp32",
+      "T": 64,
+      "regime": "unit",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T64_unit_nonzero",
+      "dtype": "fp32",
+      "T": 64,
+      "regime": "unit",
+      "state": "nonzero",
+      "gradient": true
+    },
+    {
+      "id": "fp32_T64_negative_zero",
+      "dtype": "fp32",
+      "T": 64,
+      "regime": "negative",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T64_negative_nonzero",
+      "dtype": "fp32",
+      "T": 64,
+      "regime": "negative",
+      "state": "nonzero",
+      "gradient": true
+    },
+    {
+      "id": "fp32_T128_unit_zero",
+      "dtype": "fp32",
+      "T": 128,
+      "regime": "unit",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T128_unit_nonzero",
+      "dtype": "fp32",
+      "T": 128,
+      "regime": "unit",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T128_negative_zero",
+      "dtype": "fp32",
+      "T": 128,
+      "regime": "negative",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T128_negative_nonzero",
+      "dtype": "fp32",
+      "T": 128,
+      "regime": "negative",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T256_unit_zero",
+      "dtype": "fp32",
+      "T": 256,
+      "regime": "unit",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T256_unit_nonzero",
+      "dtype": "fp32",
+      "T": 256,
+      "regime": "unit",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T256_negative_zero",
+      "dtype": "fp32",
+      "T": 256,
+      "regime": "negative",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "fp32_T256_negative_nonzero",
+      "dtype": "fp32",
+      "T": 256,
+      "regime": "negative",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T16_unit_zero",
+      "dtype": "bf16",
+      "T": 16,
+      "regime": "unit",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T16_unit_nonzero",
+      "dtype": "bf16",
+      "T": 16,
+      "regime": "unit",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T16_negative_zero",
+      "dtype": "bf16",
+      "T": 16,
+      "regime": "negative",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T16_negative_nonzero",
+      "dtype": "bf16",
+      "T": 16,
+      "regime": "negative",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T64_unit_zero",
+      "dtype": "bf16",
+      "T": 64,
+      "regime": "unit",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T64_unit_nonzero",
+      "dtype": "bf16",
+      "T": 64,
+      "regime": "unit",
+      "state": "nonzero",
+      "gradient": true
+    },
+    {
+      "id": "bf16_T64_negative_zero",
+      "dtype": "bf16",
+      "T": 64,
+      "regime": "negative",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T64_negative_nonzero",
+      "dtype": "bf16",
+      "T": 64,
+      "regime": "negative",
+      "state": "nonzero",
+      "gradient": true
+    },
+    {
+      "id": "bf16_T128_unit_zero",
+      "dtype": "bf16",
+      "T": 128,
+      "regime": "unit",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T128_unit_nonzero",
+      "dtype": "bf16",
+      "T": 128,
+      "regime": "unit",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T128_negative_zero",
+      "dtype": "bf16",
+      "T": 128,
+      "regime": "negative",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T128_negative_nonzero",
+      "dtype": "bf16",
+      "T": 128,
+      "regime": "negative",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T256_unit_zero",
+      "dtype": "bf16",
+      "T": 256,
+      "regime": "unit",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T256_unit_nonzero",
+      "dtype": "bf16",
+      "T": 256,
+      "regime": "unit",
+      "state": "nonzero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T256_negative_zero",
+      "dtype": "bf16",
+      "T": 256,
+      "regime": "negative",
+      "state": "zero",
+      "gradient": false
+    },
+    {
+      "id": "bf16_T256_negative_nonzero",
+      "dtype": "bf16",
+      "T": 256,
+      "regime": "negative",
+      "state": "nonzero",
+      "gradient": false
+    }
+  ],
+  "memory_estimates": [
+    {
+      "T": 16,
+      "qkv_itemsize": 4,
+      "payload_bytes": 33024,
+      "modelled_workspace_adjoint_bytes": 327680,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403013888
+    },
+    {
+      "T": 16,
+      "qkv_itemsize": 2,
+      "payload_bytes": 24832,
+      "modelled_workspace_adjoint_bytes": 327680,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403005696
+    },
+    {
+      "T": 64,
+      "qkv_itemsize": 4,
+      "payload_bytes": 82944,
+      "modelled_workspace_adjoint_bytes": 1114112,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403850240
+    },
+    {
+      "T": 64,
+      "qkv_itemsize": 2,
+      "payload_bytes": 50176,
+      "modelled_workspace_adjoint_bytes": 1114112,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403817472
+    },
+    {
+      "T": 128,
+      "qkv_itemsize": 4,
+      "payload_bytes": 149504,
+      "modelled_workspace_adjoint_bytes": 2228224,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 405030912
+    },
+    {
+      "T": 128,
+      "qkv_itemsize": 2,
+      "payload_bytes": 83968,
+      "modelled_workspace_adjoint_bytes": 2228224,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 404965376
+    },
+    {
+      "T": 256,
+      "qkv_itemsize": 4,
+      "payload_bytes": 282624,
+      "modelled_workspace_adjoint_bytes": 4456448,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 407392256
+    },
+    {
+      "T": 256,
+      "qkv_itemsize": 2,
+      "payload_bytes": 151552,
+      "modelled_workspace_adjoint_bytes": 4456448,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 407261184
+    }
+  ],
+  "execution_authorized": true,
+  "design_status": "APPROVED_MEMORY_AMENDMENT_PENDING_REVIEW",
+  "proposed_additional_allocated_bytes": 536870912,
+  "gradient_relative_l2_limit": {
+    "fp32": 0.02,
+    "bf16": 0.08
+  },
+  "max_campaigns": 1,
+  "old_protocol": "../../PROTOCOL.md",
+  "expected_versions": {
+    "torch": "2.13.0",
+    "triton": "3.7.1",
+    "numpy": "2.5.4"
+  },
+  "expected_runtime_torch": "2.13.0+cu130",
+  "external_query_timeout_s": 3
+}

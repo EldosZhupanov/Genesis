@@ -1,0 +1,26 @@
+................F..                                                      [100%]
+=================================== FAILURES ===================================
+____________ test_final_observations_after_worker_cleanup_deadline _____________
+
+tmp_path = PosixPath('/tmp/a002_final_cpu_008/test_final_observations_after_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x783050dfd070>
+
+    def test_final_observations_after_worker_cleanup_deadline(tmp_path,monkeypatch):
+        s=a.Supervisor(tmp_path/'run',budget=1,work=.1,cleanup=.2)
+        real=os.execvpe
+        def fake_nv(file,argv,env):return real(sys.executable,py('print("NV mock")'),env)
+        monkeypatch.setattr(a.os,'execvpe',fake_nv)
+        try:
+            s.closed=True
+            s.cleanup_end=s.started-.1 # emulate entering final observations after288s
+            for _ in range(2):
+                data=s.execute(['/usr/lib/wsl/lib/nvidia-smi'],'after',timeout=.2,final=True)
+                assert 'NV mock' in data['stdout']
+>           assert not s.owned
+E           assert not {102876, 102877}
+E            +  where {102876, 102877} = <tools.foundation_kernel003_a002.Supervisor object at 0x783050dfc0b0>.owned
+
+tests/test_foundation_kernel003_a002.py:163: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_foundation_kernel003_a002.py::test_final_observations_after_worker_cleanup_deadline
+1 failed, 18 passed in 2.93s

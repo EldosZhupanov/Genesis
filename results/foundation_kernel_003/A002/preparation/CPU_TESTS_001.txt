@@ -1,0 +1,27 @@
+...........F                                                             [100%]
+=================================== FAILURES ===================================
+________________________ test_exec_error_logs_and_stops ________________________
+
+tmp_path = PosixPath('/tmp/a002_new_tests/test_exec_error_logs_and_stops0')
+
+    def test_exec_error_logs_and_stops(tmp_path):
+        s=sup(tmp_path)
+        try:
+            with pytest.raises(RuntimeError):s.execute(['/definitely/missing/a002'],'missing',timeout=.5)
+>           assert 'FileNotFoundError' in (s.output/'001_missing.stderr').read_text()
+E           AssertionError: assert 'FileNotFoundError' in ''
+E            +  where '' = read_text()
+E            +    where read_text = (PosixPath('/tmp/a002_new_tests/test_exec_error_logs_and_stops0/run') / '001_missing.stderr').read_text
+E            +      where PosixPath('/tmp/a002_new_tests/test_exec_error_logs_and_stops0/run') = <tools.foundation_kernel003_a002.Supervisor object at 0x766d9faf73b0>.output
+
+tests/test_foundation_kernel003_a002.py:117: AssertionError
+----------------------------- Captured stderr call -----------------------------
+Traceback (most recent call last):
+  File "/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py", line 141, in execute
+    os.execvpe(argv[0],list(argv),env or dict(os.environ))
+  File "<frozen os>", line 618, in execvpe
+  File "<frozen os>", line 632, in _execvpe
+FileNotFoundError: [Errno 2] No such file or directory: '/definitely/missing/a002'
+=========================== short test summary info ============================
+FAILED tests/test_foundation_kernel003_a002.py::test_exec_error_logs_and_stops
+1 failed, 11 passed in 1.43s

@@ -1,0 +1,2 @@
+# Preserve exact pytest output, including whitespace in traceback separators.
+CPU_TESTS_*.txt -whitespace

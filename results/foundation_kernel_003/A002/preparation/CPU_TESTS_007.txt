@@ -1,0 +1,40 @@
+................F..                                                      [100%]
+=================================== FAILURES ===================================
+____________ test_final_observations_after_worker_cleanup_deadline _____________
+
+tmp_path = PosixPath('/tmp/a002_final_cpu_007/test_final_observations_after_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7d6c281fd190>
+
+    def test_final_observations_after_worker_cleanup_deadline(tmp_path,monkeypatch):
+        s=a.Supervisor(tmp_path/'run',budget=1,work=.1,cleanup=.2)
+        real=os.execvpe
+        def fake_nv(file,argv,env):return real(sys.executable,py('print("NV mock")'),env)
+        monkeypatch.setattr(a.os,'execvpe',fake_nv)
+        try:
+            s.closed=True
+>           time.sleep(.25)
+
+tests/test_foundation_kernel003_a002.py:159: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tools.foundation_kernel003_a002.Supervisor object at 0x7d6c281fcfe0>
+_ = (14, <frame at 0x7d6c282382c0, file '/home/eldos/genesis_lab/tests/test_foundation_kernel003_a002.py', line 164, code test_final_observations_after_worker_cleanup_deadline>)
+
+    def alarm(self,*_):
+        if time.monotonic()>=self.hard_end:
+            # Terminal emergency path cannot be swallowed by broad exception
+            # handling or resume final writes after the one-shot timer fires.
+            for pid in self.owned:
+                for kill in (os.killpg,os.kill):
+                    try:kill(pid,signal.SIGKILL)
+                    except OSError:pass
+            try:os.write(self.emergency_fd,b'{"event":"HARD_DEADLINE","exit_code":124}\n')
+            except OSError:pass
+            os._exit(124)
+>       raise TimeoutError('Absolute supervisor/observation deadline')
+E       TimeoutError: Absolute supervisor/observation deadline
+
+tools/foundation_kernel003_a002.py:99: TimeoutError
+=========================== short test summary info ============================
+FAILED tests/test_foundation_kernel003_a002.py::test_final_observations_after_worker_cleanup_deadline
+1 failed, 18 passed in 2.86s

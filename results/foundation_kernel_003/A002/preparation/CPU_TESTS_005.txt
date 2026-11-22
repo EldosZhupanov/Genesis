@@ -1,0 +1,21 @@
+.F..............                                                         [100%]
+=================================== FAILURES ===================================
+___________________ test_timeout_before_worker_and_no_retry ____________________
+
+tmp_path = PosixPath('/tmp/a002_final_cpu_005/test_timeout_before_worker_and0')
+
+    def test_timeout_before_worker_and_no_retry(tmp_path):
+        s=sup(tmp_path)
+        try:
+            with pytest.raises(TimeoutError):s.execute(py('import time;time.sleep(4)'),'query',timeout=.2)
+            with pytest.raises(RuntimeError):s.execute(py('pass'),'worker',worker=True)
+>           assert not s.worker_started and s.counter==1 and not s.owned
+E           assert (not False and 1 == 1 and not {101384})
+E            +  where False = <tools.foundation_kernel003_a002.Supervisor object at 0x7bd2ac690b60>.worker_started
+E            +  and   1 = <tools.foundation_kernel003_a002.Supervisor object at 0x7bd2ac690b60>.counter
+E            +  and   {101384} = <tools.foundation_kernel003_a002.Supervisor object at 0x7bd2ac690b60>.owned
+
+tests/test_foundation_kernel003_a002.py:28: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_foundation_kernel003_a002.py::test_timeout_before_worker_and_no_retry
+1 failed, 15 passed in 2.38s

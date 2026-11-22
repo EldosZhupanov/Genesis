@@ -1,0 +1,19 @@
+{
+  "scope": "CPU preparation only; zero GDN GPU campaigns",
+  "failures_retained": [
+    "CPU_TESTS_001.txt: 11PASS/1FAIL, child exec traceback bypassed raw fd2; fixed os.write",
+    "CPU_TESTS_FINAL.txt and independent review: cleanup reserve exhausted in shortened mock; fixed reserve/removal of sleep",
+    "CPU_TESTS_006/007: final-phase mock hit prior work timer; corrected mock setup",
+    "CPU_TESTS_008: final-observation cleanup used fixed1s margin with1s mockbudget; fixed hard_end clipping"
+  ],
+  "independent_findings_resolved": [
+    "finish log and summary previously outside hard timer; saved reviewer counterexample .451533s at .3s budget",
+    "one-shot hard alarm could be swallowed; now terminal _exit124 marker plus owned child cleanup",
+    "after observations reverted to expired288s timer; persistent final phase",
+    "stdout/stderr read outside query deadline; now included",
+    "ordinary Path.write_text not fsynced; A002 atomic/fsynced writer"
+  ],
+  "final_new_cpu_tests": "19PASS2.77s",
+  "inherited_cpu_tests": "29PASS9.10s",
+  "gate_status": "PENDING_INDEPENDENT_PASS_PRE_RUN"
+}
