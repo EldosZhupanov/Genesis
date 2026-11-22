@@ -1,0 +1,12 @@
+{
+  "sha256": {
+    "results/foundation_kernel_missing_001/INDEPENDENT_DESIGN_REVIEW.json": "713599de2d4c784b309182516be55c5d10c34c0ba40ea8b8e468c0915fddd93c",
+    "results/foundation_kernel_missing_001/README.md": "8ab2e3a7fb81c86f4149f5ed65e39410ec5bdd18cdd0e553b3f7d4721b3b853d",
+    "results/foundation_kernel_missing_001/STATUS.json": "15b820989dba4f2b418dfae4637606e3da86a30827da40a39758ef85a490673d",
+    "results/foundation_kernel_missing_001/metadata.json": "0f3dd19171d90272b010a20d0a1eececf352c40d835333c2523b5b3b124e9b5d",
+    "results/foundation_kernel_missing_001/preparation/.gitattributes": "5b691fe2a7ea4c907caa7921ec865954e9c67f84c9e0cab5e7a3599781244652",
+    "results/foundation_kernel_missing_001/preparation/CPU_TESTS_001.txt": "e415bcdfd27ac3232e9d518d54b2724aeac0713b5c00e00563f9a2c33d4c4e6c",
+    "results/foundation_kernel_missing_001/preparation/CPU_TESTS_002.txt": "99af8ac30b4f087d07c19e2e73c53438de6e2a8a92d1123edea0cd249aa7d40b",
+    "results/foundation_kernel_missing_001/preparation/DESCENDANT_OBSERVATION.json": "0a23141cd94d45e9e8617ea6d74e9708f8059a8f73ad4f5685412debb3b64733"
+  }
+}
