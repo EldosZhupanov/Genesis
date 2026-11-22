@@ -1,0 +1,7 @@
+{
+  "exit_code": 2,
+  "outer_time": "real 280.96\nuser 261.25\nsys 18.40\n",
+  "capture_directory": "/tmp/genesis_a002_execution_20261122_Cux52f",
+  "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python tools/foundation_kernel003_a002.py run --output results/foundation_kernel_003/A002/run001",
+  "gpu_retry_performed": false
+}

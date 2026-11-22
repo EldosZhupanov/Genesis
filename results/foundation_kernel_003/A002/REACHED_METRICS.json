@@ -1,0 +1,235 @@
+{
+  "stages": {
+    "torch_imported": 1,
+    "cuda_bytes": 285,
+    "allocator_bytes": 285,
+    "device": 1,
+    "allocator_reserved_limit": 1,
+    "allocation_pass": 1,
+    "witness": 250,
+    "SDPA_pass": 1,
+    "dependencies_verified": 1,
+    "FLA_imported": 1,
+    "operator_begin": 249,
+    "compiler_begin": 57,
+    "compiler_end": 56,
+    "operator_end": 249,
+    "comparison": 192,
+    "case_pass": 32,
+    "matrix_pass": 2
+  },
+  "cases": [
+    {
+      "kind": "recurrent",
+      "case": "fp32_T16_unit_zero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T16_unit_nonzero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T16_negative_zero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T16_negative_nonzero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T64_unit_zero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T64_unit_nonzero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T64_negative_zero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T64_negative_nonzero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T128_unit_zero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T128_unit_nonzero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T128_negative_zero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T128_negative_nonzero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T256_unit_zero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T256_unit_nonzero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T256_negative_zero"
+    },
+    {
+      "kind": "recurrent",
+      "case": "fp32_T256_negative_nonzero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T16_unit_zero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T16_unit_nonzero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T16_negative_zero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T16_negative_nonzero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T64_unit_zero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T64_unit_nonzero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T64_negative_zero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T64_negative_nonzero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T128_unit_zero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T128_unit_nonzero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T128_negative_zero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T128_negative_nonzero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T256_unit_zero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T256_unit_nonzero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T256_negative_zero"
+    },
+    {
+      "kind": "chunk",
+      "case": "fp32_T256_negative_nonzero"
+    }
+  ],
+  "matrices": [
+    {
+      "dtype": "fp32",
+      "kind": "recurrent",
+      "monotonic_ns": 2820609165718,
+      "pid": 110385,
+      "source": "worker",
+      "stage": "matrix_pass"
+    },
+    {
+      "dtype": "fp32",
+      "kind": "chunk",
+      "monotonic_ns": 3007523856814,
+      "pid": 110385,
+      "source": "worker",
+      "stage": "matrix_pass"
+    }
+  ],
+  "comparisons": 192,
+  "comparison_failures": [],
+  "max_comparison_abs": 0.0005686300261931176,
+  "max_tolerance_ratio": 0.825949250103334,
+  "observed_peak_allocated_bytes": 268548608,
+  "observed_peak_reserved_bytes": 270532608,
+  "min_observed_cuda_free_bytes": 4510973952,
+  "last_memory_where": "fp32_T64_unit_nonzero/gradient_forward",
+  "compiler_completed_calls": 56,
+  "compiler_completed_seconds": 243.61920519799878,
+  "compiler_begin_calls": 57,
+  "operator_ended": 249,
+  "operator_began": 249,
+  "last_operator": {
+    "dtypes": [
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32"
+    ],
+    "kind": "chunk",
+    "monotonic_ns": 3007530946277,
+    "pid": 110385,
+    "shapes": [
+      [
+        1,
+        64,
+        2,
+        32
+      ],
+      [
+        1,
+        64,
+        2,
+        32
+      ],
+      [
+        1,
+        64,
+        2,
+        32
+      ],
+      [
+        1,
+        64,
+        2
+      ],
+      [
+        1,
+        64,
+        2
+      ],
+      [
+        1,
+        2,
+        32,
+        32
+      ]
+    ],
+    "source": "worker",
+    "stage": "operator_begin",
+    "tag": "fp32_T64_unit_nonzero/gradient_forward"
+  },
+  "worker_spawns": 1
+}

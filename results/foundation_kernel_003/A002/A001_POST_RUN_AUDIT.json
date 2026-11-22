@@ -1,0 +1,29 @@
+{
+  "audit": "PASS",
+  "scope": "Retention/chronology/protection only; no GPU numerical witnesses",
+  "frozen_git_commit": "d0fabeffccde5d23a59fc4433324dc004fe6d224",
+  "source_hashes": 49,
+  "protected_hashes": 524,
+  "overall": "PARTIAL",
+  "gpu_workers_spawned": 0,
+  "gpu_operator_cases": 0,
+  "parent_elapsed_s": 2.165812110000843,
+  "first_smi_observed_wall_s": 1.6095471839998936,
+  "first_smi_timeout_s": 1,
+  "external_gpu": {
+    "uuid": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33",
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "driver_version": "591.62",
+    "memory.total": "6141",
+    "memory.used": "0",
+    "memory.free": "5920"
+  },
+  "temperature_C": 51.0,
+  "clock_sm_MHz": 1755.0,
+  "clock_mem_MHz": 7000.0,
+  "instantaneous_power_W": 11.18,
+  "CUDA_free_bytes": null,
+  "allocator_peak_bytes": null,
+  "kernel_latency": null,
+  "compilation_time": null
+}

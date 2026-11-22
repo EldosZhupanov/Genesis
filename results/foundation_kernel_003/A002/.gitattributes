@@ -1,0 +1,4 @@
+# Preserve raw subprocess/compiler bytes, including incidental whitespace.
+*.log -whitespace
+run001/*.stderr -whitespace
+run001/*.stdout -whitespace
