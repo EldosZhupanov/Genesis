@@ -1,0 +1,17 @@
+{
+  "status": {
+    "CUDA_EXECUTION": "PASS",
+    "FLA_IMPORT": "PASS",
+    "RECURRENT_KERNEL": "PASS",
+    "CHUNK_KERNEL": "PASS",
+    "GRADIENTS": "NOT_TESTED",
+    "BF16": "NOT_TESTED",
+    "MEMORY_BUDGET": "NOT_TESTED",
+    "OVERALL_KERNEL_GATE": "PARTIAL"
+  },
+  "scope": "RECURRENT/CHUNK PASS applies only to full FP32 matrix, not BF16 or backward",
+  "basis": "Independent CPU recomputation of saved GPU witnesses and durable events; raw parent missing-worker placeholders left unchanged",
+  "memory_scope": "Snapshots satisfy limits; final/lifetime verification missing after timeout",
+  "campaigns": 1,
+  "retry": false
+}

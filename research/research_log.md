@@ -242,3 +242,13 @@ Oneclaimretained;noautomaticretry,nofurtherGPUprobes/nooptimizer/training/push.
 524oldhashesintact;independent49source+10reviewhashes andchronologyPASS.
 See FOUNDATION_KERNEL_GATE_003_A001.md andnextA002proposal3squerieswithsame
 resourcecontract,CPUparentmocks,freshreviewandnewexplicitcampaignauthorization.
+
+
+## 2026-11-22 — FOUNDATION KERNEL003 A002, first canonical GDN GPU evidence
+
+Oneauthorizedcampaign after environment recovery/source-bound independentreview.
+BothFP32forwardmatrices16eachPASS onRTX4050SM89; independentCPUscan/triangular
+audit250witnessesPASS. OverallPARTIAL: workdeadline interrupted backward JIT.
+Completed compiler wall243.619s, outerlaunch280.96s. No gradients/BF16/steady
+timing/finalmemory qualification. Preserve consumedclaim/raw7561f70 andA001.
+No advantage claim or modelGate004; missing-stage proposal needs new authorization.

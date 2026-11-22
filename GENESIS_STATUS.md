@@ -325,3 +325,18 @@ Transformer переносу связок и правилу latest-write-wins? �
 34,393125 с; primary 256/256, query pairs 64/64; **unseen bindings 0/78,
 overwritten key 17/64**; CPU replay 1280/1280 PASS. Узкая квалификация пройдена,
 общее правило не квалифицировано. [12-section handoff](experiments/EXP-002/BUILDER_HANDOFF.md).
+
+
+## 2026-11-22 — A002 actual GPU campaign: PARTIAL
+
+Environment recovered: canonical write+fsyncPASS, RTX4050SM89 CUDAavailableTrue.
+A001 dirty work preserved as291f079/3bf5c7a. SourceR0014a9ed65, independent
+PASS_PRE_RUNf29de69 (20CPUtests independentlyPASS), raw7561f70. Exactly1campaign,
+outer280.96s, parent280.512410104s; stopped at workdeadline during backward JIT.
+FP32recurrent/chunk full matrices16eachPASS;192comparisonsPASS. Independent
+CPUrecompute250GPUwitnesses/2oraclesPASS;maxabs rec5.113856261e-7,
+chunk5.686300262e-4 within frozen mixed tolerance. GRADIENTS/BF16/steady timing
+NOT_TESTED; memoryqualificationNOT_TESTED withoutfinal/lifetime observation.
+Maxsavedpeakallocated268548608/reserved270532608bytes,minfree4510973952.
+Source/protected/rawhashes intact; A001 remainsPARTIAL. A002claimconsumed,
+no retry/training/optimizer/Gate004/push. See new A002report andnextsteps.

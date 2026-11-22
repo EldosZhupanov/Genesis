@@ -1,0 +1,38 @@
+{
+  "audit": "PASS",
+  "scope": "Saved FP32 forward evidence only; no GPU re-execution",
+  "source_hashes": 57,
+  "protected_hashes": 546,
+  "raw_hashes": 482,
+  "witness_files": 250,
+  "oracle_pairs": 249,
+  "tensor_comparisons": 490,
+  "max_abs_error": 0.0005686300261931176,
+  "max_tolerance_ratio": 0.8430745616831312,
+  "max_abs_by_kind": {
+    "recurrent": 5.113856261229621e-07,
+    "chunk": 0.0005686300261931176
+  },
+  "outer_wall_s": 280.96,
+  "parent_elapsed_s": 280.5049347879999,
+  "observed_peak_allocated_bytes": 268548608,
+  "observed_peak_reserved_bytes": 270532608,
+  "min_observed_cuda_free_bytes": 4510973952,
+  "final_peak_known": false,
+  "steady_latency_available": false,
+  "status": {
+    "CUDA_EXECUTION": "PASS",
+    "FLA_IMPORT": "PASS",
+    "RECURRENT_KERNEL": "PASS",
+    "CHUNK_KERNEL": "PASS",
+    "GRADIENTS": "NOT_TESTED",
+    "BF16": "NOT_TESTED",
+    "MEMORY_BUDGET": "NOT_TESTED",
+    "OVERALL_KERNEL_GATE": "PARTIAL"
+  },
+  "component_scope": "RECURRENT/CHUNK PASS applies only to full FP32 matrix, not BF16 or backward",
+  "first_obstacle": "Absolute parent work deadline while first backward JIT compilation was in progress",
+  "cuda_initialized": false,
+  "fla_imported": false,
+  "triton_imported": false
+}
