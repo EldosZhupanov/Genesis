@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "results/foundation_fp32_backward_001/CAMPAIGN_CLAIM.json": "c57e650a6d0c7e83923c2de96358eb481dd4e88a8e1710bf1d4883758d5281f9",
+    "results/foundation_fp32_backward_001/LAUNCH_EXIT.json": "ccb0ac93326841f6f887e5953cbc30daae4b9431e2adeaf140e59fad614c27fd",
+    "results/foundation_fp32_backward_001/LAUNCH_exit_code.txt": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+    "results/foundation_fp32_backward_001/LAUNCH_outer_time.txt": "8cccdaebc66eb434a120d0e32b81f6806b7ec0cd4de9098fb20f82bf95fd90e7",
+    "results/foundation_fp32_backward_001/LAUNCH_stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_001/LAUNCH_stdout.log": "c85cfeb5690a450d7ae396a0450300028c6b86e058cf18de193fea969c9a7264",
+    "results/foundation_fp32_backward_001/run001/001_before_device.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_001/run001/001_before_device.stdout": "95d237c41be1d19a8f6ca2aed03df9cf041be80cdbff06c0b5d469ac08b67531",
+    "results/foundation_fp32_backward_001/run001/002_after_device.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_001/run001/002_after_device.stdout": "95d237c41be1d19a8f6ca2aed03df9cf041be80cdbff06c0b5d469ac08b67531",
+    "results/foundation_fp32_backward_001/run001/003_after_thermal.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_001/run001/003_after_thermal.stdout": "9268c83e1c320b23be681ced9b9247eeaf14c8a678ca795867d98b51661e95c1",
+    "results/foundation_fp32_backward_001/run001/HARD_DEADLINE.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_001/run001/SUMMARY.json": "170cd75818c793a038986a9c1f29a44a973cb5211d9d6e0eeab66b3654c1e449",
+    "results/foundation_fp32_backward_001/run001/WATCHDOG.json": "66c37984fdbed2a1dd5a5b928ddf5e255de6580bce9d5476f90d43cd5f5af5fe",
+    "results/foundation_fp32_backward_001/run001/metadata.json": "3e09878b9de3d2c16cee251a0025905234904ee995359ecd15c9ad4dd8c42108",
+    "results/foundation_fp32_backward_001/run001/parent.jsonl": "93c7ad1bf32770369047a19a70ddbbe57353510f420f5db5c28fce85a4ee1ffb"
+  }
+}

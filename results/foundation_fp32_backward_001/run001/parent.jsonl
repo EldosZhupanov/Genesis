@@ -1,0 +1,12 @@
+{"event": "start", "monotonic": 7948.927764286, "elapsed_s": 0.002826775000357884, "budget": 300, "work": 280, "cleanup": 288}
+{"event": "spawn", "monotonic": 7948.951101626, "elapsed_s": 0.02616845300053683, "name": "before_device", "pid": 235450, "argv": ["/usr/lib/wsl/lib/nvidia-smi", "--query-gpu=uuid,name,driver_version,memory.total,memory.used,memory.free", "--format=csv,noheader,nounits"]}
+{"event": "cleanup_settled", "monotonic": 7951.869456079, "elapsed_s": 2.944518589000836, "pid": 235450, "seconds": 0.018704738999986148, "zombie_members": []}
+{"event": "spawn", "monotonic": 7951.892212693, "elapsed_s": 2.967279511000015, "name": "after_device", "pid": 235467, "argv": ["/usr/lib/wsl/lib/nvidia-smi", "--query-gpu=uuid,name,driver_version,memory.total,memory.used,memory.free", "--format=csv,noheader,nounits"]}
+{"event": "exit", "monotonic": 7953.975834656, "elapsed_s": 5.050897076000183, "name": "after_device", "pid": 235467, "exit_code": 0, "elapsed_command_s": 2.0859429769998314}
+{"event": "cleanup_settled", "monotonic": 7953.99673901, "elapsed_s": 5.071801470000537, "pid": 235467, "seconds": 0.00983152600019821, "zombie_members": []}
+{"event": "external", "monotonic": 7953.999835829, "elapsed_s": 5.074898239000504, "stage": "after", "kind": "device", "stdout": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33, NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141, 0, 5920\n", "stderr": ""}
+{"event": "spawn", "monotonic": 7954.014242655, "elapsed_s": 5.089309653000782, "name": "after_thermal", "pid": 235480, "argv": ["/usr/lib/wsl/lib/nvidia-smi", "--query-gpu=temperature.gpu,clocks.sm,clocks.mem,power.draw", "--format=csv,noheader,nounits"]}
+{"event": "exit", "monotonic": 7955.969245076, "elapsed_s": 7.04430747600054, "name": "after_thermal", "pid": 235480, "exit_code": 0, "elapsed_command_s": 1.959155658999407}
+{"event": "cleanup_settled", "monotonic": 7955.98989113, "elapsed_s": 7.064953529000377, "pid": 235480, "seconds": 0.00887618900014786, "zombie_members": []}
+{"event": "external", "monotonic": 7955.992649755, "elapsed_s": 7.067712144000325, "stage": "after", "kind": "thermal", "stdout": "58, 1755, 7000, 11.38\n", "stderr": ""}
+{"event": "finish", "monotonic": 7956.000409436, "elapsed_s": 7.075471945000572, "owned_remaining": [], "cleanup_errors": []}

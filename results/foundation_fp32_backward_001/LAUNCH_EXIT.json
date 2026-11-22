@@ -1,0 +1,7 @@
+{
+  "exit_code": 2,
+  "outer_wall_s": 8.44,
+  "outer_time": "real 8.44\nuser 0.70\nsys 1.00\n",
+  "scope": "One authorized FP32 campaign attempt; mandatory initial SMI timeout before GPUworker",
+  "retry": false
+}

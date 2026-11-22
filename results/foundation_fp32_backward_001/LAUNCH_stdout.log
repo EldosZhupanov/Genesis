@@ -1,0 +1,17 @@
+{
+  "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+  "FP32_BACKWARD": "NOT_TESTED",
+  "GRADIENTS": "NOT_TESTED",
+  "MEMORY": "PARTIAL",
+  "STEADY_TIMING": "NOT_TESTED",
+  "BF16": "NOT_TESTED",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "FP32_GATE": "PARTIAL",
+  "parent_first_error": {
+    "type": "TimeoutError",
+    "message": "Absolute supervisor/observation deadline",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 109, in limit\n    try:yield\n        ^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 201, in execute\n    time.sleep(.005)\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n"
+  },
+  "parent_elapsed_s": 7.110147293999944,
+  "cleanup_errors": []
+}

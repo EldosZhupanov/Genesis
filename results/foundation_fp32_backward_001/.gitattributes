@@ -1,0 +1,3 @@
+LAUNCH_*.log -whitespace
+run001/*.stdout -whitespace
+run001/*.stderr -whitespace
