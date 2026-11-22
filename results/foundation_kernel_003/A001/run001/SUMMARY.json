@@ -1,0 +1,12 @@
+{
+  "BF16": "NOT_TESTED",
+  "CHUNK_KERNEL": "NOT_TESTED",
+  "CUDA_EXECUTION": "NOT_TESTED",
+  "FLA_IMPORT": "NOT_TESTED",
+  "GRADIENTS": "NOT_TESTED",
+  "MEMORY_BUDGET": "NOT_TESTED",
+  "OVERALL_KERNEL_GATE": "PARTIAL",
+  "RECURRENT_KERNEL": "NOT_TESTED",
+  "error": "Missing worker summary; inspect durable journal",
+  "parent_watch_verified": false
+}

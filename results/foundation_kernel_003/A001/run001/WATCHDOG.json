@@ -1,0 +1,7 @@
+{
+  "SIGKILL": false,
+  "SIGTERM": false,
+  "budget_s": 300,
+  "elapsed_s": 2.165812110000843,
+  "external_error": "TimeoutExpired(['nvidia-smi', '--query-gpu=uuid,name,driver_version,memory.total,memory.used,memory.free', '--format=csv,noheader,nounits'], 1)"
+}

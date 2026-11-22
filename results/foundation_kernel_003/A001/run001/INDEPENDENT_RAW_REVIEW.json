@@ -1,0 +1,24 @@
+{
+  "reviewer": "/root/cuda002_reviewer",
+  "status": "PASS_RAW_RETENTION_AUDIT_NOT_KERNEL_PASS",
+  "verified": {
+    "source_hashes_current_and_frozen": 49,
+    "pre_run_review_hashes": 10,
+    "protected_files": 524,
+    "parent_events": 4,
+    "worker_spawned": false,
+    "Triton_cache_created": false
+  },
+  "observed": {
+    "overall": "PARTIAL",
+    "first_query_timeout_s": 1,
+    "first_query_wall_s": 1.6095471839998936,
+    "campaign_wall_s": 2.165812110000843,
+    "planned_cleanup_queries_successful": 2
+  },
+  "qualification": "All CUDA/FLA/kernel/gradient/BF16/memory qualification NOT_TESTED",
+  "cause": "Mandatory external observation deadline; underlying coldstartup/WSL/driver/scheduling cause unknown",
+  "next": "ProspectiveA002 with3s perquery boundedby globaldeadline;retain512/1024/300;CPUparent-pathmocks,freshreview,explicitnewauthorization",
+  "reviewer_gpu_or_native_queries": false,
+  "reviewer_fla_or_triton_imports": false
+}

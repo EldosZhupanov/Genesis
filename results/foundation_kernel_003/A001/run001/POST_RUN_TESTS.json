@@ -1,0 +1,6 @@
+{
+  "command": ".venv/bin/python -m pytest -q tests/test_audit_foundation_kernel003_a001.py",
+  "tests": 2,
+  "status": "PASS",
+  "scope": "CPU/stdlib only; falseGO tampercheck and no-substituted-GPUmeasurements"
+}

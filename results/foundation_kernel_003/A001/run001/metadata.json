@@ -1,0 +1,97 @@
+{
+  "OS": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "budget_s": 300,
+  "command": [
+    "tools/foundation_kernel003_a001.py",
+    "run",
+    "--output",
+    "results/foundation_kernel_003/A001/run001"
+  ],
+  "dependencies": {
+    "installed_versions": {
+      "numpy": "2.5.4",
+      "torch": "2.13.0",
+      "triton": "3.7.1"
+    },
+    "original_intake_sha256": "32c271629bd1b8e5995c77521fb386d2cd2c87bea6c367c1c5c564a1ef463e8c",
+    "packages": [
+      {
+        "package": "fla-core",
+        "records": 405,
+        "sha256": "b0708b70e0b119cd58a0a5146ea56cb175cef6ed969d8ac60267e3e077ce3ebd"
+      },
+      {
+        "package": "einops",
+        "records": 31,
+        "sha256": "54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193"
+      }
+    ]
+  },
+  "environment": {
+    "FLA_CACHE_MODE": "disabled",
+    "FLA_DISABLE_BACKEND_DISPATCH": "1",
+    "FLA_GLUON": "0",
+    "FLA_TILELANG": "0",
+    "FLA_USE_FAST_OPS": "0",
+    "FLA_USE_TMA": "0",
+    "TRITON_CACHE_DIR": "/home/eldos/.cache/genesis/foundation_kernel_003_deps/triton_kernel003_a001_run001",
+    "TRITON_F32_DEFAULT": "ieee"
+  },
+  "experiment": "FOUNDATION-KERNEL-003-A001",
+  "git_commit": "d0fabeffccde5d23a59fc4433324dc004fe6d224",
+  "git_dirty": false,
+  "proc_version": "Linux version 6.6.114.1-microsoft-standard-WSL2 (root@507f3e43091d) (gcc (GCC) 13.2.0, GNU ld (GNU Binutils) 2.41) #1 SMP PREEMPT_DYNAMIC Mon Dec  1 20:46:23 UTC 2025\n",
+  "python": "3.12.13 (main, May 10 2026, 19:30:01) [Clang 22.1.3 ]",
+  "source_sha256": {
+    "experiments/FOUNDATION-KERNEL-003/CONFIG.json": "ff1d9da92d19cc3de501f766f6302f3db9007d5cd0133c6860f3ff986b5fade3",
+    "experiments/FOUNDATION-KERNEL-003/DEPENDENCY_CHECK.json": "119d301f90777fb96046eb4720974891a37ee28cd8b1610dec61622018522015",
+    "experiments/FOUNDATION-KERNEL-003/INDEPENDENT_PREFLIGHT_REVIEW.json": "02a41b12e76eef0d22443aaa560d8a17b0ced437d5feebac5351f2aaf2035773",
+    "experiments/FOUNDATION-KERNEL-003/MEMORY_ESTIMATE.csv": "ce193a2b9a73b734b5b61a41076f47440c416d26048e3844972980de68d353a2",
+    "experiments/FOUNDATION-KERNEL-003/PRESERVED_FILES.json": "ffbdb93d98f05e193a5154902b14a65b3a5b5de6e6b5dcf7ad748f523c14c409",
+    "experiments/FOUNDATION-KERNEL-003/PROTOCOL.md": "8a524f9651e02f26501bd92161fe93f127e9f26f0b9eea6c6936a0d44eadc498",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/AMENDMENT.md": "ed735a3698c1f0b4ec47f28f1181f1cab6c0258ba3742fd76684bf900b676d05",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/CONFIG.json": "23cc715305428f20dd404742a893be21d6c4b4c09fff7199f27032e14ce5c2bc",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/CPU_PREFLIGHT.json": "e2989405eca6aac3e6aebfcc8906190dd88ccdd0c6b5835e44446f005dad96d6",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/CPU_TESTS.json": "5cbf66bd83225cd8ba675e198cab18af543376514226afe27ea0186eee3cec70",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/PRESERVED_FILES.json": "bce716b774e1720f9bba61e7829ba2517918ac541b2cedfc4b651c7b7baa8a99",
+    "experiments/FOUNDATION-KERNEL-003/amendments/A001/PRE_RUN_REVIEW.json": "cbc86ce80891ac9a50c26c3127fc44933d8f8f71f09775ed755a696b5209fc26",
+    "experiments/FOUNDATION-KERNEL-003/preflight/INDEX.json": "51995661179c3b5a422b98f998fda4c93c07ab36e22f1c720c676b09dd769b1d",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T128_negative_nonzero.pt": "f6303766effd6de07cc7d8e9dc0581c3ca58f7721a321a82faa1b3bc02c95428",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T128_negative_zero.pt": "6389d0b54b8f0643ea66b96cadfd07b7c639ef438a980a070ccd7b1f1163f504",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T128_unit_nonzero.pt": "19d02baf3716b3d750abfecae83030f8df67fcd12c696b9392399a9061783e62",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T128_unit_zero.pt": "22f2a17c0bcae23836e0ac754467cdb968a505bdbad6a5b1a22f75a5c3a391a7",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T16_negative_nonzero.pt": "1276f6a1b0d0e59ff252e9df01c3a790bdcfe5cc952a4296a7854d06820c8fd2",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T16_negative_zero.pt": "276d44e3a31a0a0daf13d9334658fa08b205bc9271653ad7ad776da0a374373d",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T16_unit_nonzero.pt": "4be8ba3f65c820e655bde0c80be2b469cdb786eb37e5b345709b4f3536c630f6",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T16_unit_zero.pt": "9ddf76bb7655f2a088d5057ce943f30f66087f8dab81cb75f6ba0d6fd34c9ba6",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T256_negative_nonzero.pt": "b8b5b49ccd4969b767b1912aff549219b60fa412965422e052bd31a6066ebcd9",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T256_negative_zero.pt": "4c288c3fd81de3386f2da96b1bc83d88f053f0996c167c91961734814c9f50c8",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T256_unit_nonzero.pt": "c00a347817b7f95718b66ca19d490e917087b6e0de7b23118070e5655770e6db",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T256_unit_zero.pt": "db943b393222eca8231e51e44b5e6b57d03c7a19e86426cfbf694983f588aa25",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T64_negative_nonzero.pt": "7a1cbf3f5b0a31850f0d4aa9d32b333aea4328b67d4db58c8eebc83ac7dc402f",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T64_negative_zero.pt": "9b338ebf1b8f19722648c5f321e1c851529bb2238ba10368dd7314fcf6b191b0",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T64_unit_nonzero.pt": "42e288c7c4e628dd86ac006618c0a1e0c4b92ee39bca5578f5d99b3b712b27a5",
+    "experiments/FOUNDATION-KERNEL-003/preflight/bf16_T64_unit_zero.pt": "58f011a60a1f6ae3babbc49b85ebad5aa37ca4a997ca89fb56de553e5e480d14",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T128_negative_nonzero.pt": "22f5229d3d1fbe92c85f0c898d93048cfcb468176da120dc4031aaf4c918d2c2",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T128_negative_zero.pt": "b1037952592704683869c7a97c81e82f8059dbb3d58b8722b3fb9416c60f6f2b",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T128_unit_nonzero.pt": "dc987970af3f51e6cbab1985b92627f30a9dc5a186e3d380eec8f2aaa2ffe469",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T128_unit_zero.pt": "514c25b72dd462cfb1f68e0287a79246939e4a915b08cdf11a17dc43b4be93ab",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T16_negative_nonzero.pt": "54473a078f94bbd147eb6ffeaba56bfee90cfa6664c5e404968899e62fada8b2",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T16_negative_zero.pt": "8c593336af4506f43217d48f63312352b2fd10b329bbec0d1277eab4cb7366b9",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T16_unit_nonzero.pt": "6208a77c08e871c7bd3fd184d47526f9014727b9f9ffeb8c3c50b47af74196d7",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T16_unit_zero.pt": "bfe228e2687925e8ef15289edd229d5d0069cc03dbd3d694bfd2d60c3979db3f",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T256_negative_nonzero.pt": "49514738bf8bf9114d5b245084d8c29473cb3d72acc84a3ecf66949be8f947cb",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T256_negative_zero.pt": "feeb55c27ffb152bb90617bda1f601692b40fd15153bfd83b40a2bf744965952",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T256_unit_nonzero.pt": "36e9f99061d5739258180a5441a63277d4e9bc12cc41fe0b0b665a9f43523865",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T256_unit_zero.pt": "29369272704822f9f3c92c82342daacbe6ad99df4da3be5a7c6db3e3e6a0ee97",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T64_negative_nonzero.pt": "c9b18b98093a8d78083370de7958a26837ef4d463797796fb94181eeae3459a3",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T64_negative_zero.pt": "c8edabb00eba4783e8672dad42ebcb50dda318b668da0e822f788946d6eb97b2",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T64_unit_nonzero.pt": "992a85f3db619371dae354ead8e0679aca4405785b8b86c8d34ddf571ba46f09",
+    "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T64_unit_zero.pt": "3562bfc4c5cb8c48f1c08979ea20bf352eae20fb5779ab1ed24415ea4d699eab",
+    "src/genesis/foundation_gdn.py": "24df643d8d355124f9fcf20e1e735b8a0d55aaeac6cf78ca3b14cbacc73a4f42",
+    "tools/audit_foundation_kernel003.py": "4af29dedb5d27b2ba84600ae88ab3e3ff383a27b766ed3882985bc83ffeb4f65",
+    "tools/foundation_kernel003.py": "665618205017d05cf85dde07480bfbd8c732ab6565b7fc1b9c2b44991ad71629",
+    "tools/foundation_kernel003_a001.py": "c2be67a54174999dafead21b258f55fe0d3bb3e04121f9a3f7a033560014f193"
+  },
+  "started_UTC": "2026-11-19T10:30:56Z"
+}
