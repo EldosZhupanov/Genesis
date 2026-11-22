@@ -252,3 +252,15 @@ audit250witnessesPASS. OverallPARTIAL: workdeadline interrupted backward JIT.
 Completed compiler wall243.619s, outerlaunch280.96s. No gradients/BF16/steady
 timing/finalmemory qualification. Preserve consumedclaim/raw7561f70 andA001.
 No advantage claim or modelGate004; missing-stage proposal needs new authorization.
+
+
+## 2026-11-22 — FOUNDATION-KERNEL-MISSING-001: GO_DESIGN_ONLY
+
+Read-only A002cache/dependency/preservation review completed.56completeSM89groups,
+462filehashes; unfinisheddqkwg excluded, noBF16binaries. FullT64minimalclosure
+≈73newcompilecandidates; historical-mean scenario337.575s, independent resource
+review rejected realistic fit300s. NoGPUcampaign/claim/cachewrite or budgetraise.
+CPUpreflight4cases/twooracles/sixgradientspass; firstCPUtests28pass1failure retained
+(immediatedescendantstateR), addedboundedobserver, next30pass3.54s, independent
+30pass3.31s. No frozenA002test/supervisor edits. FullprimitivePARTIAL/Gate004NO-GO.
+Proposalonly: newFP32-onlygradient+memory+timing protocol, separateapproval/review.

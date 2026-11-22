@@ -1,0 +1,19 @@
+{
+  "experiment": "FOUNDATION-KERNEL-MISSING-001",
+  "design": "GO_DESIGN_ONLY",
+  "execution_authorized": false,
+  "new_gpu_campaigns": 0,
+  "new_claim_created": false,
+  "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+  "FP32_BACKWARD": "NOT_TESTED",
+  "GRADIENTS": "NOT_TESTED",
+  "BF16_FORWARD": "NOT_TESTED",
+  "BF16_BACKWARD": "NOT_TESTED",
+  "MEMORY_BUDGET": "NOT_TESTED",
+  "STEADY_LATENCY": "NOT_TESTED",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "MODEL_AB_GATE004": "NO-GO",
+  "reason": "Independent prospective resource review rejects realistic full-stage fit within300s; unchanged512MiB allocated/1024MiB remainingfree limits",
+  "cache_runtime_hit_miss": "NOT_TESTED",
+  "cache_modified": false
+}

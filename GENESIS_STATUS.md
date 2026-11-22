@@ -1,3 +1,26 @@
+# FOUNDATION KERNEL MISSING-STAGES001 — 2026-11-22
+
+**GO_DESIGN_ONLY: no new GPU campaign. Cumulative primitive gate stays PARTIAL.**
+
+[Report](research/FOUNDATION_KERNEL_MISSING_STAGES_001.md),
+[protocol](experiments/FOUNDATION-KERNEL-MISSING-001/PROTOCOL.md),
+[evidence](results/foundation_kernel_missing_001/README.md),
+[next proposal](research/FOUNDATION_KERNEL_MISSING_STAGES_NEXT_STEPS_001.md).
+
+A002FP32forward inherited intact. Static cache462files/56completegroups,
+8autotune/456eligible/6excluded. BF16cold,FP32backwardpartialcache. Fullremaining
+matrix≈73newcompilecandidates; mean-based337.6s vs300s budget, independentreview
+rejectsexecution. No cachewrites/copy/claim/GPUworker/training/optimizer/Gate004/push.
+CPU4fixtures/twooracles/sixgradientsPASS; dependencies405/31RECORDPASS.
+FirstCPUtests28PASS1FAIL retained; boundedobserver added,30PASS3.54s;
+independent30PASS3.31s. Oldtest/supervisor unchanged, failurecausalitynotproven.
+1068oldtrackedhashes protected. ProposednewFP32-onlycampaign needsnewexplicit
+approval andexact-sourcePASS_PRE_RUN; BF16/fullprimitiveGO remainsunresolved.
+
+---
+
+Previous status retained verbatim below.
+
 # FOUNDATION KERNEL003 A001 — 2026-11-19
 
 **PARTIAL: initial external query timeout; GPU worker never launched.**

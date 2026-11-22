@@ -1,0 +1,26 @@
+.................F...........                                            [100%]
+=================================== FAILURES ===================================
+_________________________ test_owned_descendants_only __________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-eldos/pytest-0/test_owned_descendants_only0')
+
+    def test_owned_descendants_only(tmp_path):
+        unrelated=subprocess.Popen(py('import time;time.sleep(5)'),start_new_session=True)
+        marker=tmp_path/'pid';s=sup(tmp_path)
+        try:
+            cmd='import subprocess,sys,time;p=subprocess.Popen([sys.executable,"-c","import time;time.sleep(5)"]);'+f'open({str(marker)!r},"w").write(str(p.pid));time.sleep(4)'
+            with pytest.raises(TimeoutError):s.execute(py(cmd),'query',timeout=.3)
+            assert unrelated.poll() is None
+            p=Path('/proc')/marker.read_text()/'stat'
+>           assert not p.exists() or p.read_text().split()[2]=='Z'
+E           AssertionError: assert (not True or 'R' == 'Z'
+E            +  where True = exists()
+E            +    where exists = PosixPath('/proc/184671/stat').exists
+E             
+E             - Z
+E             + R)
+
+tests/test_foundation_kernel003_a002.py:89: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_foundation_kernel003_a002.py::test_owned_descendants_only
+1 failed, 28 passed in 4.42s

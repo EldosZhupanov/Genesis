@@ -1,0 +1,113 @@
+{
+  "tolerances": {
+    "fp32": {
+      "recurrent": {
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "chunk": {
+        "atol": 0.0005,
+        "rtol": 0.003
+      },
+      "gradient": {
+        "atol": 2e-06,
+        "rtol": 0.02
+      }
+    },
+    "bf16": {
+      "recurrent": {
+        "atol": 0.004,
+        "rtol": 0.03
+      },
+      "chunk": {
+        "atol": 0.015,
+        "rtol": 0.05
+      },
+      "gradient": {
+        "atol": 2e-05,
+        "rtol": 0.08
+      }
+    }
+  },
+  "gradient_relative_l2_limit": {
+    "fp32": 0.02,
+    "bf16": 0.08
+  },
+  "environment": {
+    "FLA_DISABLE_BACKEND_DISPATCH": "1",
+    "FLA_TILELANG": "0",
+    "FLA_GLUON": "0",
+    "FLA_USE_TMA": "0",
+    "FLA_USE_FAST_OPS": "0",
+    "TRITON_F32_DEFAULT": "ieee",
+    "FLA_CACHE_MODE": "disabled"
+  },
+  "expected_versions": {
+    "torch": "2.13.0",
+    "triton": "3.7.1",
+    "numpy": "2.5.4"
+  },
+  "expected_runtime_torch": "2.13.0+cu130",
+  "max_additional_allocated_bytes": 536870912,
+  "min_cuda_free_bytes": 1073741824,
+  "budget_s": 300,
+  "cooperative_s": 270,
+  "external_query_timeout_s": 3,
+  "experiment": "FOUNDATION-KERNEL-MISSING-001",
+  "execution_authorized": false,
+  "design_status": "GO_DESIGN_ONLY",
+  "cases": [
+    "fp32_T64_unit_nonzero",
+    "fp32_T64_negative_nonzero",
+    "bf16_T64_unit_nonzero",
+    "bf16_T64_negative_nonzero"
+  ],
+  "memory_estimates": [
+    {
+      "T": 64,
+      "qkv_itemsize": 4,
+      "payload_bytes": 82944,
+      "modelled_workspace_adjoint_bytes": 1114112,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403850240
+    },
+    {
+      "T": 64,
+      "qkv_itemsize": 2,
+      "payload_bytes": 50176,
+      "modelled_workspace_adjoint_bytes": 1114112,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403817472
+    }
+  ],
+  "warmup": 2,
+  "repeats": 5,
+  "formula": "D=exp(log_alpha)*M; M=D+beta*k*(v-k^T D)^T; o=q^T M",
+  "shapes": {
+    "B": 1,
+    "T": 64,
+    "H": 2,
+    "K": 32,
+    "V": 32,
+    "chunk_size": 64
+  },
+  "gradient_inputs": [
+    "q",
+    "k",
+    "v",
+    "log_alpha",
+    "beta",
+    "initial_state"
+  ],
+  "fp32_forward": "INHERITED_A002_VALIDATED",
+  "planned_order": [
+    "FP32 chunk backward both beta regimes",
+    "BF16 chunk forward/backward both beta regimes",
+    "BF16 recurrent forward both beta regimes",
+    "final memory qualification",
+    "warm timing for qualified operators"
+  ],
+  "execution_block": "Independent runtime feasibility review rejected full-stage completion within300s; no new GPU campaign or cache seeding"
+}

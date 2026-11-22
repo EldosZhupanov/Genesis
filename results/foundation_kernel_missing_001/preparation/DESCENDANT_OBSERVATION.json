@@ -1,0 +1,15 @@
+{
+  "scope": "CPU-only single owned-descendant observation; not GPU campaign",
+  "terminal": true,
+  "samples": [
+    {
+      "elapsed_after_cleanup_s": 0.0001757340005497099,
+      "state": "ABSENT",
+      "signals": []
+    }
+  ],
+  "unrelated_alive": true,
+  "owned_remaining": [],
+  "elapsed_s": 0.23285975999988295,
+  "supervisor_final_s": 0.23413216500011913
+}

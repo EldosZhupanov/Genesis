@@ -1,0 +1,72 @@
+{
+  "observed_compiler_completions": 56,
+  "observed_sum_s": 243.61920519799878,
+  "observations": "A002 journal compiler durations directly observed; family attribution inferred by chronological matching of56CUBIN mtimes with56completion events, not an instrumented kernel-name mapping.",
+  "family_estimates": {
+    "chunk_bwd_kernel_dqkwg": {
+      "n": 2,
+      "sum_s": 24.048864082000364,
+      "mean_s": 12.024432041000182
+    },
+    "chunk_bwd_kernel_dv_local": {
+      "n": 9,
+      "sum_s": 14.713585378999596,
+      "mean_s": 1.634842819888844
+    },
+    "chunk_fwd_kernel_o": {
+      "n": 3,
+      "sum_s": 16.801669001999926,
+      "mean_s": 5.600556333999975
+    },
+    "chunk_gated_delta_rule_bwd_kernel_dhu_blockdim64": {
+      "n": 4,
+      "sum_s": 25.731181374000244,
+      "mean_s": 6.432795343500061
+    },
+    "chunk_gated_delta_rule_fwd_kernel_h_blockdim64": {
+      "n": 16,
+      "sum_s": 76.2939560689997,
+      "mean_s": 4.768372254312482
+    },
+    "chunk_gated_delta_rule_fwd_kkt_solve_kernel": {
+      "n": 6,
+      "sum_s": 16.634037706000527,
+      "mean_s": 2.7723396176667543
+    },
+    "chunk_local_cumsum_scalar_kernel": {
+      "n": 4,
+      "sum_s": 0.2856919659993764,
+      "mean_s": 0.0714229914998441
+    },
+    "fused_recurrent_gated_delta_rule_fwd_kernel": {
+      "n": 3,
+      "sum_s": 1.3142896029999065,
+      "mean_s": 0.43809653433330215
+    },
+    "recompute_w_u_fwd_kernel": {
+      "n": 9,
+      "sum_s": 67.79593001699914,
+      "mean_s": 7.532881112999904
+    }
+  },
+  "proposed_new_binary_scenario": {
+    "fp32_dqkwg_remaining": 7,
+    "fp32_wy_backward": 6,
+    "fp32_reverse_cumsum_possible": 1,
+    "bf16_chunk_forward": 23,
+    "bf16_chunk_backward": 35,
+    "bf16_recurrent_forward": 1
+  },
+  "new_binary_scenario_total": 73,
+  "caveats": [
+    "Autotune static candidate counts are not guaranteed successful compile counts; resource-rejected candidates may short-circuit.",
+    "No BF16 kernel timing has been measured. Counts and forecasts are scenarios, not GPU-hour measurements or completion guarantees.",
+    "Persistent cache hits are expected for eligible FP32 specializations, but actual runtime hits/misses were not measured because no new campaign ran."
+  ],
+  "scenario_s": {
+    "uniform_3s_plus20s_overhead": 239,
+    "uniform_historical_mean_plus20s_overhead": 337.5750353473913,
+    "family_weighted_dqkwg_only_plus_others_mean_plus20s": 391.2936589846427
+  },
+  "decision": "GO_DESIGN_ONLY; no realistic evidenced full-stage fit with safety margin in300s; no GPU campaign"
+}

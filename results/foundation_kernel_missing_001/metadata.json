@@ -1,0 +1,27 @@
+{
+  "experiment_id": "FOUNDATION-KERNEL-MISSING-001",
+  "phase": "CPU-only design and static cache review",
+  "git_commit": "147f91f9b6ccd3dd29954b4b08da0bb5393c8024",
+  "git_dirty": true,
+  "utc": "2026-11-22T11:28:10Z",
+  "environment": {
+    "os": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "python": "3.14.4",
+    "cpu": "x86_64",
+    "ram_bytes": 9373347840,
+    "torch_runtime": "2.13.0+cu130",
+    "triton": "3.7.1",
+    "fla": "0.6.0",
+    "fla_git_revision": "413ad2c655ece57b94bc9ddc51fdbd43cf09d984",
+    "gpu_runtime_provenance": "Inherited A002 RTX4050/SM89; this task does not initialize CUDA",
+    "device_interface_present": true
+  },
+  "execution": {
+    "gpu_campaigns": 0,
+    "training_steps": 0,
+    "optimizer_steps": 0,
+    "push": false
+  },
+  "source_manifest": "experiments/FOUNDATION-KERNEL-MISSING-001/SOURCE_SHA256.json",
+  "limitation": "git_commit is preparation base with new uncommitted files; exact source freeze is linked by subsequent independent review commit and hashes"
+}
