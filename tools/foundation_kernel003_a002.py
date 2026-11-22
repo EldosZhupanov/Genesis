@@ -128,10 +128,15 @@ class Supervisor:
         try:os.kill(pid,signal.SIGKILL)
         except ProcessLookupError:pass
         while True:
-            try:got,status=os.waitpid(pid,os.WNOHANG)
-            except ChildProcessError:got=pid;status=None
-            if got:
-                self.owned.remove(pid);return status
+            # Keep reaping and registry retirement atomic with respect to the
+            # watchdog; no already-reaped PID may remain signal-eligible.
+            mask=signal.pthread_sigmask(signal.SIG_BLOCK,{signal.SIGALRM})
+            try:
+                try:got,status=os.waitpid(pid,os.WNOHANG)
+                except ChildProcessError:got=pid;status=None
+                if got:self.owned.remove(pid)
+            finally:signal.pthread_sigmask(signal.SIG_SETMASK,mask)
+            if got:return status
             if time.monotonic()>=deadline:raise TimeoutError('Owned-child reap deadline')
             time.sleep(.005)
 
@@ -264,9 +269,9 @@ def run(output):
     if output.exists():raise FileExistsError('No overwrite/resume')
     cache=Path('/home/eldos/.cache/genesis/foundation_kernel_003_deps/triton_kernel003_a002_run001')
     if cache.exists():raise FileExistsError('Fresh cache required')
+    git_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     with (resultroot/'CAMPAIGN_CLAIM.json').open('x') as f:
         json.dump(dict(pid=os.getpid(),output=str(output),utc=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())),f);f.flush();os.fsync(f.fileno())
-    git_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     s=Supervisor(output);summary=None
     env={**os.environ,**cfg['environment'],'TRITON_CACHE_DIR':str(cache),'PYTHONUNBUFFERED':'1','PYTHONDONTWRITEBYTECODE':'1','GENESIS_A001_PARENT_PID':str(os.getpid()),'OMP_NUM_THREADS':'2','MKL_NUM_THREADS':'2'}
     def external(stage,final=False):

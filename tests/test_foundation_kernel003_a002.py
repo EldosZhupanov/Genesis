@@ -199,3 +199,17 @@ def test_hard_deadline_kills_owned_child_only(tmp_path):
         assert 'HARD_DEADLINE' in (path/'HARD_DEADLINE.jsonl').read_text()
     finally:
         os.killpg(unrelated.pid,signal.SIGKILL);unrelated.wait()
+
+
+def test_pending_alarm_after_reap_has_no_stale_pid(tmp_path,monkeypatch):
+    s=sup(tmp_path);real=os.waitpid
+    def pending(pid,flags):
+        got,status=real(pid,flags)
+        if got:os.kill(os.getpid(),signal.SIGALRM)
+        return got,status
+    monkeypatch.setattr(a.os,'waitpid',pending)
+    try:
+        s.execute(py('pass'),'reap',timeout=.5)
+        assert not s.owned
+        assert s.closed and s.cleanup_errors
+    finally:s.finish()
