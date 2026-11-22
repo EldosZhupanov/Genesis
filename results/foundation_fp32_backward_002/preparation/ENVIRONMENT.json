@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-22T12:01:49Z",
+  "canonical_workdir": "/home/eldos/genesis_lab",
+  "git_base": "0dace35715db4ffcef104229a10768cd947a6a85",
+  "write_fsync": "PASS",
+  "dxg_interface_present": true,
+  "gpu_api_preflight": "Deferred to firstownedCUDAworker; noSMIorCUDAAPI inparent"
+}
