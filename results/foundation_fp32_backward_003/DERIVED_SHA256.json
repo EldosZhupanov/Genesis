@@ -1,0 +1,24 @@
+{
+  "scope": "Post-run derived audit/documents, not retroactive protocol change",
+  "source_commit": "8e547fad5c380a0380c71c64f7ef2c7b0e17cee8",
+  "execution_commit": "af08adc",
+  "raw_commit": "68d6750",
+  "sha256": {
+    "GENESIS_STATUS.md": "ab924da27d27a8210e37134181b326ed3e91abd14fcea25276ef7f0df07b31a3",
+    "NOW.md": "a8440a22c31d2ba1d42339f9b7c8669402adfb837e45e77ff3ea2454bb40905c",
+    "research/FOUNDATION_FP32_BACKWARD_003.md": "75f064965fb2e23833d5e812fd0c0d20d3c4fc1eab8af679f468999e83bdf105",
+    "research/FOUNDATION_FP32_NEXT_STEPS_003.md": "dbd9eda33103ee5736a5439fc157d9d8c21048eb66315e660af3f341e3adab19",
+    "research/research_log.md": "37e0d54e1c3e17191c6fb0f8a43a70a262bf58ba435e450560ba490010759935",
+    "results/foundation_fp32_backward_003/CPU_AUDIT_WARNINGS.json": "f963375675f99c1b393089d8cdbcc5fd7d9f99f39c8748ea01d89eb2cc28d2b0",
+    "results/foundation_fp32_backward_003/CPU_RAW_AUDIT.json": "2d159689932308d54ebcdcfe5f34b0102c65d6993604d58e4e53a2333d45de56",
+    "results/foundation_fp32_backward_003/EVIDENCE_STATUS.json": "bf67155917c2025730d2a2ec3d0bd7d35ce5096c4ce605ec1a3d59d813643042",
+    "results/foundation_fp32_backward_003/FINAL_HANDOFF_REVIEW.json": "89a15d45992c2ea692ca2934b390c20db3e13772efb20e6ce87a799f7b4cc936",
+    "results/foundation_fp32_backward_003/FINAL_PRESERVATION.json": "f4961e44b1b24972224681ce41d5f8ec45c58d27bf8e79652287d89a42a1dbda",
+    "results/foundation_fp32_backward_003/FINAL_VALIDATION.json": "2bedde8c158c09040092429d481c57e8400117087846d33a36e2913b4b91e20e",
+    "results/foundation_fp32_backward_003/INDEPENDENT_RAW_REVIEW.json": "5c846fae4ddfed66ca51441d3bbd42a2b0ae84b89aba997998a29db3d40700a2",
+    "results/foundation_fp32_backward_003/MEASUREMENTS.json": "b6f8d3a34bd9aa93c6961ce812bf6604ad4b2690c01891aa708cbc7107e971d0",
+    "results/foundation_fp32_backward_003/POST_AUDIT_INTERPRETER_ERROR_001.json": "539de180a0ca0815de6f0f2a8e9b1a76b099edc4998dec6a7ef286df52b9c272",
+    "results/foundation_fp32_backward_003/POST_CACHE_INVENTORY.json": "068bdbf341c9fb5c92ea6c535f001403b64b19bef6ae3bb8789dea3dafcc43bf",
+    "results/foundation_fp32_backward_003/README.md": "0e17ae84ec25676b091a48c4b1f0080707b20e842ef7c31c6dcfb29b9dde6595"
+  }
+}

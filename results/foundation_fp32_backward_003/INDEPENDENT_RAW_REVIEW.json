@@ -1,0 +1,33 @@
+{
+  "review": "PASS_RAW_FIDELITY_PARTIAL_QUALIFICATION",
+  "reviewer": "/root/fp32_003_review",
+  "source_commit": "8e547fad5c380a0380c71c64f7ef2c7b0e17cee8",
+  "execution_commit": "af08adc",
+  "raw_commit": "68d6750",
+  "preserved": {
+    "raw": 19,
+    "source": 194,
+    "historical": 1186,
+    "original_cache": 462,
+    "private001": 456,
+    "private002_actual": 457
+  },
+  "forward_sha256": "39b32c8713b42d61790d98f7fe924f9951048aa67d23c55b0c90d56ab33fccc6",
+  "forward_output_max_abs": 9.504596360733475e-05,
+  "forward_state_max_abs": 9.158330362310507e-05,
+  "max_forward_tolerance_ratio": 0.16336010471905232,
+  "compiler_begins": 22,
+  "compiler_returns": 21,
+  "inherited_hits": 10,
+  "cold_misses": 11,
+  "compile_cache_wall_s": 254.93971487499925,
+  "cold_compile_wall_s": 254.85948422099955,
+  "cleanup_seconds": 0.241270575,
+  "owned_remaining": [],
+  "cleanup_errors": [],
+  "gpu_gradients": 0,
+  "steady_timing_cells": 0,
+  "final_memory_saved": false,
+  "first_blocker": "Absolute work deadline during first backward JIT/autotuning",
+  "scope": "Independent read-only CPU recomputation; no GPU/API/NVIDIA/cache edits/replay"
+}

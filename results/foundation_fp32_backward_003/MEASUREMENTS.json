@@ -1,0 +1,38 @@
+{
+  "scope": "Post-run CPU derivation; no GPU replay",
+  "first_blocker": "Absolute work deadline during first backward JIT/autotuning",
+  "compiler_begins": 22,
+  "compiler_returns": 21,
+  "inherited_hits": 10,
+  "cold_misses": 11,
+  "completed_compile_cache_wall_s": 254.93971487499925,
+  "cold_compile_wall_s": 254.85948422099955,
+  "inherited_cache_call_wall_s": 0.08023065399970619,
+  "unique_specialization_hashes": 21,
+  "unique_returned_cubin_hashes": 13,
+  "prepare_wy_bwd_seconds": [
+    58.41462325600014,
+    63.35215937399994,
+    64.44910925799991,
+    24.66802404500004
+  ],
+  "last_unreturned_compile_start_s": 273.8865188080001,
+  "backward_begin_s": 15.578850483999986,
+  "forward_witness_s": 15.563249443000132,
+  "forward_witness_sha256": "39b32c8713b42d61790d98f7fe924f9951048aa67d23c55b0c90d56ab33fccc6",
+  "forward_output_max_abs": 9.504596360733475e-05,
+  "forward_state_max_abs": 9.158330362310507e-05,
+  "max_forward_tolerance_ratio": 0.16336010471905232,
+  "worker_cleanup": {
+    "event": "cleanup_settled",
+    "monotonic": 1666.197646089,
+    "elapsed_s": 279.51084442699994,
+    "pid": 49410,
+    "seconds": 0.24127057500004412,
+    "zombie_members": []
+  },
+  "gpu_backward_returns": 0,
+  "gradient_tensors": 0,
+  "steady_timing_cells": 0,
+  "final_memory_saved": false
+}

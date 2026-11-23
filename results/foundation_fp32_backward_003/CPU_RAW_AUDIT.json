@@ -1,0 +1,364 @@
+{
+  "audit": "PASS",
+  "scope": "Saved FP32 evidence only; no GPUreplay",
+  "fp32_gate": "PARTIAL",
+  "overall_primitive_gate": "PARTIAL",
+  "bf16": "NOT_TESTED",
+  "worker_count": 1,
+  "covered_cases": [],
+  "witness_files": 1,
+  "tensor_checks": 4,
+  "max_gradient_abs": null,
+  "max_gradient_tolerance_ratio": null,
+  "max_gradient_relative_l2": null,
+  "peak_allocated_bytes": 173568,
+  "peak_reserved_bytes": 2097152,
+  "final_memory_saved": false,
+  "final_cuda_free_bytes": null,
+  "outer_wall_s": 281.18,
+  "timings": [],
+  "numerical_checks": [
+    {
+      "case": "fp32_T64_unit_nonzero",
+      "repeat": 0,
+      "tensor": "scan_output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.504596360733475e-05,
+      "relative_l2": 0.00016244109330917117,
+      "max_tolerance_ratio": 0.16336010471905232
+    },
+    {
+      "case": "fp32_T64_unit_nonzero",
+      "repeat": 0,
+      "tensor": "scan_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.158330362307732e-05,
+      "relative_l2": 0.00020871311300646982,
+      "max_tolerance_ratio": 0.13445711357029683
+    },
+    {
+      "case": "fp32_T64_unit_nonzero",
+      "repeat": 0,
+      "tensor": "tri_output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.504596360733475e-05,
+      "relative_l2": 0.00016244109330918241,
+      "max_tolerance_ratio": 0.16336010471903162
+    },
+    {
+      "case": "fp32_T64_unit_nonzero",
+      "repeat": 0,
+      "tensor": "tri_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.158330362310507e-05,
+      "relative_l2": 0.00020871311300649052,
+      "max_tolerance_ratio": 0.13445711357029855
+    }
+  ],
+  "cuda_initialized": false,
+  "cuda_intake": "PASS",
+  "logger_integration": "NOT_TESTED",
+  "supervisor": "PARTIAL",
+  "telemetry_completeness": "PARTIAL",
+  "telemetry": [
+    {
+      "error": null,
+      "kind": "device",
+      "seconds": 0.3864349509999556,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33, NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141, 0, 5920\n"
+    },
+    {
+      "error": null,
+      "kind": "thermal",
+      "seconds": 0.40301967200002764,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "57, 210, 405, 4.18\n"
+    }
+  ],
+  "native_intake": [
+    {
+      "allocated": 0,
+      "capability": [
+        8,
+        9
+      ],
+      "monotonic_ns": 1391858920445,
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "native": {
+        "driver": {
+          "free_bytes": 5318377472,
+          "memory_status": 0,
+          "path": "/usr/lib/wsl/drivers/nvam.inf_amd64_86020dbcbcfc8efd/libcuda.so.1.1",
+          "total_bytes": 6438780928,
+          "version_api_integer": 13010,
+          "version_status": 0
+        },
+        "runtime": {
+          "free_bytes": 5318377472,
+          "memory_status": 0,
+          "path": "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/nvidia/cu13/lib/libcudart.so.13",
+          "total_bytes": 6438780928,
+          "version_api_integer": 13000,
+          "version_status": 0
+        }
+      },
+      "pid": 49410,
+      "reserved": 0,
+      "source": "worker",
+      "stage": "cuda_intake_verified",
+      "torch_free_bytes": 5318377472,
+      "torch_total_bytes": 6438780928,
+      "uuid": "462b4d1e-8acd-8721-7759-470ae5e4bc33"
+    }
+  ],
+  "compiler_calls": 21,
+  "cache_load_compile_wall_s": 254.93971487499925,
+  "inherited_hits": 10,
+  "cold_misses": 11,
+  "cache_return_events": [
+    {
+      "cache_status": "INHERITED_DISK_HIT",
+      "cubin_sha256": "3631c96744487cb41855deeae855554a2df02304146f770e151c7ff9cac2db32",
+      "hash": "74a6ed98e210f9d1a4102130a349a00f54c41d5149ea662b2d6dd04ac3708d46",
+      "kernel": "chunk_local_cumsum_scalar_kernel",
+      "monotonic_ns": 1401345607434,
+      "pid": 49410,
+      "seconds": 0.008251787000062905,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "INHERITED_DISK_HIT",
+      "cubin_sha256": "c3d02f2cc82003fce7293323ba2835142aaf8ed4602cda12c810a7585ef04463",
+      "hash": "8bc832d54301f097f89011732df5ea6e00cf3715aa57de3f7d292c4f59516cff",
+      "kernel": "chunk_gated_delta_rule_fwd_kkt_solve_kernel",
+      "monotonic_ns": 1401407222797,
+      "pid": 49410,
+      "seconds": 0.006738415999961944,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "INHERITED_DISK_HIT",
+      "cubin_sha256": "27f36d6d7dfd06bc12a9f560edad1307e7b3ed4b29f178c0bd87e2d7773c1e1c",
+      "hash": "18a569ad993784d4a65776f86788f7d6a2d2230e84fb435448084efec6479231",
+      "kernel": "recompute_w_u_fwd_kernel",
+      "monotonic_ns": 1401425128618,
+      "pid": 49410,
+      "seconds": 0.00586723800006439,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "INHERITED_DISK_HIT",
+      "cubin_sha256": "5f5b196058e3ba56fa9e2902256e3683889ff33d87dcce515b515d1a8eb17c60",
+      "hash": "1db8ca62b441d17fdccd27714c3523370220d9f572c8a09ac1305b1e83c2ebe0",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1401463485942,
+      "pid": 49410,
+      "seconds": 0.004600944999992862,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "INHERITED_DISK_HIT",
+      "cubin_sha256": "f23732d45870641a9dfb3b0cf2ed7c90b49941ac37585682e9613263a0bdffbe",
+      "hash": "a09278145b519b3b1c8b959661c510664b9b8982f759c521cb2cfab0b53c24d0",
+      "kernel": "chunk_fwd_kernel_o",
+      "monotonic_ns": 1401482852678,
+      "pid": 49410,
+      "seconds": 0.009104699999852528,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "INHERITED_DISK_HIT",
+      "cubin_sha256": "702c1dc0dd121a64dc00da0e508a5e1505fe35c2703a3cb3db0e5ff145f6affe",
+      "hash": "70138698076021f1c5b54a674c0ae9246677a194a6c12ca73407c93c6a5c51be",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1401775057877,
+      "pid": 49410,
+      "seconds": 0.006743430999904376,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "INHERITED_DISK_HIT",
+      "cubin_sha256": "f8d40c487c4271a747938cbc6c5ac3de42d6eadac1bbcdea26fbb39a8276922e",
+      "hash": "7818eb4351b40c55b50333d8b50f29499c895252bdf6445c0d80db9ccc138a5b",
+      "kernel": "chunk_bwd_kernel_dv_local",
+      "monotonic_ns": 1401793467888,
+      "pid": 49410,
+      "seconds": 0.005154419000064081,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "INHERITED_DISK_HIT",
+      "cubin_sha256": "b82aab509971b44874cacddac91013d4ca9347ba543a43e3eb36738ab267bd79",
+      "hash": "a98dda7a97ccee1afc40ab8ae9999ebc799c6fb73c0f07aaac797e195ba7287a",
+      "kernel": "chunk_gated_delta_rule_bwd_kernel_dhu_blockdim64",
+      "monotonic_ns": 1401826983980,
+      "pid": 49410,
+      "seconds": 0.00611786099989331,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "INHERITED_DISK_HIT",
+      "cubin_sha256": "142d9a1439e1a8140f1e3f3b28f22b30cfe17ac895b68fc51ea845cbc8154127",
+      "hash": "2b4ba38a25aea5c7dbc95f04995924e710109e4d0d6871206a56d51fb3ba55c7",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1401860577567,
+      "pid": 49410,
+      "seconds": 0.014871853999920859,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "INHERITED_DISK_HIT",
+      "cubin_sha256": "142d9a1439e1a8140f1e3f3b28f22b30cfe17ac895b68fc51ea845cbc8154127",
+      "hash": "2422b3bdf9727f7e690337b5d3401707abd9365e976033269639b5b4256b885f",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1402140936440,
+      "pid": 49410,
+      "seconds": 0.012780002999988938,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "142d9a1439e1a8140f1e3f3b28f22b30cfe17ac895b68fc51ea845cbc8154127",
+      "hash": "8d66caa99f1ca7d4df3177d8e9e2493e15035bccea2d78f7c9ce6f12ae8be33a",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1417708890411,
+      "pid": 49410,
+      "seconds": 15.450021418000006,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "47add351168773a65d8b3111e2d206d63cdcd5c7d5121561c8bb9badd0d5231a",
+      "hash": "d90c1a613b614297f4e293218fd2555267fc8e0d80f66b30aee1412e1895c1ca",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1424863649770,
+      "pid": 49410,
+      "seconds": 6.945302096999967,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "47add351168773a65d8b3111e2d206d63cdcd5c7d5121561c8bb9badd0d5231a",
+      "hash": "1825d0578c4adee2488734e2dbc98a23fa82ec9459438f2f9a0bbb0a31059c0e",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1431506927792,
+      "pid": 49410,
+      "seconds": 6.410957958999916,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "47add351168773a65d8b3111e2d206d63cdcd5c7d5121561c8bb9badd0d5231a",
+      "hash": "427207abd6fa9ee2c9e34404d6c55556a61430b8eda8517875603df53effca63",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1437287571436,
+      "pid": 49410,
+      "seconds": 5.4984383240000625,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "3bb2bc1d47a342120608ca200676981c0c78868fec1597a7924f72d196046cb1",
+      "hash": "ba062ad15dd50b25594f63140f53dd8e560a5445ce4feebdcaccc05e3276a8ef",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1440347819187,
+      "pid": 49410,
+      "seconds": 2.8531284409998534,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "3bb2bc1d47a342120608ca200676981c0c78868fec1597a7924f72d196046cb1",
+      "hash": "768c248cb79a03d1f3cd935861c339b718ac658f5828c9863de8491dff2f14ca",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1443350355670,
+      "pid": 49410,
+      "seconds": 2.8774671909998233,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "3bb2bc1d47a342120608ca200676981c0c78868fec1597a7924f72d196046cb1",
+      "hash": "a5a2d9c9931631c50ad9eeab319d345111ebe63658d70b43e7ed6605ccbdcab5",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1447468701860,
+      "pid": 49410,
+      "seconds": 3.9402528579998943,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "82ea163f992257854c785e2693159a412e0b46c3e84c5559f011aa7a5af4316a",
+      "hash": "bbe99347a4a5db08990709d77649e6b267cf92a34f1459ae28261caf598ac8eb",
+      "kernel": "prepare_wy_repr_bwd_kernel",
+      "monotonic_ns": 1506119916452,
+      "pid": 49410,
+      "seconds": 58.41462325600014,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "82ea163f992257854c785e2693159a412e0b46c3e84c5559f011aa7a5af4316a",
+      "hash": "9476f825dc6b1554e1f6f8921a465c69b0283e5464cea61a488c66e7d53d8f42",
+      "kernel": "prepare_wy_repr_bwd_kernel",
+      "monotonic_ns": 1569832831715,
+      "pid": 49410,
+      "seconds": 63.35215937399994,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "82ea163f992257854c785e2693159a412e0b46c3e84c5559f011aa7a5af4316a",
+      "hash": "2d3b4da1c3fa1549f73978ae2f8c0327b0b05b85a3878971d92394b71531346e",
+      "kernel": "prepare_wy_repr_bwd_kernel",
+      "monotonic_ns": 1634508617849,
+      "pid": 49410,
+      "seconds": 64.44910925799991,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "d754db5e5d4f056df668663e609e8da1a930a7c3586bf45057adbd08e7e4fd00",
+      "hash": "c4006af72b8f4e34e7ca58f60362f2bb2ca87fc747535c070e537b58e454141a",
+      "kernel": "prepare_wy_repr_bwd_kernel",
+      "monotonic_ns": 1659493907460,
+      "pid": 49410,
+      "seconds": 24.66802404500004,
+      "source": "worker",
+      "stage": "compiler_return"
+    }
+  ],
+  "unjournaled_files": [],
+  "first_error": {
+    "message": "Absolute supervisor/observation deadline",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 109, in limit\n    try:yield\n        ^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 201, in execute\n    time.sleep(.005)\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n",
+    "type": "TimeoutError"
+  }
+}

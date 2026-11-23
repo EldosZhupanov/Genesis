@@ -1,0 +1,6 @@
+{
+  "scope": "CPU auditor only, not GPU error",
+  "warning": "Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior. Consider using tensor.detach() first.",
+  "location": "Frozen tools/foundation_kernel003.py:114 common.compare, max_abs/relative_l2 conversion of CPU oracle reference",
+  "interpretation": "Numerical values checked independently; no GPU mismatch or runtime failure. Frozen comparator unchanged."
+}

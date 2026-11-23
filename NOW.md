@@ -1,3 +1,35 @@
+# FOUNDATION FP32 BACKWARD003 — 2026-11-23
+
+PARTIAL: logger integrated, first backward JIT exceeded work deadline.
+Read research/FOUNDATION_FP32_BACKWARD_003.md and
+research/FOUNDATION_FP32_NEXT_STEPS_003.md. Branch research/foundation-fp32-backward-003.
+Source8e547fa, review/executionaf08adc, immutable raw68d6750; one claim consumed.
+
+Outer281.18s, campaign281.067475s; absolute work cutoff~280s stopped firstbackward.
+No GPU gradient tensors, no backward return, no steady timing/final memory.
+CUDA intakePASS, cached forward+journal+witness SHA PASS; wholeloggerPARTIAL
+(CPUfullmockPASS, laterGPUwitnesscoverageincomplete). SupervisorboundedcleanupPASS,
+rawcompletionPARTIAL; owned[]/errors[], cleanup0.241270575s. BF16NOT_TESTED.
+21compilerreturns=10verifiedhits+11cold, sum254.939714875s;22ndbegin unfinished.
+FourWYbackward variants58.4/63.4/64.4/24.7s disproved130-170s JITestimate.
+
+First block is deadline, not established OOM/JITbug/SM89/numericalfailure.
+Oneforwardfile passed bothCPUoracles(maxabs output9.5046e-5/state9.1583e-5).
+Saved173568Ballocated/2097152Breserved peak is PRE-BACKWARD, not campaignpeak.
+Original002twoFAIL retained; actualmultithreadsignalrace reproduced inoldA002/001,
+new003 requires one native parent thread beforetimer/fork. OwnCPU231PASS5SKIP,
+4legacyoptimizer tests deselected; independent11supervisor+6workerPASS.
+
+194source/1186history/462originalcache/456private001/457private002/19raw preserved.
+New003cache67completegroups(11new)/549files,4excluded; noautomaticreuseapproval.
+Next action proposal only: CPUaudit completecache and remainingcost before any
+newGPUprotocol/review/explicitauthorization. No retry/BF16/Gate004/models/training/
+optimizer/cloud/push. A mandatorybaseline, Bcandidate, Cdeferred.
+
+---
+
+Previous status retained verbatim below.
+
 # FOUNDATION FP32 BACKWARD002 — 2026-11-22
 
 PARTIAL: CUDA-first intake PASS, Python logger failure before backward.

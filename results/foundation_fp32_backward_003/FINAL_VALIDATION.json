@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "scope": "source",
+      "files": 194,
+      "status": "PASS"
+    },
+    {
+      "scope": "protected",
+      "files": 1186,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw",
+      "files": 19,
+      "status": "PASS"
+    }
+  ],
+  "local_links": [
+    {
+      "file": "research/FOUNDATION_FP32_BACKWARD_003.md",
+      "target": "../results/foundation_fp32_backward_003/EVIDENCE_STATUS.json"
+    },
+    {
+      "file": "research/FOUNDATION_FP32_BACKWARD_003.md",
+      "target": "../experiments/FOUNDATION-FP32-BACKWARD-003/PROTOCOL.md"
+    },
+    {
+      "file": "research/FOUNDATION_FP32_BACKWARD_003.md",
+      "target": "../experiments/FOUNDATION-FP32-BACKWARD-003/CONFIG.json"
+    },
+    {
+      "file": "research/FOUNDATION_FP32_BACKWARD_003.md",
+      "target": "../experiments/FOUNDATION-FP32-BACKWARD-003/PRE_RUN_REVIEW.json"
+    },
+    {
+      "file": "research/FOUNDATION_FP32_BACKWARD_003.md",
+      "target": "../results/foundation_fp32_backward_003/preparation/ALARM_AUDIT_001.json"
+    },
+    {
+      "file": "research/FOUNDATION_FP32_BACKWARD_003.md",
+      "target": "../results/foundation_fp32_backward_003/POST_CACHE_INVENTORY.json"
+    },
+    {
+      "file": "research/FOUNDATION_FP32_BACKWARD_003.md",
+      "target": "../results/foundation_fp32_backward_003/CPU_RAW_AUDIT.json"
+    },
+    {
+      "file": "research/FOUNDATION_FP32_BACKWARD_003.md",
+      "target": "../results/foundation_fp32_backward_003/INDEPENDENT_RAW_REVIEW.json"
+    },
+    {
+      "file": "research/FOUNDATION_FP32_BACKWARD_003.md",
+      "target": "FOUNDATION_FP32_NEXT_STEPS_003.md"
+    },
+    {
+      "file": "research/FOUNDATION_FP32_NEXT_STEPS_003.md",
+      "target": "FOUNDATION_FP32_BACKWARD_003.md"
+    },
+    {
+      "file": "results/foundation_fp32_backward_003/README.md",
+      "target": "../../research/FOUNDATION_FP32_BACKWARD_003.md"
+    }
+  ],
+  "scope": "CPU-only verification; no GPU replay"
+}

@@ -1,0 +1,8 @@
+{
+  "scope": "CPU-only post-run inventory; no GPU execution",
+  "status": "RECORDED_ERROR",
+  "command_interpreter": "system python3, Python3.14",
+  "error": "importlib.metadata.PackageNotFoundError: No package metadata was found for torch",
+  "cause": "Post-inventory command used system interpreter instead of canonical .venv",
+  "resolution": "Repeat read-only inventory with pinned .venv/bin/python; no campaign replay"
+}

@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "scope": "source",
+      "count": 194,
+      "status": "PASS"
+    },
+    {
+      "scope": "historical",
+      "count": 1186,
+      "status": "PASS"
+    },
+    {
+      "scope": "original",
+      "count": 462,
+      "status": "PASS"
+    },
+    {
+      "scope": "private001",
+      "count": 456,
+      "status": "PASS"
+    },
+    {
+      "scope": "private002",
+      "count": 457,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw",
+      "count": 19,
+      "status": "PASS"
+    }
+  ]
+}

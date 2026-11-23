@@ -295,3 +295,19 @@ No BF16/Gate004/modeltraining/optimizer/cloud/push.
 FinalCPUvalidation: original208PASS/5SKIP/2FAIL40warnings113.68s retained;
 isolatedoldA00220PASS2.84s, remaining198PASS/5SKIP25warnings50.77s.
 Splitprocess218PASS/5SKIP coversalltests; secondhistoricalalarmfailurecauseunresolved.
+
+
+## 2026-11-23 — FOUNDATION-FP32-BACKWARD-003
+
+Source8e547fa/reviewaf08adc/raw68d6750, onecampaign281.18s. Logger003integrated;
+actualCPUentrypoint2regimes2repeats6gradnames2oracles9witnesses4timingcellsPASS,
+notGPUevidence. Actualoldalarmmultithreadrace reproduced; newnative1threadguard
+andownedcleanup testsPASS. CPU231PASS5SKIP/4optimizer-testsdeselected; independent
+11supervisor+6workerPASS.194source/1186history/462oldcache/456private001/457private002
+and19rawhashes unchanged. GPUCUDAintake+oneforwardwitnessPASS, firstbackward JIT
+workdeadline~280s, noGPUgradients/steadytime/finalmemory.21compilerreturns10hits/
+11cold summed254.939714875s;4WYvariants58.4/63.4/64.4/24.7s show JITestimateoptimistic.
+Owned[]/cleanupErrors[],0.241270575scleanup; no retry. PrimitivePARTIAL/BF16NOT_TESTED.
+New003cache67completegroups/11new, inventoryonlynotreuseapproval. NextCPU-onlyaudit
+ofremainingcompilations before separatelyauthorizedreviewednewcampaign; noBF16/
+A/Bmodels/Gate004/training/optimizer/cloud/push. Allnegativeevidence preserved.
