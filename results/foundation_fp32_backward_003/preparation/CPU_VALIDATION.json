@@ -1,0 +1,26 @@
+{
+  "scope": "CPU-only, no model training or optimizer steps",
+  "supervisor": {
+    "passed": 11,
+    "seconds": 1.6,
+    "file": "CPU_SUPERVISOR_FINAL.txt"
+  },
+  "legacy": {
+    "passed": 20,
+    "seconds": 3.09,
+    "file": "CPU_LEGACY_FINAL.txt"
+  },
+  "remaining": {
+    "passed": 200,
+    "skipped": 5,
+    "deselected": 4,
+    "warnings": 25,
+    "seconds": 75.37,
+    "file": "CPU_REMAINING_FINAL.txt"
+  },
+  "total_passed": 231,
+  "total_skipped": 5,
+  "total_deselected": 4,
+  "deselection_reason": "Legacy4test_small_batch_can_be_fitted perform120optimizersteps; excluded to honor current no-training/no-optimizer restriction",
+  "fork_warnings": "Existing old supervisors in Torch-containing remaining process emit25 warnings; new003 supervisor uses separate enforcedsinglethreadprocess and actualalarm-risk audit, not splitPASSalone"
+}

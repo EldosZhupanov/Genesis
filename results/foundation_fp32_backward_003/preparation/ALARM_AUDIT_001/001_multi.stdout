@@ -1,0 +1,20 @@
+{
+  "kind": "001",
+  "multithread": true,
+  "scope": "CPU reproduction, no CUDA; controlled own processes only",
+  "status": "STALE_REAPED_OWNERSHIP",
+  "reaped": [
+    40565
+  ],
+  "stale_owned": [
+    40565
+  ],
+  "first_error": {
+    "type": "TimeoutError",
+    "message": "Absolute supervisor/observation deadline",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 219, in execute\n    self.cleanup_pid(pid,cleanup_deadline)\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_backward001.py\", line 80, in cleanup_pid\n    got,status=os.waitpid(pid,os.WNOHANG)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_alarm_audit003.py\", line 24, in pending\n    reaped.append(got);os.kill(os.getpid(),signal.SIGALRM);time.sleep(.02)\n                                                           ^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n"
+  },
+  "cleanup_errors": [
+    "TimeoutError('Absolute supervisor/observation deadline')"
+  ]
+}

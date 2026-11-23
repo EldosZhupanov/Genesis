@@ -1,0 +1,39 @@
+{
+  "status": "PASS_CPU_FULL_WORKER_ONLY",
+  "scope": "No CUDA/FLA execution; all GPU-like numbers mocked",
+  "witnesses": 9,
+  "regimes": 2,
+  "repeats_each": 2,
+  "gradient_names": [
+    "q",
+    "k",
+    "v",
+    "log_alpha",
+    "beta",
+    "initial_state"
+  ],
+  "oracle_comparisons": true,
+  "timing_cells": 4,
+  "owned_remaining": [],
+  "cuda_initialized": false,
+  "sha256": {
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/WORKER_SUMMARY.json": "868d57261011f4372e5f824633e4bc7cbfd83b6c4d3126c143508c8be4247039",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/001_worker.stdout": "cc19a83c31e02ed0ff800917a053471d5d40438935bf39027d6ebc6e527f5056",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/CPU_MOCK_ONLY.txt": "86e73d8ac0bd5837dd75aee3a8c780562cbbeae38a6c1f3e45c6baec04627131",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/events.jsonl": "d40df91cf66d3cf17214781e21f0f5ededf9ed67462e180da13a40b3b19bdc91",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/SUMMARY.json": "4c83416a9d975699f2088abdc25aac4713ec5487dc8d55c3d4c01e29fd562a3f",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/HARD_DEADLINE.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/parent.jsonl": "1123a8847124791b71d464c6f5e651fd90acc47141fe0e0dc73987e4c326460f",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/001_worker.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/INNER_WORKER_SUMMARY.json": "028f207e2f6093c70558ac617dcb21b5bb1f5bcb6072d0d08f3083207a3ac6e0",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/witnesses/timings.pt": "89655f5d27a9b163a21058789f2211db265f40a0368c59ea4b021ca0c846b233",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/witnesses/fp32_T64_unit_nonzero/repeat1/gradients.pt": "224a8ffee9b4644580dcc23b7b60170a671f82ba77d32e3f221b932853fd6713",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/witnesses/fp32_T64_unit_nonzero/repeat1/forward.pt": "3f65102d7caedaaa4cc4d3016f942836f30a88784fd74989750cd0f358c9d1cd",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/witnesses/fp32_T64_unit_nonzero/repeat0/gradients.pt": "224a8ffee9b4644580dcc23b7b60170a671f82ba77d32e3f221b932853fd6713",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/witnesses/fp32_T64_unit_nonzero/repeat0/forward.pt": "3f65102d7caedaaa4cc4d3016f942836f30a88784fd74989750cd0f358c9d1cd",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/witnesses/fp32_T64_negative_nonzero/repeat1/gradients.pt": "0a4b2b8146c932f0a9c28638c0c4f6f1092d990c2d06396b247fffad10eb1f9b",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/witnesses/fp32_T64_negative_nonzero/repeat1/forward.pt": "3fab31ca430e6b633961e22873529f8286f788d746442758e9159a2c3e47f07b",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/witnesses/fp32_T64_negative_nonzero/repeat0/gradients.pt": "0a4b2b8146c932f0a9c28638c0c4f6f1092d990c2d06396b247fffad10eb1f9b",
+    "results/foundation_fp32_backward_003/preparation/CPU_FULL_WORKER_002/witnesses/fp32_T64_negative_nonzero/repeat0/forward.pt": "3fab31ca430e6b633961e22873529f8286f788d746442758e9159a2c3e47f07b"
+  }
+}

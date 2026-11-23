@@ -1,0 +1,107 @@
+{
+  "status": "PASS_RISK_REPRODUCED_AND_NEW_GUARD_VERIFIED",
+  "results": [
+    {
+      "kind": "a002",
+      "multithread": false,
+      "scope": "CPU reproduction, no CUDA; controlled own processes only",
+      "status": "NO_STALE_OWNERSHIP",
+      "reaped": [
+        40557
+      ],
+      "stale_owned": [],
+      "first_error": {
+        "type": "TimeoutError",
+        "message": "Absolute supervisor/observation deadline",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 219, in execute\n    self.cleanup_pid(pid,cleanup_deadline)\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 138, in cleanup_pid\n    finally:signal.pthread_sigmask(signal.SIG_SETMASK,mask)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/signal.py\", line 71, in pthread_sigmask\n    sigs_set = _signal.pthread_sigmask(how, mask)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n"
+      },
+      "cleanup_errors": [
+        "TimeoutError('Absolute supervisor/observation deadline')"
+      ]
+    },
+    {
+      "kind": "a002",
+      "multithread": true,
+      "scope": "CPU reproduction, no CUDA; controlled own processes only",
+      "status": "STALE_REAPED_OWNERSHIP",
+      "reaped": [
+        40560
+      ],
+      "stale_owned": [
+        40560
+      ],
+      "first_error": {
+        "type": "TimeoutError",
+        "message": "Absolute supervisor/observation deadline",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 219, in execute\n    self.cleanup_pid(pid,cleanup_deadline)\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 135, in cleanup_pid\n    try:got,status=os.waitpid(pid,os.WNOHANG)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_alarm_audit003.py\", line 24, in pending\n    reaped.append(got);os.kill(os.getpid(),signal.SIGALRM);time.sleep(.02)\n                                                           ^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n"
+      },
+      "cleanup_errors": [
+        "TimeoutError('Absolute supervisor/observation deadline')"
+      ]
+    },
+    {
+      "kind": "001",
+      "multithread": false,
+      "scope": "CPU reproduction, no CUDA; controlled own processes only",
+      "status": "NO_STALE_OWNERSHIP",
+      "reaped": [
+        40562
+      ],
+      "stale_owned": [],
+      "first_error": {
+        "type": "TimeoutError",
+        "message": "Absolute supervisor/observation deadline",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 219, in execute\n    self.cleanup_pid(pid,cleanup_deadline)\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_backward001.py\", line 83, in cleanup_pid\n    finally:signal.pthread_sigmask(signal.SIG_SETMASK,mask)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/signal.py\", line 71, in pthread_sigmask\n    sigs_set = _signal.pthread_sigmask(how, mask)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n"
+      },
+      "cleanup_errors": [
+        "TimeoutError('Absolute supervisor/observation deadline')"
+      ]
+    },
+    {
+      "kind": "001",
+      "multithread": true,
+      "scope": "CPU reproduction, no CUDA; controlled own processes only",
+      "status": "STALE_REAPED_OWNERSHIP",
+      "reaped": [
+        40565
+      ],
+      "stale_owned": [
+        40565
+      ],
+      "first_error": {
+        "type": "TimeoutError",
+        "message": "Absolute supervisor/observation deadline",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 219, in execute\n    self.cleanup_pid(pid,cleanup_deadline)\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_backward001.py\", line 80, in cleanup_pid\n    got,status=os.waitpid(pid,os.WNOHANG)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_alarm_audit003.py\", line 24, in pending\n    reaped.append(got);os.kill(os.getpid(),signal.SIGALRM);time.sleep(.02)\n                                                           ^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n"
+      },
+      "cleanup_errors": [
+        "TimeoutError('Absolute supervisor/observation deadline')"
+      ]
+    },
+    {
+      "kind": "003",
+      "multithread": false,
+      "scope": "CPU reproduction, no CUDA; controlled own processes only",
+      "status": "NO_STALE_OWNERSHIP",
+      "reaped": [
+        40567
+      ],
+      "stale_owned": [],
+      "first_error": {
+        "type": "TimeoutError",
+        "message": "Absolute supervisor/observation deadline",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 219, in execute\n    self.cleanup_pid(pid,cleanup_deadline)\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_backward001.py\", line 83, in cleanup_pid\n    finally:signal.pthread_sigmask(signal.SIG_SETMASK,mask)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/signal.py\", line 71, in pthread_sigmask\n    sigs_set = _signal.pthread_sigmask(how, mask)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n"
+      },
+      "cleanup_errors": [
+        "TimeoutError('Absolute supervisor/observation deadline')"
+      ]
+    },
+    {
+      "kind": "003",
+      "multithread": true,
+      "scope": "CPU reproduction, no CUDA; controlled own processes only",
+      "status": "REFUSED_BEFORE_FORK",
+      "error": "SUPERVISOR_SINGLE_THREAD_REQUIRED: 40568,40570"
+    }
+  ],
+  "scope": "Single-thread precondition is binding; no claim of multithread-safe fork or cleanup of setsid-escaped descendants"
+}

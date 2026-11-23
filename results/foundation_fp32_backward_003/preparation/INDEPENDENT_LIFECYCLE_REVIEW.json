@@ -1,0 +1,11 @@
+{
+  "status": "INTERIM_LIFECYCLE_PASS_NOT_SOURCE_BOUND_PRE_RUN",
+  "reviewer": "/root/fp32_003_review",
+  "recorded_from": "Read-only reviewer messages, no source edits/GPU calls",
+  "finding": "Real per-thread SIGALRM-mask race reproduced in oldA002 and001 with second idle thread; no stale owned in single-thread process",
+  "new_mitigation": "Refuse native taskcount>1 before timers and every fork; actual parent stdlib-only",
+  "independent_supervisor_tests": "10PASS1.26s on interim003; final source now11tests including campaign-origin prefix",
+  "scope": "same-PGID descendants only; no setsid-escape guarantee",
+  "historical_original_failures": "Retained in immutable002/preparation/CPU_FULL_SUITE_001.txt, not relabelled",
+  "pre_run_approval": false
+}

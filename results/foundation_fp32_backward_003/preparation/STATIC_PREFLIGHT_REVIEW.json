@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "scope": "protected_tracked",
+      "count": 1186,
+      "status": "PASS"
+    },
+    {
+      "scope": "original_cache",
+      "count": 462,
+      "status": "PASS"
+    },
+    {
+      "scope": "private_001_seed",
+      "count": 456,
+      "status": "PASS"
+    },
+    {
+      "scope": "private_002_seed",
+      "count": 456,
+      "status": "PASS"
+    },
+    {
+      "scope": "new003_seed",
+      "count": 456,
+      "status": "PASS"
+    },
+    {
+      "scope": "old_backward_001_raw",
+      "count": 17,
+      "status": "PASS"
+    },
+    {
+      "scope": "old_backward_002_raw",
+      "count": 20,
+      "status": "PASS"
+    }
+  ],
+  "memory_bound_bytes": 403850240,
+  "headroom_bytes": 133020672,
+  "dependencies": {
+    "packages": [
+      {
+        "package": "fla-core",
+        "sha256": "b0708b70e0b119cd58a0a5146ea56cb175cef6ed969d8ac60267e3e077ce3ebd",
+        "records": 405
+      },
+      {
+        "package": "einops",
+        "sha256": "54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193",
+        "records": 31
+      }
+    ],
+    "original_intake_sha256": "32c271629bd1b8e5995c77521fb386d2cd2c87bea6c367c1c5c564a1ef463e8c",
+    "installed_versions": {
+      "torch": "2.13.0",
+      "triton": "3.7.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "jit_estimate_scope": "13-14 candidates,130-170s planning scenario, not runtime guarantee"
+}

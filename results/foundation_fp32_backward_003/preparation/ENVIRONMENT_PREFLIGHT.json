@@ -1,0 +1,39 @@
+{
+  "scope": "Environment native CUDA intake only; no tensor/kernel/FLA/Triton execution",
+  "status": "PASS",
+  "cwd": "/home/eldos/genesis_lab",
+  "git_head": "f02959458e7c7f1417cd401b71b944493697030d",
+  "write_fsync": true,
+  "dxg": true,
+  "torch": "2.13.0+cu130",
+  "cuda_build": "13.0",
+  "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "uuid": "462b4d1e-8acd-8721-7759-470ae5e4bc33",
+  "capability": [
+    8,
+    9
+  ],
+  "free_bytes": 5318377472,
+  "total_bytes": 6438780928,
+  "allocated": 0,
+  "reserved": 0,
+  "native": {
+    "driver": {
+      "path": "/usr/lib/wsl/drivers/nvam.inf_amd64_86020dbcbcfc8efd/libcuda.so.1.1",
+      "version_status": 0,
+      "version_api_integer": 13010,
+      "memory_status": 0,
+      "free_bytes": 5318377472,
+      "total_bytes": 6438780928
+    },
+    "runtime": {
+      "path": "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/nvidia/cu13/lib/libcudart.so.13",
+      "version_status": 0,
+      "version_api_integer": 13000,
+      "memory_status": 0,
+      "free_bytes": 5318377472,
+      "total_bytes": 6438780928
+    }
+  },
+  "wall_s": 2.3464943599999515
+}

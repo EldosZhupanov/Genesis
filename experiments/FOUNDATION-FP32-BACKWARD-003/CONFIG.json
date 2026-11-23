@@ -1,0 +1,91 @@
+{
+  "environment": {
+    "FLA_DISABLE_BACKEND_DISPATCH": "1",
+    "FLA_TILELANG": "0",
+    "FLA_GLUON": "0",
+    "FLA_USE_TMA": "0",
+    "FLA_USE_FAST_OPS": "0",
+    "TRITON_F32_DEFAULT": "ieee",
+    "FLA_CACHE_MODE": "disabled"
+  },
+  "tolerances": {
+    "fp32": {
+      "recurrent": {
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "chunk": {
+        "atol": 0.0005,
+        "rtol": 0.003
+      },
+      "gradient": {
+        "atol": 2e-06,
+        "rtol": 0.02
+      }
+    },
+    "bf16": {
+      "recurrent": {
+        "atol": 0.004,
+        "rtol": 0.03
+      },
+      "chunk": {
+        "atol": 0.015,
+        "rtol": 0.05
+      },
+      "gradient": {
+        "atol": 2e-05,
+        "rtol": 0.08
+      }
+    }
+  },
+  "gradient_relative_l2_limit": {
+    "fp32": 0.02,
+    "bf16": 0.08
+  },
+  "expected_versions": {
+    "torch": "2.13.0",
+    "triton": "3.7.1",
+    "numpy": "2.5.4"
+  },
+  "expected_runtime_torch": "2.13.0+cu130",
+  "max_additional_allocated_bytes": 536870912,
+  "min_cuda_free_bytes": 1073741824,
+  "budget_s": 300,
+  "cooperative_s": 270,
+  "external_query_timeout_s": 3,
+  "experiment": "FOUNDATION-FP32-BACKWARD-003",
+  "execution_authorized": true,
+  "cases": [
+    "fp32_T64_unit_nonzero",
+    "fp32_T64_negative_nonzero"
+  ],
+  "memory_estimates": [
+    {
+      "T": 64,
+      "qkv_itemsize": 4,
+      "payload_bytes": 82944,
+      "modelled_workspace_adjoint_bytes": 1114112,
+      "triton_autotune_l2_flush_bytes": 268435456,
+      "allocator_autotune_reserve_bytes": 134217728,
+      "estimated_allocated_bound_bytes": 403850240
+    }
+  ],
+  "warmup": 2,
+  "repeats": 5,
+  "backward_repeats": 2,
+  "shapes": {
+    "B": 1,
+    "T": 64,
+    "H": 2,
+    "K": 32,
+    "V": 32,
+    "chunk_size": 64
+  },
+  "work_s": 280,
+  "cleanup_s": 288,
+  "repeat_criterion": "Both repetitions independently pass both originalCPUoracles and original gradienttol+relativeL2 against eachother; bitwiseequalityreportedseparately",
+  "inherited_fp32_forward": "A002validated16/16recurrentand16/16chunk; no fullsweep",
+  "max_campaigns": 1,
+  "expected_gpu_uuid": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33",
+  "telemetry_policy": "Post-worker only, ordinarycommanderrors reduce metadata completeness and nevermask primaryfailure; cleanup/absolute deadline fatal"
+}

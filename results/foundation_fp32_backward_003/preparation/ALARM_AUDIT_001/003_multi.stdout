@@ -1,0 +1,7 @@
+{
+  "kind": "003",
+  "multithread": true,
+  "scope": "CPU reproduction, no CUDA; controlled own processes only",
+  "status": "REFUSED_BEFORE_FORK",
+  "error": "SUPERVISOR_SINGLE_THREAD_REQUIRED: 40568,40570"
+}

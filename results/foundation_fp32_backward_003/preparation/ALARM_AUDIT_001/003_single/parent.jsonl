@@ -1,0 +1,5 @@
+{"event": "start", "monotonic": 780.004510851, "elapsed_s": 0.0012258929999688917, "budget": 3, "work": 1.5, "cleanup": 2.3}
+{"event": "single_thread_verified", "monotonic": 780.007200083, "elapsed_s": 0.003915634999998474, "tasks": ["40566"]}
+{"event": "spawn", "monotonic": 780.01129755, "elapsed_s": 0.008016327999939676, "name": "worker", "pid": 40567, "argv": ["/home/eldos/genesis_lab/.venv/bin/python", "-B", "-c", "pass"]}
+{"event": "exit", "monotonic": 780.032958989, "elapsed_s": 0.02967408099993918, "name": "worker", "pid": 40567, "exit_code": 0, "elapsed_command_s": 0.02371521700001722}
+{"event": "finish", "monotonic": 780.0606677, "elapsed_s": 0.057382730999961495, "owned_remaining": [], "cleanup_errors": ["TimeoutError('Absolute supervisor/observation deadline')"]}
