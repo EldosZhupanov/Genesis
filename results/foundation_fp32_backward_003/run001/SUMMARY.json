@@ -1,0 +1,44 @@
+{
+  "BF16": "NOT_TESTED",
+  "CACHE_REUSE": "PASS",
+  "CUDA_INTAKE": "PASS",
+  "FP32_BACKWARD": "NOT_TESTED",
+  "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+  "FP32_GATE": "PARTIAL",
+  "GRADIENTS": "NOT_TESTED",
+  "LOGGER_INTEGRATION": "NOT_TESTED",
+  "MEMORY": "PARTIAL",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "STEADY_TIMING": "NOT_TESTED",
+  "SUPERVISOR": "PARTIAL",
+  "TELEMETRY_COMPLETENESS": "PARTIAL",
+  "campaign_elapsed_s": 281.06747537,
+  "cleanup_errors": [],
+  "end_time_iso": "2026-11-23T13:27:36Z",
+  "parent_elapsed_s": 280.32402158700006,
+  "parent_first_error": {
+    "message": "Absolute supervisor/observation deadline",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 109, in limit\n    try:yield\n        ^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 201, in execute\n    time.sleep(.005)\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n",
+    "type": "TimeoutError"
+  },
+  "supervisor_scope": "Owned lifecycle/deadline; an explicitly recorded worker exit2 is a separate scientific/harness result",
+  "telemetry_results": [
+    {
+      "error": null,
+      "kind": "device",
+      "seconds": 0.3864349509999556,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33, NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141, 0, 5920\n"
+    },
+    {
+      "error": null,
+      "kind": "thermal",
+      "seconds": 0.40301967200002764,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "57, 210, 405, 4.18\n"
+    }
+  ],
+  "telemetry_scope": "Post-worker snapshots only; no thermal/clock measurement during timed operators"
+}

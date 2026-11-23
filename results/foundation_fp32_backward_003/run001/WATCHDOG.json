@@ -1,0 +1,10 @@
+{
+  "cleanup_errors": [],
+  "elapsed_s": 280.3127908429999,
+  "first_error": {
+    "message": "Absolute supervisor/observation deadline",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 109, in limit\n    try:yield\n        ^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 201, in execute\n    time.sleep(.005)\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 99, in alarm\n    raise TimeoutError('Absolute supervisor/observation deadline')\nTimeoutError: Absolute supervisor/observation deadline\n",
+    "type": "TimeoutError"
+  },
+  "owned_remaining": []
+}

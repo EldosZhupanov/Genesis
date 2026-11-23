@@ -1,0 +1,13 @@
+{"event": "start", "monotonic": 1386.687866863, "elapsed_s": 0.0010652509999999893, "budget": 299.00656784800003, "work": 279.25656784800003, "cleanup": 287.25656784800003}
+{"event": "single_thread_verified", "monotonic": 1386.690158354, "elapsed_s": 0.003356881999934558, "tasks": ["49405"]}
+{"event": "spawn", "monotonic": 1386.701716335, "elapsed_s": 0.014918438999984573, "name": "worker", "pid": 49410, "argv": ["/home/eldos/genesis_lab/.venv/bin/python", "/home/eldos/genesis_lab/tools/foundation_fp32_backward003.py", "worker", "--output", "/home/eldos/genesis_lab/results/foundation_fp32_backward_003/run001", "--started", "1385.943351406"]}
+{"event": "cleanup_settled", "monotonic": 1666.197646089, "elapsed_s": 279.51084442699994, "pid": 49410, "seconds": 0.24127057500004412, "zombie_members": []}
+{"event": "spawn", "monotonic": 1666.21276141, "elapsed_s": 279.5259599369999, "name": "telemetry_device", "pid": 53205, "argv": ["/usr/lib/wsl/lib/nvidia-smi", "--query-gpu=uuid,name,driver_version,memory.total,memory.used,memory.free", "--format=csv,noheader,nounits"]}
+{"event": "exit", "monotonic": 1666.57594537, "elapsed_s": 279.889143807, "name": "telemetry_device", "pid": 53205, "exit_code": 0, "elapsed_command_s": 0.37454052400016735}
+{"event": "cleanup_settled", "monotonic": 1666.584212895, "elapsed_s": 279.89741107200007, "pid": 53205, "seconds": 0.004361287999927299, "zombie_members": []}
+{"event": "telemetry_result", "monotonic": 1666.587453881, "elapsed_s": 279.9006520789999, "kind": "device", "status": "PASS", "seconds": 0.3864349509999556, "error": null, "stdout": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33, NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141, 0, 5920\n", "stderr": ""}
+{"event": "spawn", "monotonic": 1666.5939324, "elapsed_s": 279.9071325099999, "name": "telemetry_thermal", "pid": 53207, "argv": ["/usr/lib/wsl/lib/nvidia-smi", "--query-gpu=temperature.gpu,clocks.sm,clocks.mem,power.draw", "--format=csv,noheader,nounits"]}
+{"event": "exit", "monotonic": 1666.97110908, "elapsed_s": 280.2843072769999, "name": "telemetry_thermal", "pid": 53207, "exit_code": 0, "elapsed_command_s": 0.38022394900008294}
+{"event": "cleanup_settled", "monotonic": 1666.990615749, "elapsed_s": 280.3038139959999, "pid": 53207, "seconds": 0.014051069000061034, "zombie_members": []}
+{"event": "telemetry_result", "monotonic": 1666.993530782, "elapsed_s": 280.3067289589999, "kind": "thermal", "status": "PASS", "seconds": 0.40301967200002764, "error": null, "stdout": "57, 210, 405, 4.18\n", "stderr": ""}
+{"event": "finish", "monotonic": 1666.996631246, "elapsed_s": 280.3098296339999, "owned_remaining": [], "cleanup_errors": []}
