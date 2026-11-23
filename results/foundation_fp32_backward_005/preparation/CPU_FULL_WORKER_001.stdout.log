@@ -1,0 +1,23 @@
+{
+  "BF16": "NOT_TESTED",
+  "FP32_BACKWARD": "PASS",
+  "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+  "FP32_GATE": "GO",
+  "GRADIENTS": "PASS",
+  "LOGGER_INTEGRATION": "PASS",
+  "MEMORY": "PASS",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "STEADY_TIMING": "PASS",
+  "elapsed_s": 5.95529367600011,
+  "execution_scope": "CPU_MOCK_NOT_GPU",
+  "CUDA_INTAKE": "PASS",
+  "CACHE_REUSE": "NOT_TESTED",
+  "SUPERVISOR": "PASS",
+  "parent_first_error": null,
+  "whole_elapsed_s": 6.78842577999967,
+  "cleanup_errors": [],
+  "TELEMETRY_COMPLETENESS": "UNAVAILABLE",
+  "telemetry_results": [],
+  "telemetry_scope": "Optional post-worker snapshots only; not concurrent operator conditions",
+  "owned_remaining": []
+}

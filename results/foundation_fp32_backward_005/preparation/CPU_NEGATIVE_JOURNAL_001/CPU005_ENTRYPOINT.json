@@ -1,0 +1,6 @@
+{
+  "entrypoint": "/home/eldos/genesis_lab/tools/foundation_fp32_backward005.py",
+  "experiment": "FOUNDATION-FP32-BACKWARD-005",
+  "scope": "CPU_MOCK_NOT_GPU",
+  "source_sha256": "550dedbf076727568dd62fb612a84f64c581ca82adb81e1c284dd7b2309c51ca"
+}

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/home/eldos/genesis_lab/.venv/bin/python",
+    "-B",
+    "-m",
+    "tools.foundation_fp32_cpu_integration005",
+    "/home/eldos/genesis_lab/results/foundation_fp32_backward_005/preparation/CPU_NEGATIVE_SAVE_001",
+    "--fault",
+    "save"
+  ],
+  "expected_exit": 2,
+  "actual_exit": 2,
+  "scope": "CPU_MOCK_NOT_GPU"
+}

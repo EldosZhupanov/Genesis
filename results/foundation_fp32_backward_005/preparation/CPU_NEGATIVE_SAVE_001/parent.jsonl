@@ -1,0 +1,6 @@
+{"event": "start", "monotonic": 5910.89126809, "elapsed_s": 0.0012945140006195288, "budget": 90, "work": 75, "cleanup": 82}
+{"event": "single_thread_verified", "monotonic": 5910.894288438, "elapsed_s": 0.00431490200026019, "tasks": ["90902"], "prefix_s": 0, "campaign_started": null, "cleanup_all_owned_by": 5992.889973777}
+{"event": "spawn", "monotonic": 5910.90013457, "elapsed_s": 0.010160883000025933, "name": "worker", "pid": 90903, "argv": ["/home/eldos/genesis_lab/.venv/bin/python", "-B", "/home/eldos/genesis_lab/tools/foundation_fp32_backward005.py", "cpu-mock-worker", "--output", "/home/eldos/genesis_lab/results/foundation_fp32_backward_005/preparation/CPU_NEGATIVE_SAVE_001", "--started", "5910.889866263"]}
+{"event": "exit", "monotonic": 5914.232829107, "elapsed_s": 3.3428554700003588, "name": "worker", "pid": 90903, "exit_code": 2, "elapsed_command_s": 3.334729508000237}
+{"event": "cleanup_settled", "monotonic": 5914.244477791, "elapsed_s": 3.354504194000583, "pid": 90903, "seconds": 0.005131732999871019, "zombie_members": []}
+{"event": "finish", "monotonic": 5914.246842517, "elapsed_s": 3.3568689200001245, "owned_remaining": [], "cleanup_errors": []}

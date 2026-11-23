@@ -1,0 +1,16 @@
+{
+  "BF16": "NOT_TESTED",
+  "FP32_BACKWARD": "FAIL",
+  "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+  "FP32_GATE": "NO-GO",
+  "GRADIENTS": "NOT_TESTED",
+  "MEMORY": "PASS",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "STEADY_TIMING": "NOT_TESTED",
+  "elapsed_s": 2.521992247000526,
+  "first_error": {
+    "message": "CPU injected journal serialization failure",
+    "phase": "FP32_BACKWARD",
+    "type": "JournalFailure"
+  }
+}

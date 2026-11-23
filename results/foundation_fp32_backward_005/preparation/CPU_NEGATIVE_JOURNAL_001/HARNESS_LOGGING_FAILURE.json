@@ -1,0 +1,7 @@
+{
+  "status": "HARNESS_LOGGING_FAIL",
+  "kind": "journal_or_witness",
+  "type": "TypeError",
+  "message": "CPU injected journal serialization failure",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_backward003.py\", line 104, in __call__\n    return repair.append(event_file,event_source,event_stage,**payload)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_mock003.py\", line 36, in scoped_append\n    raise TypeError('CPU injected journal serialization failure')\nTypeError: CPU injected journal serialization failure\n"
+}

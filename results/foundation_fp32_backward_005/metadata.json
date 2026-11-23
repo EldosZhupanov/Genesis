@@ -1,0 +1,44 @@
+{
+  "experiment_id": "FOUNDATION-FP32-BACKWARD-005-PREPARATION",
+  "git_commit": "cba69995476735b740f5d08b16ad4640fd5d34c2",
+  "git_dirty": true,
+  "scope": "CPU_ONLY_NO_GPU_CAMPAIGN",
+  "benchmark_dataset": {
+    "name": "Original frozenB1T64H2K32V32FP32fixtures, two beta regimes",
+    "git_commit": "8e547fad5c380a0380c71c64f7ef2c7b0e17cee8",
+    "url": null
+  },
+  "environment": {
+    "os": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "python": "3.12.13 (main, May 10 2026, 19:30:01) [Clang 22.1.3 ]",
+    "ram_bytes": 9373351936,
+    "GPU": "NOT_PROBED; historicalRTX4050SM89only",
+    "CPU_cuda_visible_devices": "",
+    "parent": "single-native-thread required; TorchCPU in separate process"
+  },
+  "execution": {
+    "seeds": [],
+    "GPU_campaigns": 0,
+    "GPU_claim_created": false,
+    "optimizer_steps": 0,
+    "JIT_compilations": 0,
+    "execution_authorized": false,
+    "metadata_record_time_utc": "2026-11-23T14:41:04.623722+00:00"
+  },
+  "source_sha256": {
+    "tools/foundation_fp32_backward005.py": "a40ea1e3f6d3e15700bf26239428bcd379f621727f370f2e9449fdb4a8d0c726",
+    "tools/prepare_foundation_fp32_backward005.py": "3afecc0a6aa831906f5c859c2129892247405e361feee08a92cd11d66ef2d51d",
+    "tools/foundation_fp32_cpu_integration005.py": "5b52a8ae2abce2814d2a55e6c0be3fa22ae1b314bcb935f818fa77456f58f20e",
+    "tools/audit_foundation_fp32_backward005_preparation.py": "ae5ba54e7ef1abeb043ea549543406cb65b113b08afabd351ecda6084dc29e6b",
+    "tests/test_foundation_fp32_supervisor005.py": "76db9e6f05886003e7cffa795774d47d42984981bcb45f2a634b0e9162de64fb",
+    "tests/test_foundation_fp32_worker005.py": "a0e9b601b5aebb9b8bbd2a469b5e11e72e4451da38e293b597b35b46a80ebf69"
+  },
+  "final_checks": {
+    "supervisor": "36PASS3.05s",
+    "worker": "10PASS; exacttime inWORKER_TESTS_003.log",
+    "legacy_supervisor": "46PASS6.06s",
+    "remaining_tests_directory": "115PASS4optimizerDESELECTED1legacyforkwarning52.44s",
+    "coverage": "197uniquePASS in tests/; repeatedworker10 notdoublecounted; historicalexperiments notrerun",
+    "GPU": "NOT_TESTED"
+  }
+}

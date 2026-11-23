@@ -1,0 +1,9 @@
+........................................................................ [ 62%]
+...........................................                              [100%]
+=============================== warnings summary ===============================
+tests/test_foundation_kernel_missing001.py::test_owned_descendant_termination_with_bounded_observation
+  /home/eldos/genesis_lab/tools/foundation_kernel003_a002.py:174: DeprecationWarning: This process (pid=86751) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    pid=os.fork()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+115 passed, 4 deselected, 1 warning in 52.44s

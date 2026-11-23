@@ -1,0 +1,40 @@
+{
+  "BF16": "NOT_TESTED",
+  "CACHE_REUSE": "NOT_TESTED",
+  "CUDA_INTAKE": "PASS",
+  "FP32_BACKWARD": "NOT_TESTED",
+  "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+  "FP32_GATE": "NO-GO",
+  "GRADIENTS": "NOT_TESTED",
+  "LOGGER_INTEGRATION": "HARNESS_LOGGING_FAIL",
+  "MEMORY": "PARTIAL",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "STEADY_TIMING": "NOT_TESTED",
+  "SUPERVISOR": "PASS",
+  "TELEMETRY_COMPLETENESS": "UNAVAILABLE",
+  "cleanup_errors": [],
+  "elapsed_s": 2.5512951680002516,
+  "execution_scope": "CPU_MOCK_NOT_GPU",
+  "first_error": {
+    "kind": "witness_save",
+    "message": "OSError: CPU injected witness save failure",
+    "phase": "HARNESS_LOGGING",
+    "status": "HARNESS_LOGGING_FAIL",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_backward001.py\", line 214, in worker\n    o,s,_=call(xs,tag)\n          ^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_backward001.py\", line 203, in call\n    save(tag+'/forward.pt',dict(output=o.detach().cpu(),state=s.detach().cpu()))\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_backward001.py\", line 157, in save\n    torch.save(data,p);emit('witness',path=str(p.relative_to(output)),sha256=sha(p))\n    ^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_mock003.py\", line 52, in save_error\n    def save_error(*a,**kw):raise OSError('CPU injected witness save failure')\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: CPU injected witness save failure\n",
+    "type": "RuntimeError"
+  },
+  "inherited_first_error": {
+    "message": "CPU injected witness save failure",
+    "phase": "FP32_BACKWARD",
+    "type": "OSError"
+  },
+  "owned_remaining": [],
+  "parent_first_error": {
+    "message": "worker exit 2",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 109, in limit\n    try:yield\n        ^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 209, in execute\n    if code:raise RuntimeError(f'{name} exit {code}')\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: worker exit 2\n",
+    "type": "RuntimeError"
+  },
+  "telemetry_results": [],
+  "telemetry_scope": "Optional post-worker snapshots only; not concurrent operator conditions",
+  "whole_elapsed_s": 3.360336271000051
+}

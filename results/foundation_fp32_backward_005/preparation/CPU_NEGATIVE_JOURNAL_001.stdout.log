@@ -1,0 +1,40 @@
+{
+  "BF16": "NOT_TESTED",
+  "FP32_BACKWARD": "NOT_TESTED",
+  "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+  "FP32_GATE": "NO-GO",
+  "GRADIENTS": "NOT_TESTED",
+  "LOGGER_INTEGRATION": "HARNESS_LOGGING_FAIL",
+  "MEMORY": "PARTIAL",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "STEADY_TIMING": "NOT_TESTED",
+  "elapsed_s": 2.521992247000526,
+  "execution_scope": "CPU_MOCK_NOT_GPU",
+  "first_error": {
+    "kind": "journal_or_witness",
+    "message": "CPU injected journal serialization failure",
+    "phase": "HARNESS_LOGGING",
+    "status": "HARNESS_LOGGING_FAIL",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_backward003.py\", line 104, in __call__\n    return repair.append(event_file,event_source,event_stage,**payload)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_mock003.py\", line 36, in scoped_append\n    raise TypeError('CPU injected journal serialization failure')\nTypeError: CPU injected journal serialization failure\n",
+    "type": "TypeError"
+  },
+  "inherited_first_error": {
+    "message": "CPU injected journal serialization failure",
+    "phase": "FP32_BACKWARD",
+    "type": "JournalFailure"
+  },
+  "CUDA_INTAKE": "PASS",
+  "CACHE_REUSE": "NOT_TESTED",
+  "SUPERVISOR": "PASS",
+  "parent_first_error": {
+    "type": "RuntimeError",
+    "message": "worker exit 2",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 109, in limit\n    try:yield\n        ^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 209, in execute\n    if code:raise RuntimeError(f'{name} exit {code}')\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: worker exit 2\n"
+  },
+  "whole_elapsed_s": 3.283902154000316,
+  "cleanup_errors": [],
+  "TELEMETRY_COMPLETENESS": "UNAVAILABLE",
+  "telemetry_results": [],
+  "telemetry_scope": "Optional post-worker snapshots only; not concurrent operator conditions",
+  "owned_remaining": []
+}
