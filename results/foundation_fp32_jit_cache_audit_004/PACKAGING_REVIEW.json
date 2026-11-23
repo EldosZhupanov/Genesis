@@ -1,0 +1,17 @@
+{
+  "status": "PASS_PACKAGING_REVIEW",
+  "reviewer": "/root/jit_cache004_review",
+  "gitattributes_sha256": "1fc204bb4450accd7413e68100cd8f2431ac8b798ce86525f16c111c41498386",
+  "changed_scope": "Two literal new004CSV paths only; default whitespace checks explicit pluscr-at-eol. No eol conversion.",
+  "data_modified": false,
+  "source_modified": false,
+  "GPU_executed": false,
+  "checks": [
+    "Both CSVs match original3cb4b83bytes and respective manifests",
+    "Both retain68CRLF lines; SHA bf68e4c8ab870f864c2ee2dd7308adfe0dde7d20e133e9d1a32cf20866ff8a1d",
+    "JSON/Python paths unaffected",
+    "git diff5e3f11a --check PASS"
+  ],
+  "prior_FAILURE_preserved": "STAGED_CHECK_001.json/stdout/stderr;136warnings exit2",
+  "blockers": []
+}

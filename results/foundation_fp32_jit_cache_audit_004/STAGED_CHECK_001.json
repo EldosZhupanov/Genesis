@@ -1,0 +1,6 @@
+{
+  "command": "git show --format= --check 3cb4b83",
+  "exit_code": 2,
+  "reason": "CSV writer uses RFC-compatible CRLF; default Git whitespace checker flags CR at EOL. Prior working-diff check did not include untracked CSV. Earlier VALIDATION.json git_diff_check PASS is scoped to working diff, not full added artifacts.",
+  "supersedes_scope_claim": "VALIDATION.json git_diff_check"
+}

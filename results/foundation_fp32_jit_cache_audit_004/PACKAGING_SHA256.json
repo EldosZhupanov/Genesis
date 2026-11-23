@@ -1,0 +1,13 @@
+{
+  "scope": "Separate prospective packaging amendment; old manifests/data unchanged",
+  "sha256": {
+    ".gitattributes": "1fc204bb4450accd7413e68100cd8f2431ac8b798ce86525f16c111c41498386",
+    "results/foundation_fp32_jit_cache_audit_004/FINAL_SHA256.json": "8185bda9a4f90feb1a0d2aa0ba8b1ca2156d1934cef2ed07453e81cf53f0b04b",
+    "results/foundation_fp32_jit_cache_audit_004/PACKAGING_NOTE.md": "f7affb2a5e96fe325e24c82a73b7096f983d5d6f817fd67fca90100550d0df22",
+    "results/foundation_fp32_jit_cache_audit_004/PACKAGING_REVIEW.json": "961385f601fd7fabda75c2584863e1ef314ad6b9ca48c252122dac2783a2c234",
+    "results/foundation_fp32_jit_cache_audit_004/STAGED_CHECK_001.json": "8f8c4906e9e0915d1136de99e06ea012ef7e279df2d609fddcb97cab2ae4d9ee",
+    "results/foundation_fp32_jit_cache_audit_004/STAGED_CHECK_001.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/foundation_fp32_jit_cache_audit_004/STAGED_CHECK_001.stdout.log": "fd0b8fd89fe8453596ad9e53c5f094c4beec26f2fd043379e8aa83cf469deda9",
+    "results/foundation_fp32_jit_cache_audit_004/VALIDATION_002.json": "7ec5a83610290d048a3ad2a75793f0eb1ab56ddfa348a8a851328e24646b5aab"
+  }
+}
