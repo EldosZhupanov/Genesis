@@ -1,0 +1,52 @@
+[
+  {
+    "binaries": 0,
+    "cost": "WY analogues only",
+    "stage": "WY bwd (warps4,stages3)",
+    "state": "INCOMPLETE_INFERRED",
+    "tuning": "WY six configs incomplete"
+  },
+  {
+    "binaries": 0,
+    "cost": "WY analogues only",
+    "stage": "WY bwd (warps4,stages4)",
+    "state": "UNVISITED_EXPECTED",
+    "tuning": "WY six configs incomplete"
+  },
+  {
+    "binaries": 0,
+    "candidates": 4,
+    "cost": "No exact measured cold analogue",
+    "stage": "Reverse scalar cumsum warps1/2/4/8",
+    "state": "UNVISITED_EXPECTED",
+    "tuning": "new REVERSE=True autotune key"
+  },
+  {
+    "binaries": null,
+    "cost": "Not isolated",
+    "stage": "Torch dk.add_, dg.add_ and autograd objective/dispatch",
+    "state": "UNVISITED_OR_UNINSTRUMENTED",
+    "tuning": "Unknown/implementation-dependent"
+  },
+  {
+    "binaries": null,
+    "cost": "Not measured",
+    "stage": "Six grads x two CPU oracles x two repeats x two beta regimes",
+    "state": "UNVISITED",
+    "tuning": "Usually same tensor specialization across values; not proven before runtime"
+  },
+  {
+    "binaries": null,
+    "cost": "Not measured",
+    "stage": "Final lifetime memory CUDA/allocator guards",
+    "state": "UNVISITED",
+    "tuning": "None expected"
+  },
+  {
+    "binaries": null,
+    "cost": "Not measured",
+    "stage": "Two warmup + five samples x two operations x two regimes",
+    "state": "UNVISITED",
+    "tuning": "no_grad vs gradient flags/strides may introduce keys; must trace"
+  }
+]

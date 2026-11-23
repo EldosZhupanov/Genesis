@@ -1,0 +1,1372 @@
+[
+  {
+    "candidate_count": 9,
+    "configs_timings": [
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.5294080041348934,
+          0.27811840176582336,
+          0.7806976065039636
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.5196800231933594,
+          0.47534079551696773,
+          0.5242879986763
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 4,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.6676480174064636,
+          0.6463487863540649,
+          0.6756352066993713
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.012304000090807676,
+          0.01228800043463707,
+          0.013311999849975109
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.011264000087976456,
+          0.010239999741315842,
+          0.011264000087976456
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 4,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.010239999741315842,
+          0.010239999741315842,
+          0.010239999741315842
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          0.011264000087976456,
+          0.011264000087976456,
+          0.011264000087976456
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          0.011264000087976456,
+          0.011264000087976456,
+          0.011264000087976456
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 4,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          0.010239999741315842,
+          0.010239999741315842,
+          0.011264000087976456
+        ]
+      ]
+    ],
+    "key": [
+      2,
+      2,
+      32,
+      32,
+      64,
+      32,
+      32,
+      true,
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32"
+    ],
+    "minimum_config": {
+      "ir_override": null,
+      "kwargs": {},
+      "maxnreg": null,
+      "num_ctas": 1,
+      "num_stages": 4,
+      "num_warps": 4,
+      "pre_hook": null
+    },
+    "minimum_timings": [
+      0.010239999741315842,
+      0.010239999741315842,
+      0.010239999741315842
+    ],
+    "path": "73RNSJEIIYSICYBUPKVABSIEPYDEH36EMTN57GVI3I4FIAYHA5BA/chunk_bwd_kernel_dv_local.autotune.json",
+    "provenance": "Persisted tuning result; reuse conditional on complete cache key; no final launch trace",
+    "sha256": "376cb0160110fba25ae1da7d945a6526a59bcf91ac703255d74a83e64ac7a7aa"
+  },
+  {
+    "candidate_count": 9,
+    "configs_timings": [
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.29900801181793213,
+          0.2983936071395874,
+          0.29962239861488343
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.29900799691677094,
+          0.2977791965007782,
+          0.30023679733276365
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 4,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.30054399371147156,
+          0.3002367913722992,
+          0.3008511960506439
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.12902399897575378,
+          0.12902399897575378,
+          0.12902399897575378
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.7531520128250122,
+          0.7485439777374268,
+          0.7550976157188416
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 4,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.9871360063552856,
+          0.98160640001297,
+          0.9926656126976012
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          0.013311999849975109,
+          0.013311999849975109,
+          0.014336000196635723
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          0.011264000087976456,
+          0.011264000087976456,
+          0.01228800043463707
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 4,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          0.011264000087976456,
+          0.010239999741315842,
+          0.011264000087976456
+        ]
+      ]
+    ],
+    "key": [
+      2,
+      2,
+      32,
+      32,
+      64,
+      64,
+      64,
+      false,
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32"
+    ],
+    "minimum_config": {
+      "ir_override": null,
+      "kwargs": {},
+      "maxnreg": null,
+      "num_ctas": 1,
+      "num_stages": 4,
+      "num_warps": 8,
+      "pre_hook": null
+    },
+    "minimum_timings": [
+      0.011264000087976456,
+      0.010239999741315842,
+      0.011264000087976456
+    ],
+    "path": "L23IVS7WFQYU5BGQCSUPII6FZGYGZIGWLEANL4PCNYF6736JEMNQ/recompute_w_u_fwd_kernel.autotune.json",
+    "provenance": "Persisted tuning result; reuse conditional on complete cache key; no final launch trace",
+    "sha256": "d86c600e8e5e7ae77731326bea7c6ac3f3191e556bafb25e56ba3a29d8096035"
+  },
+  {
+    "candidate_count": 4,
+    "configs_timings": [
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.1730560064315796,
+          0.17285120487213135,
+          0.1730560064315796
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.30003198981285095,
+          0.29921279549598695,
+          0.30044159293174744
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.09830400347709656,
+          0.09502720236778259,
+          0.10383359789848327
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.06604800000786781,
+          0.06451199948787689,
+          0.06758400052785873
+        ]
+      ]
+    ],
+    "key": [
+      2,
+      2,
+      32,
+      32,
+      64,
+      true,
+      false,
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32"
+    ],
+    "minimum_config": {
+      "ir_override": null,
+      "kwargs": {
+        "BV": 64
+      },
+      "maxnreg": null,
+      "num_ctas": 1,
+      "num_stages": 1,
+      "num_warps": 4,
+      "pre_hook": null
+    },
+    "minimum_timings": [
+      0.06604800000786781,
+      0.06451199948787689,
+      0.06758400052785873
+    ],
+    "path": "MFLRBKGG4ZCTZAKP6OF2OEBCFGGOHOSUTG2CJ56PSMWLKYZHPLIQ/chunk_gated_delta_rule_bwd_kernel_dhu_blockdim64.autotune.json",
+    "provenance": "Persisted tuning result; reuse conditional on complete cache key; no final launch trace",
+    "sha256": "73786d83e642be27b8738448eb81c1bb636135cd7e7636d380df316e9f3b4f01"
+  },
+  {
+    "candidate_count": 8,
+    "configs_timings": [
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.23654399812221527,
+          0.23449599742889404,
+          0.23756800591945648
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.21807999908924103,
+          0.2162559986114502,
+          0.21809920370578764
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.11161600053310394,
+          0.11059200018644333,
+          0.11161600053310394
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.20735999941825867,
+          0.20705279707908633,
+          0.20766720175743103
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.01228800043463707,
+          0.01228800043463707,
+          0.013311999849975109
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.5263360142707825,
+          0.5242879986763,
+          0.5292031764984131
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.03276799991726875,
+          0.03276799991726875,
+          0.03276799991726875
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.27136000990867615,
+          0.27033600211143494,
+          0.27238398790359497
+        ]
+      ]
+    ],
+    "key": [
+      2,
+      2,
+      32,
+      32,
+      64,
+      false,
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32"
+    ],
+    "minimum_config": {
+      "ir_override": null,
+      "kwargs": {
+        "BV": 32
+      },
+      "maxnreg": null,
+      "num_ctas": 1,
+      "num_stages": 2,
+      "num_warps": 4,
+      "pre_hook": null
+    },
+    "minimum_timings": [
+      0.01228800043463707,
+      0.01228800043463707,
+      0.013311999849975109
+    ],
+    "path": "OMLCQTA62XE3Z2UKWIN64KU3QBUWJ7EGR5KCXK6O5ZJAR2HLBIJQ/chunk_gated_delta_rule_fwd_kernel_h_blockdim64.autotune.json",
+    "provenance": "Persisted tuning result; reuse conditional on complete cache key; no final launch trace",
+    "sha256": "1225971fa1d0f0ba5d49a095d41cc0994f9ee852cdf9c8560f4d5198549775b0"
+  },
+  {
+    "candidate_count": 8,
+    "configs_timings": [
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.09881599992513657,
+          0.09850880205631256,
+          0.09912319779396057
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.23296000063419342,
+          0.23265279829502106,
+          0.23326720297336578
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.11059200018644333,
+          0.10158079862594604,
+          0.13701120018959045
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.20531199872493744,
+          0.20500479638576508,
+          0.2056192010641098
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.0655359998345375,
+          0.061030399054288864,
+          0.07720960229635239
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.5504000075161457,
+          0.28774400353431706,
+          0.8130560114979745
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.01228800043463707,
+          0.01228800043463707,
+          0.013311999849975109
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 1,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.14950400590896606,
+          0.14745600521564484,
+          0.15052799880504608
+        ]
+      ]
+    ],
+    "key": [
+      2,
+      2,
+      32,
+      32,
+      64,
+      false,
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32"
+    ],
+    "minimum_config": {
+      "ir_override": null,
+      "kwargs": {
+        "BV": 32
+      },
+      "maxnreg": null,
+      "num_ctas": 1,
+      "num_stages": 1,
+      "num_warps": 4,
+      "pre_hook": null
+    },
+    "minimum_timings": [
+      0.01228800043463707,
+      0.01228800043463707,
+      0.013311999849975109
+    ],
+    "path": "PWR2GVGTGITPANCZEJDLSKGZYOK7SVIOF4Y2HRLVE55TPTZ4JTWQ/chunk_gated_delta_rule_fwd_kernel_h_blockdim64.autotune.json",
+    "provenance": "Persisted tuning result; reuse conditional on complete cache key; no final launch trace",
+    "sha256": "baa687f93bfde3bfc51a3ee96c78ca7c384cbbcc73945a51e740b0702e9bd518"
+  },
+  {
+    "candidate_count": 6,
+    "configs_timings": [
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BK": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 1,
+          "pre_hook": null
+        },
+        [
+          0.03481600061058998,
+          0.03379200026392937,
+          0.035840000957250595
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BK": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.07065600156784058,
+          0.07065600156784058,
+          0.07065600156784058
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BK": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.058880001306533813,
+          0.058368001133203506,
+          0.05939200147986412
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BK": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 1,
+          "pre_hook": null
+        },
+        [
+          0.05375999957323074,
+          0.052838399261236194,
+          0.0546815998852253
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BK": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.07833600044250488,
+          0.07741440236568452,
+          0.07925759851932526
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BK": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.053247999399900436,
+          0.053247999399900436,
+          0.05427199974656105
+        ]
+      ]
+    ],
+    "key": [
+      2,
+      2,
+      32,
+      16,
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32"
+    ],
+    "minimum_config": {
+      "ir_override": null,
+      "kwargs": {
+        "BK": 32
+      },
+      "maxnreg": null,
+      "num_ctas": 1,
+      "num_stages": 3,
+      "num_warps": 1,
+      "pre_hook": null
+    },
+    "minimum_timings": [
+      0.03481600061058998,
+      0.03379200026392937,
+      0.035840000957250595
+    ],
+    "path": "RW4GTLSNILZN33JXFY257XHU7RN3DIBJDPPCU7J6Z6XU2GWUT4LA/chunk_gated_delta_rule_fwd_kkt_solve_kernel.autotune.json",
+    "provenance": "Persisted tuning result; reuse conditional on complete cache key; no final launch trace",
+    "sha256": "add2e512f152595a5438f950dd04eab137fa99bbee6c0e1c67866e02c9acf459"
+  },
+  {
+    "candidate_count": 9,
+    "configs_timings": [
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.24268800020217896,
+          0.24166400730609894,
+          0.2443263977766037
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.18329599499702454,
+          0.18311679661273955,
+          0.18534399569034576
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 4,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.24166399985551834,
+          0.24104959964752198,
+          0.2422784000635147
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.12544000148773193,
+          0.12513279914855957,
+          0.1257472038269043
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          1.0316799879074097,
+          1.0307583808898926,
+          1.0326015949249268
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 4,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.12390399724245071,
+          0.12328959703445436,
+          0.12451839745044709
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          0.24473600089550018,
+          0.24371199309825897,
+          0.2457599937915802
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          0.2385919988155365,
+          0.23695360422134398,
+          0.2545664072036743
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 4,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          0.04198399931192398,
+          0.041369599103927616,
+          0.042598399519920345
+        ]
+      ]
+    ],
+    "key": [
+      2,
+      2,
+      32,
+      32,
+      64,
+      32,
+      32,
+      true,
+      false,
+      true,
+      false,
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32"
+    ],
+    "minimum_config": {
+      "ir_override": null,
+      "kwargs": {},
+      "maxnreg": null,
+      "num_ctas": 1,
+      "num_stages": 4,
+      "num_warps": 8,
+      "pre_hook": null
+    },
+    "minimum_timings": [
+      0.04198399931192398,
+      0.041369599103927616,
+      0.042598399519920345
+    ],
+    "path": "WOBVB4GA2OJYYBREEQZCY6UDRZ7MEMPIM7YWJWTULHOZPCD3P6QA/chunk_bwd_kernel_dqkwg.autotune.json",
+    "provenance": "Persisted tuning result; reuse conditional on complete cache key; no final launch trace",
+    "sha256": "f6564c4c8b9ef77254bf274c79beb0e6181af2476d859b0a23e59bdfe7e0ab0e"
+  },
+  {
+    "candidate_count": 3,
+    "configs_timings": [
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BK": 128,
+            "BV": 128
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          Infinity,
+          Infinity,
+          Infinity
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BK": 64,
+            "BV": 64
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.15667199343442917,
+          0.1560575932264328,
+          0.15728639364242555
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {
+            "BK": 32,
+            "BV": 32
+          },
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.173567995429039,
+          0.1714175969362259,
+          0.17571839392185212
+        ]
+      ]
+    ],
+    "key": [
+      2,
+      2,
+      32,
+      32,
+      64,
+      false,
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32",
+      "torch.float32"
+    ],
+    "minimum_config": {
+      "ir_override": null,
+      "kwargs": {
+        "BK": 64,
+        "BV": 64
+      },
+      "maxnreg": null,
+      "num_ctas": 1,
+      "num_stages": 3,
+      "num_warps": 4,
+      "pre_hook": null
+    },
+    "minimum_timings": [
+      0.15667199343442917,
+      0.1560575932264328,
+      0.15728639364242555
+    ],
+    "path": "XGNLEDJ334SA2XMKBAXMGMNQN67AMPTSTYJKCFWIW72CNUDD5FRA/chunk_fwd_kernel_o.autotune.json",
+    "provenance": "Persisted tuning result; reuse conditional on complete cache key; no final launch trace",
+    "sha256": "7d4fb987b7fee2c0988be782944c220ce5c1b42494a15f1baa3efe622e4807ed"
+  },
+  {
+    "candidate_count": 4,
+    "configs_timings": [
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 1,
+          "pre_hook": null
+        },
+        [
+          0.014336000196635723,
+          0.014336000196635723,
+          0.014336000196635723
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 2,
+          "pre_hook": null
+        },
+        [
+          0.006144000217318535,
+          0.006144000217318535,
+          0.006144000217318535
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 4,
+          "pre_hook": null
+        },
+        [
+          0.005168000003322959,
+          0.005119999870657921,
+          0.006144000217318535
+        ]
+      ],
+      [
+        {
+          "ir_override": null,
+          "kwargs": {},
+          "maxnreg": null,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "num_warps": 8,
+          "pre_hook": null
+        },
+        [
+          0.005119999870657921,
+          0.005107199866324664,
+          0.005119999870657921
+        ]
+      ]
+    ],
+    "key": [
+      1,
+      2,
+      64,
+      false,
+      false,
+      "torch.float32",
+      "torch.float32"
+    ],
+    "minimum_config": {
+      "ir_override": null,
+      "kwargs": {},
+      "maxnreg": null,
+      "num_ctas": 1,
+      "num_stages": 3,
+      "num_warps": 8,
+      "pre_hook": null
+    },
+    "minimum_timings": [
+      0.005119999870657921,
+      0.005107199866324664,
+      0.005119999870657921
+    ],
+    "path": "ZW72ZVM7XELA7WOFSYEOM4XE5H3VSXYDV54ALHAIHIWYF4XHUXEA/chunk_local_cumsum_scalar_kernel.autotune.json",
+    "provenance": "Persisted tuning result; reuse conditional on complete cache key; no final launch trace",
+    "sha256": "f7aa1da4aa1027d9ebc5c406596d851e2a8cef8d4a3a19a4e1c06d8f69ccbe4b"
+  }
+]

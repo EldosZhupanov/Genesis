@@ -1,3 +1,22 @@
+# FOUNDATION FP32 JIT CACHE AUDIT004 — 2026-11-23
+
+GO_DESIGN_ONLY. Independent saved-file CPU audit; no GPU/ML import/JIT or claim.
+67completegroups/11new/469absolutechildpaths verified; all previous cache/claims/
+results/checkpoints intact.11new exact003 compiler-return matches;46inherited
+cache groups lack per-hash A002return records (not invented). WY autotuning not
+complete:2WY variants and4reverse-cumsum candidates expected, laterkeys unknown.
+Measured003completedcompiler/cachewall254.939714875s; no backward result exists.
+300s reproducible completion NOT_JUSTIFIED. Proposed600s ceiling (same512MiB /
+1024MiBfree), explicitly conditional/notauthorized; scenarios85.749/208.761/569.597s.
+No numericalGPU PASS. FP32gradients/finalmemory/steadytime unqualified; BF16separate.
+See research/FOUNDATION_FP32_JIT_CACHE_AUDIT_004.md and NEXT_STEPS_004; sixstdlib
+regressions PASS, independent read-only review PASS. Nextownerdecision: prospective
+resourcecontract before new frozenreview/claim; no models/training/Gate004/push.
+
+---
+
+Previous status retained verbatim below.
+
 # FOUNDATION FP32 BACKWARD003 — 2026-11-23
 
 PARTIAL: logger integrated, first backward JIT exceeded work deadline.

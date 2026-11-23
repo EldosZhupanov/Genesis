@@ -1,0 +1,40 @@
+{
+  "status": "PASS_INDEPENDENT_CPU_AUDIT_AND_HANDOFF",
+  "reviewer": "/root/jit_cache004_review",
+  "read_only": true,
+  "GPU_execution": false,
+  "ML_imports": false,
+  "cache_writes": false,
+  "reviewed_sha256": {
+    "tools/audit_foundation_fp32_jit004.py": "3464897e38891c11b67217276e9e0786079089b8b02ba9d6d9bf520a437faa41",
+    "tests/test_foundation_fp32_jit004.py": "6ac48d2d17515d80416ff9c7797ec117336bf21754d9d71d479da6b282b59bca",
+    "research/FOUNDATION_FP32_JIT_CACHE_AUDIT_004.md": "e9af00835045f68b86ae7463e2c3b0d9b2776fa39c686d5435e7f8365981ddc3",
+    "research/FOUNDATION_FP32_NEXT_STEPS_004.md": "a85bea15873a5b4605e589cdf27d3b6df2b812b6a7495d749490a6a4696e2023",
+    "results/foundation_fp32_jit_cache_audit_004/README.md": "4998522c3e07647a78a94615a4adb63d92a120f8ccae412d8dd05750220e3e18",
+    "results/foundation_fp32_jit_cache_audit_004/metadata.json": "46cff2d1ee232a65f39f7d97f11ad96f18375fb06fda97c6fd6b45b970133719",
+    "results/foundation_fp32_jit_cache_audit_004/run002/SHA256.json": "f50e7571f4b8dc970cec6d834aca31026b9132998e67ea9e665209895682581d"
+  },
+  "source_sha256": "3464897e38891c11b67217276e9e0786079089b8b02ba9d6d9bf520a437faa41",
+  "independent_checks": [
+    "67complete groups/469absolutechildreferences and all saved SHA256",
+    "Exact equality of stdlib audit() with run002/AUDIT.json",
+    "6unittest tests PASS1.800s in reviewer process",
+    "1323currentfrozen/1186history/194source/19raw003/482rawA002/462original/456private001/457private002/549cache checked",
+    "All Markdown report and README links resolve",
+    "Full old live document bytes retained",
+    "Resource85.748561854/208.760535926/569.596522704s independently recomputed",
+    "Memory403850240B static only; no final lifetime qualification",
+    "All static source anchors checked"
+  ],
+  "limitations": [
+    "Incomplete stage3 identification order-inferred, not metadata-recorded",
+    "46inherited groups lack per-hash A002compiler_return logs",
+    "No original ASTSource signature/constexpr mapping retained",
+    "Triton/Torch inspected installed RECORD is not signed full-wheel provenance",
+    "600s proposed ceiling, not authorization or guarantee",
+    "GO_DESIGN_ONLY; GPU gradients NOT_TESTED, primitivePARTIAL, BF16NOT_TESTED"
+  ],
+  "blockers": [],
+  "post_review_change": "Only NOW.md typo549cachebytes ->549cachefiles; no code/result/report changes",
+  "recorded_utc": "2026-11-23T14:11:17.767386+00:00"
+}

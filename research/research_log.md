@@ -311,3 +311,17 @@ Owned[]/cleanupErrors[],0.241270575scleanup; no retry. PrimitivePARTIAL/BF16NOT_
 New003cache67completegroups/11new, inventoryonlynotreuseapproval. NextCPU-onlyaudit
 ofremainingcompilations before separatelyauthorizedreviewednewcampaign; noBF16/
 A/Bmodels/Gate004/training/optimizer/cloud/push. Allnegativeevidence preserved.
+
+
+## 2026-11-23 — FOUNDATION-FP32-JIT-CACHE-AUDIT-004
+
+CPU-only independent saved-artifact audit, GO_DESIGN_ONLY; no GPU/ML import/JIT,
+no cache writes/copy or campaign claim. Base5e3f11a.67complete/11new groups,469child
+paths,549cachefiles and all historical manifests verified.21exact003returns;46
+inheritedgroups have archived provenance without exact A002per-hashreturnlogs.
+2WY+4reversecumsum candidates expected; unknown futurekey uppercount. Measured
+21returns254.939714875s;300s completion NOT_JUSTIFIED. Conditional scenarios
+85.749/208.761/569.597s;600s proposed NOTauthorized, original memorylimits unchanged.
+SixstdlibtestsPASS and independent source/resultsreviewPASS; no backward numerical
+PASS/finalmemory/steadytime. PrimitivePARTIAL/BF16NOT_TESTED; A/Bmodels/Gate004/
+training/optimizer/cloud/push remain out of scope. See new audit004/nextsteps004.

@@ -1,0 +1,92 @@
+{
+  "A002_outer_s": 280.96,
+  "A002_residual_NOT_pure_overhead_s": 37.3407948020012,
+  "backward003_outer_s": 281.18,
+  "backward003_residual_NOT_pure_overhead_s": 26.240285125000753,
+  "cold003_s": 254.85948422099955,
+  "completed003_total_s": 254.93971487499925,
+  "completed_A002_s": 243.61920519799878,
+  "fit_within_300": "NOT_JUSTIFIED",
+  "formula": "2*cWY + 4*cReverseProxy + retuning + correctness/memory/timing + startup/cleanup + unknown allowance",
+  "inherited003_s": 0.08023065399970619,
+  "known_missing_candidate_lower_model": 6,
+  "measured_WY_s": [
+    58.41462325600014,
+    63.35215937399994,
+    64.44910925799991,
+    24.66802404500004
+  ],
+  "measured_other_cold_s": [
+    15.450021418000006,
+    6.945302096999967,
+    6.410957958999916,
+    5.4984383240000625,
+    2.8531284409998534,
+    2.8774671909998233,
+    3.9402528579998943
+  ],
+  "memory": {
+    "autotuner_L2_flush": 268435456,
+    "cap_bytes": 536870912,
+    "estimated_bytes": 403850240,
+    "margin_bytes": 133020672,
+    "min_CUDA_free_bytes": 1073741824,
+    "payload": 82944,
+    "reserve": 134217728,
+    "status": "STATIC_FITS_ONLY; full backward lifetime peak remains unmeasured",
+    "workspace_adjoints": 1114112
+  },
+  "proposed_NOT_authorized": {
+    "allocated_bytes": 536870912,
+    "execute": false,
+    "min_free_bytes": 1073741824,
+    "rationale": "Planning ceiling above the conservative scenario; not a guarantee. Same complete FP32 scope. Prospective deadlines, new supervisor/source review and explicit owner authorization still required.",
+    "wall_s": 600
+  },
+  "scenario_assumptions": "Same source/options/dtypes/strides and exact cache keys; no cache invalidation. WY uses observed min/median/2*max. Reverse cumsum uses other cold kernels min/median/max as UNVALIDATED proxies. All noncompiler and unknown allowances are planning choices, not measurements or confidence bounds.",
+  "scenarios": {
+    "conservative_scenario_not_upper_bound": {
+      "arithmetic_fits_300": false,
+      "completed_compile_proxy_WY_s": 128.89821851599982,
+      "components_s": {
+        "correctness_oracles_final_memory_warmup_timing_s": 30,
+        "four_reverse_cumsum_compilations": 61.80008567200002,
+        "potential_retuning_s": 40,
+        "startup_cache_load_cleanup_s": 60,
+        "two_WY_compilations": 257.79643703199963,
+        "unvisited_specialization_allowance_s": 120
+      },
+      "cumsum_proxy_s": 15.450021418000006,
+      "total_s": 569.5965227039997
+    },
+    "evidence_based_conditional": {
+      "arithmetic_fits_300": true,
+      "completed_compile_proxy_WY_s": 60.88339131500004,
+      "components_s": {
+        "correctness_oracles_final_memory_warmup_timing_s": 15,
+        "four_reverse_cumsum_compilations": 21.99375329600025,
+        "potential_retuning_s": 20,
+        "startup_cache_load_cleanup_s": 30,
+        "two_WY_compilations": 121.76678263000008,
+        "unvisited_specialization_allowance_s": 0
+      },
+      "cumsum_proxy_s": 5.4984383240000625,
+      "total_s": 208.76053592600033
+    },
+    "optimistic": {
+      "arithmetic_fits_300": true,
+      "completed_compile_proxy_WY_s": 24.66802404500004,
+      "components_s": {
+        "correctness_oracles_final_memory_warmup_timing_s": 5,
+        "four_reverse_cumsum_compilations": 11.412513763999414,
+        "potential_retuning_s": 5,
+        "startup_cache_load_cleanup_s": 15,
+        "two_WY_compilations": 49.33604809000008,
+        "unvisited_specialization_allowance_s": 0
+      },
+      "cumsum_proxy_s": 2.8531284409998534,
+      "total_s": 85.74856185399949
+    }
+  },
+  "unvisited_upper_count": null
+}

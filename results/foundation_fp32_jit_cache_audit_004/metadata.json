@@ -1,0 +1,47 @@
+{
+  "experiment_id": "FOUNDATION-FP32-JIT-CACHE-AUDIT-004",
+  "execution_scope": "CPU_SAVED_FILES_ONLY_NO_ML_IMPORT",
+  "git_commit": "5e3f11a9a3c51151996c2d2ae63a70220e66abd6",
+  "git_dirty": true,
+  "benchmark_dataset": {
+    "name": "Frozen BACKWARD003/A002 raw/cache artifacts",
+    "git_commit": "68d6750",
+    "url": null
+  },
+  "environment": {
+    "os": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "python": "3.12.13",
+    "gpu": "NOT_PROBED; inherited RTX4050 SM89 provenance only",
+    "profile": "not applicable, no compilation",
+    "threads": 1,
+    "env_vars": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    }
+  },
+  "execution": {
+    "command_line": ".venv/bin/python -B tools/audit_foundation_fp32_jit004.py --output results/foundation_fp32_jit_cache_audit_004/run002",
+    "seeds": [],
+    "timeout_seconds": null,
+    "audit_record_time_utc": "2026-11-23T14:10:09.725208+00:00",
+    "GPU_executed": false,
+    "ML_imported": false,
+    "compile_executed": false
+  },
+  "source_sha256": {
+    "tools/audit_foundation_fp32_jit004.py": "3464897e38891c11b67217276e9e0786079089b8b02ba9d6d9bf520a437faa41",
+    "tests/test_foundation_fp32_jit004.py": "6ac48d2d17515d80416ff9c7797ec117336bf21754d9d71d479da6b282b59bca",
+    "results/foundation_fp32_jit_cache_audit_004/INPUT_STATE.json": "3a481d3309a32175c05c088d710400da2b7810b40ce17ef983ba36c0e064081c"
+  },
+  "result_manifest_sha256": "f50e7571f4b8dc970cec6d834aca31026b9132998e67ea9e665209895682581d",
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m pytest -q tests/test_foundation_fp32_jit004.py",
+    "result": "6 passed in 1.61s",
+    "log_sha256": "4a8b1839523a93ba06a70bcccfd804b993b7aa131066d6f9515f460fa8f46ef4"
+  },
+  "limitations": [
+    "Current device availability not checked",
+    "No gradient numerical computation or GPU results",
+    "Installed Triton/Torch RECORD checks are not signed full wheel provenance",
+    "Timing scenarios conditional, not confidence bounds"
+  ]
+}

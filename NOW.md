@@ -1,3 +1,24 @@
+# FOUNDATION FP32 JIT CACHE AUDIT004 — 2026-11-23
+
+GO_DESIGN_ONLY, CPU-only; no GPU/API/NVIDIA/ML import/JIT or new claim.
+Read research/FOUNDATION_FP32_JIT_CACHE_AUDIT_004.md and
+research/FOUNDATION_FP32_NEXT_STEPS_004.md. Base5e3f11a, branch
+research/fp32-backward-jit-cache-audit-004.67completegroups/11new/469childpaths
+and549cachefiles verified;1323currentfrozen/1186history/194source/19raw003/
+482rawA002/462originalcache/456private001/457private002 hashes PASS.
+00321returns254.939714875s; WY4total210.883915933s.2WY+4reversecumsum
+candidates remain expected; unvisited uppercount unknown.300s completion NOT_JUSTIFIED.
+Conditional scenarios85.749/208.761/569.597s;600s whole ceiling proposal only,
+original512MiBallocated/1024MiBfree and unchangedFP32scope. Need explicitowner
+approval/newprotocol/claim/frozenreview before GPU. No cache copy performed.
+Backward/gradients NOT_TESTED, finalmemory/timing unknown, primitivePARTIAL,
+BF16NOT_TESTED; no A/Bmodels/Gate004/training/optimizer/cloud/push.
+Stdlib6testsPASS; independent read-onlysource/results review PASS.
+
+---
+
+Previous live status retained verbatim below.
+
 # FOUNDATION FP32 BACKWARD003 — 2026-11-23
 
 PARTIAL: logger integrated, first backward JIT exceeded work deadline.
