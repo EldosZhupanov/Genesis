@@ -1,0 +1,42 @@
+{
+  "scope": "Post-run CPU-only checks; historical preparation files unchanged; counts not pooled because selections overlap",
+  "new_result_auditor": {
+    "command": "CUDA_VISIBLE_DEVICES='' .venv/bin/python -m pytest -q tests/test_foundation_fp32_backward005_result_audit.py",
+    "passed": 8,
+    "failed": 0,
+    "seconds": 2.28,
+    "log": "RESULT_AUDITOR_TESTS.log"
+  },
+  "supervisor": {
+    "command": "CUDA_VISIBLE_DEVICES='' .venv/bin/python -m pytest -q tests/test_foundation_fp32_supervisor003.py tests/test_foundation_fp32_supervisor005.py",
+    "passed": 29,
+    "failed": 7,
+    "seconds": 2.76,
+    "cause": "Canonical CAMPAIGN_CLAIM absence assumed in immutable pre-run tests; now legitimately exists",
+    "log": "SUPERVISOR_TESTS.log"
+  },
+  "broader_regression": {
+    "command": "CUDA_VISIBLE_DEVICES='' .venv/bin/python -m pytest -q -k 'not test_small_batch_can_be_fitted' --ignore=tests/test_foundation_fp32_supervisor003.py --ignore=tests/test_foundation_fp32_supervisor005.py",
+    "passed": 236,
+    "failed": 2,
+    "skipped": 5,
+    "optimizer_deselected": 4,
+    "warnings": 40,
+    "seconds": 81.05,
+    "causes": [
+      "Exact545cache membership pre-run assertion after legitimate growth to596",
+      "Combined Torch collection conflicts with old stdlib-only import test"
+    ],
+    "log": "CPU_REGRESSION.log"
+  },
+  "isolated_import": {
+    "command": "CUDA_VISIBLE_DEVICES='' .venv/bin/python -m pytest -q tests/test_foundation_kernel003_a002.py::test_config_and_import",
+    "passed": 1,
+    "failed": 0,
+    "seconds": 0.03,
+    "log": "ISOLATED_STDLIB_IMPORT.log"
+  },
+  "unqualified_suite_pass": false,
+  "optimizer_steps": 0,
+  "GPU_replays": 0
+}

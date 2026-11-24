@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "files": 549,
+  "source": "/home/eldos/.cache/genesis/foundation_kernel_003_deps/triton_fp32_backward003_run001",
+  "manifest": "results/foundation_fp32_backward_003/POST_CACHE_INVENTORY.json"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "counts": {
+    "SOURCE_SHA256.json": 325,
+    "PRESERVED_FILES.json": 1356,
+    "CPU_EVIDENCE_SHA256.json": 115,
+    "raw": 36
+  },
+  "live_previous_bytes_retained": true,
+  "new_report_links_valid": true
+}

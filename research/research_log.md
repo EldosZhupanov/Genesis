@@ -341,3 +341,23 @@ forkwarning; finalsuper36/worker10,independent36/10PASS. CPUfull0039witness76com
 1d86253a336d2230ce85f94b1335100ea85a512c1e80ec5c878335d31c209320 awaitingseparate
 ownerapproval. No005GPUclaim/run001/realapprovalfile, noBF16/optimizer/training/
 Gate004/cloud/push. PrimitivePARTIAL. See new005preparation report/nextsteps.
+
+
+## 2026-11-24 — authorized FP32 BACKWARD005/run001 result
+
+# FOUNDATION FP32 BACKWARD005 — executed 2026-11-24
+
+FP32 qualification PASS; independent read-only audit PASS. One run001 consumed.
+Read research/FOUNDATION_FP32_BACKWARD_005.md and FOUNDATION_FP32_NEXT_STEPS_005_RESULT.md.
+LaunchHEAD32c84ace, sourcefreeze5b86069, immutable raw e7ec2af; approved manifest
+SHA1d86253a336d2230ce85f94b1335100ea85a512c1e80ec5c878335d31c209320.
+Two beta regimes/two repeats/six gradients/twoFP64oracles PASS, both repeats bitwise
+same. Worstgradient ratio.31072288226, relativeL2.000946674016; no first blocker.
+Whole83.631s; allocated268750848B/reserved270532608B/minnativefree4664066048B.
+19compiler calls13hits6cold total50.080s. Operator timings in report, no model claims.
+325source/1356history/545seed/549old003cache hashes unchanged. No retry/resume.
+CPU result-audit8PASS; preserved broader regression9FAIL from pre-run assumptions/
+combined import, documented, not an unqualified suitePASS;40legacyfork warnings.
+OVERALL_PRIMITIVE_GATE PARTIAL, BF16 NOT_TESTED. Next: separate CPU-only BF16
+prospective design/review and owner approval before execution. No BF16/ Gate004/
+modelsA/B/training/optimizer/cloud/push performed or authorized automatically.

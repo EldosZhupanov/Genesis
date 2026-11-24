@@ -1,0 +1,49 @@
+........................................................................ [ 29%]
+......................F.............................F................... [ 59%]
+.............................................ssss..............s........ [ 88%]
+...........................                                              [100%]
+=================================== FAILURES ===================================
+___________________ test_cache_identity_keys_and_exclusions ____________________
+
+    def test_cache_identity_keys_and_exclusions():
+>       seed = g.verify_seed()
+               ^^^^^^^^^^^^^^^
+
+tests/test_foundation_fp32_worker005.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def verify_seed():
+        seed = base.read(DESIGN / 'CACHE_SEED.json')
+        cache_audit.verify(seed['sha256'], PRIVATE_CACHE)
+        members = {str(p.relative_to(PRIVATE_CACHE)) for p in PRIVATE_CACHE.rglob('*') if p.is_file()}
+        if members != set(seed['sha256']):
+>           raise ValueError('Private005 cache changed before execution')
+E           ValueError: Private005 cache changed before execution
+
+tools/foundation_fp32_backward005.py:131: ValueError
+____________________________ test_config_and_import ____________________________
+
+    def test_config_and_import():
+        c=a.settings();assert c['external_query_timeout_s']==3
+>       assert 'torch' not in sys.modules and 'fla' not in sys.modules
+E       AssertionError: assert ('torch' not in {'sys': <module 'sys' (built-in)>, 'builtins': <module 'builtins' (built-in)>, '_frozen_importlib': <module '_frozen_importlib' (frozen)>, '_imp': <module '_imp' (built-in)>, ...})
+E        +  where {'sys': <module 'sys' (built-in)>, 'builtins': <module 'builtins' (built-in)>, '_frozen_importlib': <module '_frozen_importlib' (frozen)>, '_imp': <module '_imp' (built-in)>, ...} = sys.modules
+
+tests/test_foundation_kernel003_a002.py:20: AssertionError
+=============================== warnings summary ===============================
+tests/test_foundation_fp32_backward001.py: 9 warnings
+tests/test_foundation_fp32_backward002.py: 15 warnings
+tests/test_foundation_kernel003_a002.py: 14 warnings
+tests/test_foundation_kernel_missing001.py: 1 warning
+  /home/eldos/genesis_lab/tools/foundation_kernel003_a002.py:174: DeprecationWarning: This process (pid=205331) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    pid=os.fork()
+
+tests/test_foundation_kernel003_a002.py::test_pending_alarm_during_registration
+  /home/eldos/genesis_lab/tests/test_foundation_kernel003_a002.py:60: DeprecationWarning: This process (pid=205331) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    pid=real()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_foundation_fp32_worker005.py::test_cache_identity_keys_and_exclusions
+FAILED tests/test_foundation_kernel003_a002.py::test_config_and_import - Asse...
+2 failed, 236 passed, 5 skipped, 4 deselected, 40 warnings in 81.05s (0:01:21)

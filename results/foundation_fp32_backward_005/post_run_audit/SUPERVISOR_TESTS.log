@@ -1,0 +1,197 @@
+............F.FFFFFF................                                     [100%]
+=================================== FAILURES ===================================
+_____________ test_no_authorization_refuses_before_claim_or_worker _____________
+
+tmp_path = PosixPath('/tmp/pytest-of-eldos/pytest-0/test_no_authorization_refuses_0')
+
+    def test_no_authorization_refuses_before_claim_or_worker(tmp_path):
+        claim = g.RESULT / 'CAMPAIGN_CLAIM.json'
+>       assert not claim.exists()
+E       AssertionError: assert not True
+E        +  where True = exists()
+E        +    where exists = PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005/CAMPAIGN_CLAIM.json').exists
+
+tests/test_foundation_fp32_supervisor005.py:28: AssertionError
+___ test_postmanifest_approval_rejects_wrong_binding_or_limits[budget_s-300] ___
+
+tmp_path = PosixPath('/tmp/pytest-of-eldos/pytest-0/test_postmanifest_approval_rej0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0b1e8726c0>
+field = 'budget_s', value = 300
+
+    @pytest.mark.parametrize('field,value', [('budget_s', 300), ('work_s', 280), ('cleanup_s', 288),
+        ('execution_manifest_sha256', 'wrong'), ('max_campaigns', 2), ('owner_instruction', '')])
+    def test_postmanifest_approval_rejects_wrong_binding_or_limits(tmp_path, monkeypatch, field, value):
+        # Synthetic CPU-only files, not a canonical owner-authorization record.
+        design = tmp_path / 'synthetic_design'; design.mkdir()
+        (design / 'EXECUTION_MANIFEST.json').write_text('{}')
+        approval = dict(experiment=g.EXPERIMENT, decision='AUTHORIZE_ONE_GPU_CAMPAIGN',
+            execution_manifest_sha256=g.base.sha(design / 'EXECUTION_MANIFEST.json'),
+            max_campaigns=1, budget_s=600, work_s=570, cleanup_s=590,
+            max_additional_allocated_bytes=536870912, min_cuda_free_bytes=1073741824,
+            owner_instruction='CPU_TEST_ONLY_NOT_REAL_AUTHORIZATION')
+        approval[field] = value
+        p = tmp_path / 'synthetic_approval.json'; p.write_text(json.dumps(approval))
+        monkeypatch.setattr(g, 'DESIGN', design)
+        with pytest.raises(PermissionError, match='binding/limits mismatch'):
+            g.verify_approval(p)
+>       assert not (g.RESULT / 'CAMPAIGN_CLAIM.json').exists()
+E       AssertionError: assert not True
+E        +  where True = exists()
+E        +    where exists = (PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') / 'CAMPAIGN_CLAIM.json').exists
+E        +      where PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') = g.RESULT
+
+tests/test_foundation_fp32_supervisor005.py:61: AssertionError
+____ test_postmanifest_approval_rejects_wrong_binding_or_limits[work_s-280] ____
+
+tmp_path = PosixPath('/tmp/pytest-of-eldos/pytest-0/test_postmanifest_approval_rej1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0b1e9424e0>
+field = 'work_s', value = 280
+
+    @pytest.mark.parametrize('field,value', [('budget_s', 300), ('work_s', 280), ('cleanup_s', 288),
+        ('execution_manifest_sha256', 'wrong'), ('max_campaigns', 2), ('owner_instruction', '')])
+    def test_postmanifest_approval_rejects_wrong_binding_or_limits(tmp_path, monkeypatch, field, value):
+        # Synthetic CPU-only files, not a canonical owner-authorization record.
+        design = tmp_path / 'synthetic_design'; design.mkdir()
+        (design / 'EXECUTION_MANIFEST.json').write_text('{}')
+        approval = dict(experiment=g.EXPERIMENT, decision='AUTHORIZE_ONE_GPU_CAMPAIGN',
+            execution_manifest_sha256=g.base.sha(design / 'EXECUTION_MANIFEST.json'),
+            max_campaigns=1, budget_s=600, work_s=570, cleanup_s=590,
+            max_additional_allocated_bytes=536870912, min_cuda_free_bytes=1073741824,
+            owner_instruction='CPU_TEST_ONLY_NOT_REAL_AUTHORIZATION')
+        approval[field] = value
+        p = tmp_path / 'synthetic_approval.json'; p.write_text(json.dumps(approval))
+        monkeypatch.setattr(g, 'DESIGN', design)
+        with pytest.raises(PermissionError, match='binding/limits mismatch'):
+            g.verify_approval(p)
+>       assert not (g.RESULT / 'CAMPAIGN_CLAIM.json').exists()
+E       AssertionError: assert not True
+E        +  where True = exists()
+E        +    where exists = (PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') / 'CAMPAIGN_CLAIM.json').exists
+E        +      where PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') = g.RESULT
+
+tests/test_foundation_fp32_supervisor005.py:61: AssertionError
+__ test_postmanifest_approval_rejects_wrong_binding_or_limits[cleanup_s-288] ___
+
+tmp_path = PosixPath('/tmp/pytest-of-eldos/pytest-0/test_postmanifest_approval_rej2')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0b1e942a50>
+field = 'cleanup_s', value = 288
+
+    @pytest.mark.parametrize('field,value', [('budget_s', 300), ('work_s', 280), ('cleanup_s', 288),
+        ('execution_manifest_sha256', 'wrong'), ('max_campaigns', 2), ('owner_instruction', '')])
+    def test_postmanifest_approval_rejects_wrong_binding_or_limits(tmp_path, monkeypatch, field, value):
+        # Synthetic CPU-only files, not a canonical owner-authorization record.
+        design = tmp_path / 'synthetic_design'; design.mkdir()
+        (design / 'EXECUTION_MANIFEST.json').write_text('{}')
+        approval = dict(experiment=g.EXPERIMENT, decision='AUTHORIZE_ONE_GPU_CAMPAIGN',
+            execution_manifest_sha256=g.base.sha(design / 'EXECUTION_MANIFEST.json'),
+            max_campaigns=1, budget_s=600, work_s=570, cleanup_s=590,
+            max_additional_allocated_bytes=536870912, min_cuda_free_bytes=1073741824,
+            owner_instruction='CPU_TEST_ONLY_NOT_REAL_AUTHORIZATION')
+        approval[field] = value
+        p = tmp_path / 'synthetic_approval.json'; p.write_text(json.dumps(approval))
+        monkeypatch.setattr(g, 'DESIGN', design)
+        with pytest.raises(PermissionError, match='binding/limits mismatch'):
+            g.verify_approval(p)
+>       assert not (g.RESULT / 'CAMPAIGN_CLAIM.json').exists()
+E       AssertionError: assert not True
+E        +  where True = exists()
+E        +    where exists = (PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') / 'CAMPAIGN_CLAIM.json').exists
+E        +      where PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') = g.RESULT
+
+tests/test_foundation_fp32_supervisor005.py:61: AssertionError
+_ test_postmanifest_approval_rejects_wrong_binding_or_limits[execution_manifest_sha256-wrong] _
+
+tmp_path = PosixPath('/tmp/pytest-of-eldos/pytest-0/test_postmanifest_approval_rej3')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0b1e9437d0>
+field = 'execution_manifest_sha256', value = 'wrong'
+
+    @pytest.mark.parametrize('field,value', [('budget_s', 300), ('work_s', 280), ('cleanup_s', 288),
+        ('execution_manifest_sha256', 'wrong'), ('max_campaigns', 2), ('owner_instruction', '')])
+    def test_postmanifest_approval_rejects_wrong_binding_or_limits(tmp_path, monkeypatch, field, value):
+        # Synthetic CPU-only files, not a canonical owner-authorization record.
+        design = tmp_path / 'synthetic_design'; design.mkdir()
+        (design / 'EXECUTION_MANIFEST.json').write_text('{}')
+        approval = dict(experiment=g.EXPERIMENT, decision='AUTHORIZE_ONE_GPU_CAMPAIGN',
+            execution_manifest_sha256=g.base.sha(design / 'EXECUTION_MANIFEST.json'),
+            max_campaigns=1, budget_s=600, work_s=570, cleanup_s=590,
+            max_additional_allocated_bytes=536870912, min_cuda_free_bytes=1073741824,
+            owner_instruction='CPU_TEST_ONLY_NOT_REAL_AUTHORIZATION')
+        approval[field] = value
+        p = tmp_path / 'synthetic_approval.json'; p.write_text(json.dumps(approval))
+        monkeypatch.setattr(g, 'DESIGN', design)
+        with pytest.raises(PermissionError, match='binding/limits mismatch'):
+            g.verify_approval(p)
+>       assert not (g.RESULT / 'CAMPAIGN_CLAIM.json').exists()
+E       AssertionError: assert not True
+E        +  where True = exists()
+E        +    where exists = (PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') / 'CAMPAIGN_CLAIM.json').exists
+E        +      where PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') = g.RESULT
+
+tests/test_foundation_fp32_supervisor005.py:61: AssertionError
+_ test_postmanifest_approval_rejects_wrong_binding_or_limits[max_campaigns-2] __
+
+tmp_path = PosixPath('/tmp/pytest-of-eldos/pytest-0/test_postmanifest_approval_rej4')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0b1e942120>
+field = 'max_campaigns', value = 2
+
+    @pytest.mark.parametrize('field,value', [('budget_s', 300), ('work_s', 280), ('cleanup_s', 288),
+        ('execution_manifest_sha256', 'wrong'), ('max_campaigns', 2), ('owner_instruction', '')])
+    def test_postmanifest_approval_rejects_wrong_binding_or_limits(tmp_path, monkeypatch, field, value):
+        # Synthetic CPU-only files, not a canonical owner-authorization record.
+        design = tmp_path / 'synthetic_design'; design.mkdir()
+        (design / 'EXECUTION_MANIFEST.json').write_text('{}')
+        approval = dict(experiment=g.EXPERIMENT, decision='AUTHORIZE_ONE_GPU_CAMPAIGN',
+            execution_manifest_sha256=g.base.sha(design / 'EXECUTION_MANIFEST.json'),
+            max_campaigns=1, budget_s=600, work_s=570, cleanup_s=590,
+            max_additional_allocated_bytes=536870912, min_cuda_free_bytes=1073741824,
+            owner_instruction='CPU_TEST_ONLY_NOT_REAL_AUTHORIZATION')
+        approval[field] = value
+        p = tmp_path / 'synthetic_approval.json'; p.write_text(json.dumps(approval))
+        monkeypatch.setattr(g, 'DESIGN', design)
+        with pytest.raises(PermissionError, match='binding/limits mismatch'):
+            g.verify_approval(p)
+>       assert not (g.RESULT / 'CAMPAIGN_CLAIM.json').exists()
+E       AssertionError: assert not True
+E        +  where True = exists()
+E        +    where exists = (PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') / 'CAMPAIGN_CLAIM.json').exists
+E        +      where PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') = g.RESULT
+
+tests/test_foundation_fp32_supervisor005.py:61: AssertionError
+_ test_postmanifest_approval_rejects_wrong_binding_or_limits[owner_instruction-] _
+
+tmp_path = PosixPath('/tmp/pytest-of-eldos/pytest-0/test_postmanifest_approval_rej5')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f0b1e9424e0>
+field = 'owner_instruction', value = ''
+
+    @pytest.mark.parametrize('field,value', [('budget_s', 300), ('work_s', 280), ('cleanup_s', 288),
+        ('execution_manifest_sha256', 'wrong'), ('max_campaigns', 2), ('owner_instruction', '')])
+    def test_postmanifest_approval_rejects_wrong_binding_or_limits(tmp_path, monkeypatch, field, value):
+        # Synthetic CPU-only files, not a canonical owner-authorization record.
+        design = tmp_path / 'synthetic_design'; design.mkdir()
+        (design / 'EXECUTION_MANIFEST.json').write_text('{}')
+        approval = dict(experiment=g.EXPERIMENT, decision='AUTHORIZE_ONE_GPU_CAMPAIGN',
+            execution_manifest_sha256=g.base.sha(design / 'EXECUTION_MANIFEST.json'),
+            max_campaigns=1, budget_s=600, work_s=570, cleanup_s=590,
+            max_additional_allocated_bytes=536870912, min_cuda_free_bytes=1073741824,
+            owner_instruction='CPU_TEST_ONLY_NOT_REAL_AUTHORIZATION')
+        approval[field] = value
+        p = tmp_path / 'synthetic_approval.json'; p.write_text(json.dumps(approval))
+        monkeypatch.setattr(g, 'DESIGN', design)
+        with pytest.raises(PermissionError, match='binding/limits mismatch'):
+            g.verify_approval(p)
+>       assert not (g.RESULT / 'CAMPAIGN_CLAIM.json').exists()
+E       AssertionError: assert not True
+E        +  where True = exists()
+E        +    where exists = (PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') / 'CAMPAIGN_CLAIM.json').exists
+E        +      where PosixPath('/home/eldos/genesis_lab/results/foundation_fp32_backward_005') = g.RESULT
+
+tests/test_foundation_fp32_supervisor005.py:61: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_foundation_fp32_supervisor005.py::test_no_authorization_refuses_before_claim_or_worker
+FAILED tests/test_foundation_fp32_supervisor005.py::test_postmanifest_approval_rejects_wrong_binding_or_limits[budget_s-300]
+FAILED tests/test_foundation_fp32_supervisor005.py::test_postmanifest_approval_rejects_wrong_binding_or_limits[work_s-280]
+FAILED tests/test_foundation_fp32_supervisor005.py::test_postmanifest_approval_rejects_wrong_binding_or_limits[cleanup_s-288]
+FAILED tests/test_foundation_fp32_supervisor005.py::test_postmanifest_approval_rejects_wrong_binding_or_limits[execution_manifest_sha256-wrong]
+FAILED tests/test_foundation_fp32_supervisor005.py::test_postmanifest_approval_rejects_wrong_binding_or_limits[max_campaigns-2]
+FAILED tests/test_foundation_fp32_supervisor005.py::test_postmanifest_approval_rejects_wrong_binding_or_limits[owner_instruction-]
+7 failed, 29 passed in 2.76s
