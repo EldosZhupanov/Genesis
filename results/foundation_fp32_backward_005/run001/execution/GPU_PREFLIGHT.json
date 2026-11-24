@@ -1,0 +1,44 @@
+{
+  "scope": "PRELAUNCH_NATIVE_DRIVER_QUERY_ONLY_NO_CONTEXT_OR_KERNEL",
+  "calls": [
+    {
+      "name": "cuInit",
+      "status": 0
+    },
+    {
+      "name": "cuDeviceGetCount",
+      "status": 0
+    },
+    {
+      "name": "cuDeviceGet",
+      "status": 0
+    },
+    {
+      "name": "cuDeviceGetName",
+      "status": 0
+    },
+    {
+      "name": "cuDeviceComputeCapability",
+      "status": 0
+    },
+    {
+      "name": "cuDeviceGetUuid_v2",
+      "status": 0
+    },
+    {
+      "name": "cuDriverGetVersion",
+      "status": 0
+    }
+  ],
+  "library": "/usr/lib/wsl/lib/libcuda.so.1",
+  "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "capability": [
+    8,
+    9
+  ],
+  "uuid": "462b4d1e-8acd-8721-7759-470ae5e4bc33",
+  "driver_api": 13010,
+  "device_count": 1,
+  "elapsed_s": 0.3305580119995284,
+  "status": "NATIVE_DEVICE_PREFLIGHT_PASS"
+}

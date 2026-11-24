@@ -1,0 +1,12 @@
+{
+  "command": [
+    "bash",
+    "experiments/FOUNDATION-FP32-BACKWARD-005/EXECUTE_AFTER_APPROVAL.sh",
+    "/home/eldos/.cache/genesis/authorizations/foundation-fp32-backward-005-run001.json"
+  ],
+  "git_commit": "32c84aceb2f8082694681141ea56608309d94870",
+  "started_utc": "2026-11-24T14:20:31.370488+00:00",
+  "monotonic_started": 5435.855985683,
+  "CUDA_VISIBLE_DEVICES": null,
+  "scope": "ONE_FROZEN_COMMAND_NO_RETRY"
+}

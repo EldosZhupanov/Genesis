@@ -1,0 +1,14 @@
+{
+  "status": "STATIC_PREFLIGHT_PASS",
+  "git_commit": "32c84aceb2f8082694681141ea56608309d94870",
+  "git_dirty": false,
+  "manifest_sha256": "1d86253a336d2230ce85f94b1335100ea85a512c1e80ec5c878335d31c209320",
+  "source_files": 325,
+  "preserved_files": 1356,
+  "cpu_evidence_files": 115,
+  "private_seed_files": 545,
+  "claim_exists": false,
+  "output_exists": false,
+  "device_interface_dxg": true,
+  "recorded_utc": "2026-11-24T14:19:02.371721+00:00"
+}

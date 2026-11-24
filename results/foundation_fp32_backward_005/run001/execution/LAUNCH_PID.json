@@ -1,0 +1,8 @@
+{
+  "owned_launcher_pid": 179432,
+  "command": [
+    "bash",
+    "experiments/FOUNDATION-FP32-BACKWARD-005/EXECUTE_AFTER_APPROVAL.sh",
+    "/home/eldos/.cache/genesis/authorizations/foundation-fp32-backward-005-run001.json"
+  ]
+}

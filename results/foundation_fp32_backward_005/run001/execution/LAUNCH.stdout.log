@@ -1,0 +1,38 @@
+{
+  "BF16": "NOT_TESTED",
+  "FP32_BACKWARD": "PASS",
+  "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+  "FP32_GATE": "GO",
+  "GRADIENTS": "PASS",
+  "LOGGER_INTEGRATION": "PASS",
+  "MEMORY": "PASS",
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "STEADY_TIMING": "PASS",
+  "elapsed_s": 80.02646463899964,
+  "CUDA_INTAKE": "PASS",
+  "CACHE_REUSE": "PASS",
+  "SUPERVISOR": "PASS",
+  "parent_first_error": null,
+  "whole_elapsed_s": 83.63029742199979,
+  "cleanup_errors": [],
+  "TELEMETRY_COMPLETENESS": "PARTIAL",
+  "telemetry_results": [
+    {
+      "kind": "device",
+      "status": "PASS",
+      "seconds": 0.25364198299939744,
+      "error": null,
+      "stdout": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33, NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141, 167, 5754\n",
+      "stderr": ""
+    },
+    {
+      "kind": "thermal",
+      "status": "PASS",
+      "seconds": 0.22780995599987364,
+      "error": null,
+      "stdout": "57, 210, 6000, 8.38\n",
+      "stderr": ""
+    }
+  ],
+  "telemetry_scope": "Optional post-worker snapshots only; not concurrent operator conditions"
+}
