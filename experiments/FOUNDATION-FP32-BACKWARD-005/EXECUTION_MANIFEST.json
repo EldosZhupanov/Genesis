@@ -1,0 +1,135 @@
+{
+  "experiment": "FOUNDATION-FP32-BACKWARD-005",
+  "planned_campaign_id": "FOUNDATION-FP32-BACKWARD-005/run001",
+  "preparation_status": "PASS_PRE_RUN",
+  "execution_authorization": "REQUIRED_SEPARATE_OWNER_CONFIRMATION_NOT_GRANTED",
+  "execution_authorized": false,
+  "max_campaigns": 1,
+  "source_commit": "5b86069aa427e2465a1e6bfd326e39cef43d8c6e",
+  "source_map_path": "experiments/FOUNDATION-FP32-BACKWARD-005/SOURCE_SHA256.json",
+  "source_map_sha256": "2b33169812653f4d939017724962265222a35d626337e872f1e9a6bce8182113",
+  "pre_run_review_sha256": "f4508e01e48d49acc0a512653f46f64f12ac24c7caf046315999cd5f3f472077",
+  "config_sha256": "de40841d51132b5c434895130c461a6579bc1aa6b5edf830bc9ad9699082116d",
+  "protocol_sha256": "b156f2fb6446e7a34016b01fac81ecadc8037e459a471a4ecda0a05cadfaf749",
+  "cache_seed_sha256": "50fdb624832440fa0d0f3d5ec8f9d3319a9e69a864b840846c4f1b8a0abd0c0d",
+  "cpu_evidence_sha256": "1723b469946fa5f99b430deee926b79d79e381fbd122a4dce96043b184e0a2e2",
+  "private_cache": "/home/eldos/.cache/genesis/foundation_kernel_003_deps/triton_fp32_backward005_run001",
+  "cache_seed": {
+    "complete_groups": 67,
+    "autotune_records": 9,
+    "files": 545,
+    "relocated_absolute_child_paths": 469,
+    "excluded_source_files": 4,
+    "old003unchanged": true
+  },
+  "resources": {
+    "budget_s": 600,
+    "work_s": 570,
+    "cleanup_s": 590,
+    "cooperative_s": 560,
+    "max_additional_allocated_bytes": 536870912,
+    "min_cuda_free_bytes": 1073741824
+  },
+  "matrix": {
+    "dtype": "FP32_ONLY",
+    "B": 1,
+    "T": 64,
+    "H": 2,
+    "K": 32,
+    "V": 32,
+    "chunk_size": 64,
+    "nonzero_initial_state": true,
+    "beta_ranges": [
+      [
+        0.1,
+        0.9
+      ],
+      [
+        0.1,
+        1.9
+      ]
+    ],
+    "backward_repeats_per_regime": 2,
+    "gradient_names": [
+      "q",
+      "k",
+      "v",
+      "log_alpha",
+      "beta",
+      "initial_state"
+    ],
+    "oracles": [
+      "FP64_sequential_scan",
+      "FP64_triangular_chunk"
+    ],
+    "loss": "mean(output.float()**2)+mean(final_state**2)",
+    "fixture_sha256": {
+      "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T64_unit_nonzero.pt": "992a85f3db619371dae354ead8e0679aca4405785b8b86c8d34ddf571ba46f09",
+      "experiments/FOUNDATION-KERNEL-003/preflight/fp32_T64_negative_nonzero.pt": "c9b18b98093a8d78083370de7958a26837ef4d463797796fb94181eeae3459a3"
+    },
+    "cpu_oracles_sha256": "9ab2443acf6fc025fa242c8bf1b7445eb19a88d9449fbaca93563480f052f2fa",
+    "forward_tolerance": {
+      "atol": 0.0005,
+      "rtol": 0.003
+    },
+    "gradient_tolerance": {
+      "atol": 2e-06,
+      "rtol": 0.02
+    },
+    "gradient_relative_l2_limit": 0.02,
+    "warmup": 2,
+    "timing_repeats": 5,
+    "timing_cells": 4
+  },
+  "backend": {
+    "implementation": "OfficialFLA0.6.0genericTritonchunk_gated_delta_rule",
+    "revision": "413ad2c655ece57b94bc9ddc51fdbd43cf09d984",
+    "torch": "2.13.0+cu130",
+    "triton": "3.7.1",
+    "expected_gpu": "RTX4050LaptopSM89",
+    "expected_uuid": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33",
+    "current_device_probed": false
+  },
+  "planned_output": "results/foundation_fp32_backward_005/run001",
+  "claim_path": "results/foundation_fp32_backward_005/CAMPAIGN_CLAIM.json",
+  "claim_created": false,
+  "proposed_command": [
+    "bash",
+    "experiments/FOUNDATION-FP32-BACKWARD-005/EXECUTE_AFTER_APPROVAL.sh",
+    "/absolute/external/owner_authorization.json"
+  ],
+  "owner_approval_required_fields": {
+    "experiment": "FOUNDATION-FP32-BACKWARD-005",
+    "decision": "AUTHORIZE_ONE_GPU_CAMPAIGN",
+    "execution_manifest_sha256": "SHA256_OF_THIS_FILE",
+    "max_campaigns": 1,
+    "budget_s": 600,
+    "work_s": 570,
+    "cleanup_s": 590,
+    "max_additional_allocated_bytes": 536870912,
+    "min_cuda_free_bytes": 1073741824,
+    "owner_instruction": "ACTUAL_SUBSEQUENT_OWNER_CONFIRMATION"
+  },
+  "not_authorized": [
+    "automaticretry",
+    "budgetextension",
+    "BF16",
+    "Gate004",
+    "modelsA/B",
+    "training",
+    "optimizersteps",
+    "cloudjobs",
+    "push"
+  ],
+  "stop_rule": "Stopfirstblocker; preserveprimarywitness andboundedownedcleanup; no retry/resume",
+  "numerical_GPU_status": {
+    "FP32_FORWARD": "INHERITED_VALIDATED_A002",
+    "CUDA_INTAKE": "NOT_TESTED",
+    "FP32_BACKWARD": "NOT_TESTED",
+    "GRADIENTS": "NOT_TESTED",
+    "MEMORY": "NOT_TESTED",
+    "STEADY_TIMING": "NOT_TESTED",
+    "BF16": "NOT_TESTED",
+    "OVERALL_PRIMITIVE_GATE": "PARTIAL"
+  }
+}

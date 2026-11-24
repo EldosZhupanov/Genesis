@@ -1,0 +1,45 @@
+{
+  "status": "PASS_FINAL_HANDOFF_REVIEW",
+  "reviewer": "/root/fp32_005_final_review",
+  "read_only": true,
+  "source_commit": "5b86069aa427e2465a1e6bfd326e39cef43d8c6e",
+  "source_map_sha256": "2b33169812653f4d939017724962265222a35d626337e872f1e9a6bce8182113",
+  "execution_manifest_sha256": "1d86253a336d2230ce85f94b1335100ea85a512c1e80ec5c878335d31c209320",
+  "reviewed_sha256": {
+    "research/FOUNDATION_FP32_BACKWARD_005_PREPARATION.md": "f93edcb2050d26b04cc0a5e66bb556134b5d8a6e40ec01db739f0d8dc5b89f41",
+    "research/FOUNDATION_FP32_NEXT_STEPS_005.md": "dcec6ac839c4b882b16fb8c211838ebbccf06e720d2a6640b4203505aa22f9af",
+    "NOW.md": "6f182072050418a9b2d7915b833cca4b191d65392f5252fb13bc419c78dbe714",
+    "GENESIS_STATUS.md": "c42820c5c490571604919290d785613309def615751674348b0edf93e5849217",
+    "research/research_log.md": "7b1f84f715096584ec6a9d171d0b3468abd581517adf711228e5fad6305b4c43",
+    "experiments/FOUNDATION-FP32-BACKWARD-005/PRE_RUN_REVIEW.json": "f4508e01e48d49acc0a512653f46f64f12ac24c7caf046315999cd5f3f472077",
+    "experiments/FOUNDATION-FP32-BACKWARD-005/EXECUTION_MANIFEST.json": "1d86253a336d2230ce85f94b1335100ea85a512c1e80ec5c878335d31c209320",
+    "experiments/FOUNDATION-FP32-BACKWARD-005/EXECUTION_MANIFEST_SHA256.txt": "877e628cf77fbc472873c522acfe647465f7eff2f9c516ba4c684c2cbc3d8645"
+  },
+  "verified": {
+    "source_files": 325,
+    "historical_files": 1356,
+    "CPU_evidence_files": 115,
+    "private005_cache_files": 545,
+    "source003_cache_files": 549,
+    "complete_groups": 67,
+    "autotune_records": 9,
+    "absolute_child_refs": 469,
+    "manifest_bindings": 6,
+    "live_previous_text": "retainedverbatim",
+    "Markdown_links": "PASS",
+    "unique_tests_count": "197=36+46+115;10worker overlap disclosed",
+    "diff_check": "PASS",
+    "GPU_claim": "ABSENT",
+    "GPU_run001": "ABSENT"
+  },
+  "GPU_executed": false,
+  "ML_imports": false,
+  "JIT_compilation": false,
+  "test_reruns": false,
+  "blockers": [],
+  "limitations": [
+    "PASS_PRE_RUN is not owner authorization",
+    "GPU gradients/memory/latency remainNOT_TESTED",
+    "PrimitivePARTIAL andBF16NOT_TESTED"
+  ]
+}

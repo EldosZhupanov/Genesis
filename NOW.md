@@ -1,3 +1,25 @@
+# FOUNDATION FP32 BACKWARD005 PREPARATION — 2026-11-24
+
+PASS_PRE_RUN, CPU-only; no005GPUclaim/run001/authorization yet.
+Read research/FOUNDATION_FP32_BACKWARD_005_PREPARATION.md and
+research/FOUNDATION_FP32_NEXT_STEPS_005.md. Sourcefreeze5b86069;
+source325mapSHA2b33169812653f4d939017724962265222a35d626337e872f1e9a6bce8182113.
+ManifestSHA1d86253a336d2230ce85f94b1335100ea85a512c1e80ec5c878335d31c209320.
+67completegroups+9autotune=545privatefiles;469childrefs/67newindexrewritesonly.
+1356history/549source003cache hashes unchanged; originalmath/fixtures/tols kept.
+Finalsupervisor36PASS/worker10PASS;legacy46PASS;broader115PASS4optimizerDESELECT,
+1retainedlegacyforkwarning;197unique tests/ cases, independent36+10PASS.
+CPUfullworker0039witness76comparisons48normevents4timingcellsowned[].
+Parentfinalizer/Gitstartup pre-freezedefects corrected and fault-tested.
+Futurecontract600whole570work590cleanup560cooperative;512MiBallocated/1024MiBfree.
+NEXT: separateownerapproval of exactmanifest before oneGPUcampaign; configfalse
+and approvalfileabsent. FP32GPUgrads/memory/latency NOT_TESTED, primitivePARTIAL,
+BF16NOT_TESTED. No Gate004/models/training/optimizer/cloud/push.
+
+---
+
+Previous live status retained verbatim below.
+
 # FOUNDATION FP32 JIT CACHE AUDIT004 — 2026-11-23
 
 GO_DESIGN_ONLY, CPU-only; no GPU/API/NVIDIA/ML import/JIT or new claim.

@@ -1,0 +1,62 @@
+{
+  "status": "PASS_PRE_RUN",
+  "scope": "CPU_PREPARATION_ONLY_NOT_GPU_AUTHORIZATION",
+  "reviewer": "/root/fp32_005_review",
+  "read_only": true,
+  "source_commit": "5b86069aa427e2465a1e6bfd326e39cef43d8c6e",
+  "source_map_path": "experiments/FOUNDATION-FP32-BACKWARD-005/SOURCE_SHA256.json",
+  "source_map_sha256": "2b33169812653f4d939017724962265222a35d626337e872f1e9a6bce8182113",
+  "source_files_verified": 325,
+  "config_sha256": "de40841d51132b5c434895130c461a6579bc1aa6b5edf830bc9ad9699082116d",
+  "cache_seed_sha256": "50fdb624832440fa0d0f3d5ec8f9d3319a9e69a864b840846c4f1b8a0abd0c0d",
+  "preservation": {
+    "historical_files": 1356,
+    "source003_cache": 549,
+    "private005_cache": 545,
+    "complete_groups": 67,
+    "autotune_records": 9,
+    "absolute_child_refs": 469,
+    "only_rewritten_group_indices": 67
+  },
+  "independent_cpu_tests": [
+    {
+      "command": "CUDA_VISIBLE_DEVICES='' PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -B -m pytest -q -p no:cacheprovider tests/test_foundation_fp32_supervisor005.py tests/test_foundation_fp32_supervisor003.py --basetemp=/tmp/genesis_fp32_005_independent_supervisor",
+      "result": "36 passed in3.03s"
+    },
+    {
+      "command": "CUDA_VISIBLE_DEVICES='' PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -B -m pytest -q -p no:cacheprovider tests/test_foundation_fp32_worker005.py tests/test_foundation_fp32_worker003.py --basetemp=/tmp/genesis_fp32_005_independent_worker",
+      "result": "10 passed in29.39s"
+    }
+  ],
+  "full_worker_mock": {
+    "source_bound": "CPU_FULL_WORKER_003",
+    "witnesses": 9,
+    "comparisons": 76,
+    "gradient_norm_events": 48,
+    "timing_cells": 4,
+    "samples_per_cell": 5,
+    "owned_remaining": [],
+    "scope": "CPU_MOCK_NOT_GPU"
+  },
+  "reviewed_invariants": [
+    "No oldsource/math/fixture/tolerance changes",
+    "Native CUDA-first worker and optional bounded telemetry",
+    "600whole570work590cleanup560cooperative; prefixcounted beforeworker",
+    "No normalexit/disarm with owned identities; terminal guard124",
+    "First error preserved; emergencyfd witnesses for finish/read/reconcile/write faults",
+    "ExacttwoownedstartupGitlog allowance, no broadignore",
+    "Separate external ownermanifest-bound permission required; configfalse",
+    "67completegroups preserve specializationidentities/9autotunekeys; excludehelper+partialIR"
+  ],
+  "new_GPU_claim_or_run": false,
+  "GPU_executed": false,
+  "compilation_executed": false,
+  "blockers": [],
+  "limitations": [
+    "CurrentGPU notprobed; future nativeintake mustverifydevice/driver/runtime/free",
+    "CPU mocks do not proveGPUgradients or peakmemory/latency",
+    "600s cap is not completion guarantee",
+    "BF16NOT_TESTED; overallprimitivePARTIAL"
+  ],
+  "recorded_utc": "2026-11-23T14:43:56.092246+00:00"
+}

@@ -1,3 +1,22 @@
+# FOUNDATION FP32 BACKWARD005 — preparation completed 2026-11-24
+
+Independent source-bound PASS_PRE_RUN, source5b86069 (325entries), CPU-only.
+See research/FOUNDATION_FP32_BACKWARD_005_PREPARATION.md and NEXT_STEPS_005.
+Executionmanifest1d86253a336d2230ce85f94b1335100ea85a512c1e80ec5c878335d31c209320
+awaits separateownerapproval; no005GPUclaim/run001 created, configauthorizationfalse.
+Newprivate545files67groups9autotunes469childpaths; alloldcache/history preserved.
+OriginalFP32scope/tols/loss unchanged. 197unique CPUtests/ PASS,4optimizerdeselected,
+1legacyforkwarning retained; independent36supervisor+10workerPASS.
+FullCPUentry9witness/76comparison/48norm/4timingcells is MOCK, notGPUevidence.
+Pre-freezefinalizer/Gitstartup defects fixed/tested; emergencylogging/ownedterminal
+failure scopes explicit. Contract600s/570s/590s/512MiBallocated/1024MiBnativefree.
+FP32GPUbackward/gradients/finalmemory/latency NOT_TESTED; primitivePARTIAL;
+BF16/Gate004/modelsA/B/training/optimizer/cloud/push remain unapproved.
+
+---
+
+Previous status retained verbatim below.
+
 # FOUNDATION FP32 JIT CACHE AUDIT004 — 2026-11-23
 
 GO_DESIGN_ONLY. Independent saved-file CPU audit; no GPU/ML import/JIT or claim.
