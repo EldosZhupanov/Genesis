@@ -1,3 +1,25 @@
+# FOUNDATION-BF16-001 — CPU preparation accepted 2026-11-25
+
+PASS_PRE_RUN, independent read-only source-bound review; no BF16 GPU execution.
+Read research/FOUNDATION_BF16_001_PREPARATION.md and FOUNDATION_BF16_NEXT_STEPS_001.md.
+Sourcefreeze2a752c85d1f5d8cad63616142eea80c3208bb7bd;343source/1552history/
+97CPUevidence hashes. ManifestSHA b1957afb0536fc9857bc46b7bd3226f6a5bbf25011d0efcf9151aeb5fe7aa5e0.
+Mixed qkvBF16/gates+h0FP32; B1T64H2K32V32/chunk64,2beta/2repeat/6grad/2FP64refs.
+NewCPU19supervisor+10workerPASS; ownedactualentrypointCPU17witness104compare/
+24norm4gradientpass6timing/owned[]. All mock scopeexplicit, GPU_BF16 NOT_TESTED.
+Cache73groups/11autotunes/596originalfilesunchanged,595privatefiles/511childrefs.
+Proposed(notauthorized)1200whole/1170work/1190cleanup/512MiBallocated/1024MiBfree;
+conditional975scentral/1931sconservative, no completionpromise. EightoldphaseFAILs
+andonecombinedimportFAIL preserved,40oldforkwarnings remain. Phase-scopedCPU
+regression235PASS5SKIP7DESELECT,legacy29PASS7DESELECT+freshimport1PASS.
+NEXT: separateownerapproval bindingexactmanifest beforeoneBF16campaign. No claim/
+run001/actualauthorizationcreated. FP32005 accepted/inheritedPASS, neverreplayed;
+primitivePARTIAL. NoGPU/JIT/training/optimizer/modelsA/B/Gate004/cloud/push.
+
+---
+
+Previous live status retained verbatim below.
+
 # FOUNDATION FP32 BACKWARD005 — executed 2026-11-24
 
 FP32 qualification PASS; independent read-only audit PASS. One run001 consumed.

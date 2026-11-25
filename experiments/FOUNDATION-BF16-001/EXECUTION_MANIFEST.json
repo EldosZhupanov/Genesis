@@ -1,0 +1,169 @@
+{
+  "GPU_statuses": {
+    "CHUNK_BACKWARD": "NOT_TESTED",
+    "CHUNK_FORWARD": "NOT_TESTED",
+    "CUDA_INTAKE": "NOT_TESTED",
+    "GRADIENTS": "NOT_TESTED",
+    "MEMORY": "NOT_TESTED",
+    "RECURRENT_FORWARD": "NOT_TESTED",
+    "STATE_CONTINUATION": "NOT_TESTED",
+    "STEADY_TIMING": "NOT_TESTED"
+  },
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "backend": {
+    "current_GPU_probed": false,
+    "expected_GPU": "RTX4050LaptopSM89",
+    "expected_uuid": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33",
+    "fla": "0.6.0",
+    "implementation": "official generic Triton only",
+    "revision": "413ad2c655ece57b94bc9ddc51fdbd43cf09d984",
+    "torch": "2.13.0+cu130",
+    "triton": "3.7.1"
+  },
+  "cache_seed": {
+    "FP32_not_automatically_BF16": true,
+    "autotune_records": 11,
+    "complete_groups": 73,
+    "excluded_helper_files": 1,
+    "files": 595
+  },
+  "cache_seed_sha256": "9e7a05f6b441172de8e3425e5bb48d3e6eba0107afb35917195a88c93c681641",
+  "claim_created": false,
+  "claim_path": "results/foundation_bf16_001/CAMPAIGN_CLAIM.json",
+  "completion_within_budget": "NOT_GUARANTEED; conservative scenario exceeds; no auto extension",
+  "config_sha256": "4fb63499e30516114a13f2f9e84b7fa9532f7f2b1aec9979d00e0d1362c5d1d4",
+  "cpu_evidence_map_sha256": "73541a6f87a33c173840c1db4cdc601d2d39b562f2a14a74ca3dc97235f0895d",
+  "execution_authorization": "REQUIRED_SEPARATE_SUBSEQUENT_OWNER_APPROVAL",
+  "execution_authorized": false,
+  "experiment": "FOUNDATION-BF16-001",
+  "inherited_FP32": "VALIDATED_005",
+  "matrix": {
+    "CPU_oracles": [
+      "FP64 sequential scan",
+      "FP64 triangular solver"
+    ],
+    "beta_ranges": [
+      [
+        0.1,
+        0.9
+      ],
+      [
+        0.1,
+        1.9
+      ]
+    ],
+    "continuation_split": 32,
+    "dtype_contract": [
+      "bfloat16",
+      "bfloat16",
+      "bfloat16",
+      "float32",
+      "float32",
+      "float32"
+    ],
+    "fixtures": {
+      "fixture_negative.pt": "979122f7a38f2a8261b22ce3ce35ad241b712078d2b90d0e1a5c2651295befb2",
+      "fixture_unit.pt": "1488a2c9db270618c4ee53f51983af05eda1e8c6989065477b78587bab5470ad"
+    },
+    "gradient_relative_l2_limit": 0.08,
+    "gradients": [
+      "q",
+      "k",
+      "v",
+      "log_alpha",
+      "beta",
+      "initial_state"
+    ],
+    "loss": "mean(output.float()**2)+mean(final_state**2)",
+    "nonzero_initial_state": true,
+    "operators": [
+      "fused_recurrent_gated_delta_rule forward only",
+      "chunk_gated_delta_rule forward/backward"
+    ],
+    "repeats": 2,
+    "shapes": {
+      "B": 1,
+      "H": 2,
+      "K": 32,
+      "T": 64,
+      "V": 32,
+      "chunk_size": 64
+    },
+    "timing_cells": 6,
+    "timing_repeats": 5,
+    "tolerances": {
+      "chunk": {
+        "atol": 0.015,
+        "rtol": 0.05
+      },
+      "gradient": {
+        "atol": 2e-05,
+        "rtol": 0.08
+      },
+      "recurrent": {
+        "atol": 0.004,
+        "rtol": 0.03
+      },
+      "state": {
+        "atol": 0.015,
+        "rtol": 0.05
+      }
+    },
+    "warmup": 2
+  },
+  "max_campaigns": 1,
+  "not_authorized": [
+    "GPU_execution_during_preparation",
+    "FP32_replay",
+    "automatic_retry",
+    "resume",
+    "budget_extensions",
+    "modelsA/B",
+    "Gate004",
+    "training",
+    "optimizer",
+    "cloud",
+    "push"
+  ],
+  "owner_approval_required_fields": {
+    "budget_s": 1200,
+    "cleanup_s": 1190,
+    "decision": "AUTHORIZE_ONE_GPU_CAMPAIGN",
+    "execution_manifest_sha256": "SHA256_OF_THIS_FILE",
+    "experiment": "FOUNDATION-BF16-001",
+    "max_additional_allocated_bytes": 536870912,
+    "max_campaigns": 1,
+    "min_cuda_free_bytes": 1073741824,
+    "owner_instruction": "ACTUAL_SUBSEQUENT_OWNER_CONFIRMATION",
+    "work_s": 1170
+  },
+  "planned_campaign_id": "FOUNDATION-BF16-001/run001",
+  "planned_output": "results/foundation_bf16_001/run001",
+  "pre_run_review_sha256": "e9fdd75b304b98986411845d90dde8d039f82766b3843d579b4155106f550a6e",
+  "preparation_status": "PASS_PRE_RUN",
+  "preserved_map_sha256": "9f62a7de2e2e9958720f99c904c15d28455ae9b1ab8f8aac0471c1604a45945d",
+  "private_cache": "/home/eldos/.cache/genesis/foundation_kernel_003_deps/triton_bf16_001_run001",
+  "projected_wall_s": {
+    "conservative_not_upper_bound": 1931.3901678159991,
+    "evidence_based_conditional": 975.0537184579995,
+    "optimistic": 407.303089698
+  },
+  "proposed_command": [
+    "bash",
+    "experiments/FOUNDATION-BF16-001/EXECUTE_AFTER_APPROVAL.sh",
+    "/absolute/external/owner_authorization.json"
+  ],
+  "protocol_sha256": "088c12da96052a417f643cc63295c3389709bb637f7f76715ef08327bce67934",
+  "resources": {
+    "budget_s": 1200,
+    "cleanup_s": 1190,
+    "cooperative_s": 1160,
+    "max_additional_allocated_bytes": 536870912,
+    "memory_estimate_bytes": 410027008,
+    "min_cuda_free_bytes": 1073741824,
+    "work_s": 1170
+  },
+  "source_commit": "2a752c85d1f5d8cad63616142eea80c3208bb7bd",
+  "source_map_sha256": "9c4a7dbe7e6cf044c9e34ddfb88bb63cd088b6d92144ef4247825fd4f0264e81",
+  "stop_rule": "First blocker: preserve primary tensor/error witness and bounded owned cleanup; no retry/resume"
+}

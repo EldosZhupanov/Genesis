@@ -1,0 +1,19 @@
+{
+  "BF16_GPU": "NOT_TESTED",
+  "GPU_EXECUTION": false,
+  "OVERALL_PRIMITIVE_GATE": "PARTIAL",
+  "blocking_findings": [],
+  "budget_completion_guarantee": false,
+  "canonical_claim_and_run_absent": true,
+  "cpu_evidence_files": 97,
+  "execution_manifest_sha256": "b1957afb0536fc9857bc46b7bd3226f6a5bbf25011d0efcf9151aeb5fe7aa5e0",
+  "mode": "Independent read-only CPU-only final handoff review",
+  "owner_approval_fields_match_runtime": true,
+  "preserved_files": 1552,
+  "report_evidence_alignment": "PASS",
+  "review_record": "Transcription of independently delivered agent review; no cryptographic identity signature",
+  "reviewer": "/root/bf16_pre_run_review",
+  "source_commit": "2a752c85d1f5d8cad63616142eea80c3208bb7bd",
+  "source_files": 343,
+  "status": "PASS"
+}

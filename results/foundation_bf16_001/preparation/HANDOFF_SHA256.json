@@ -1,0 +1,11 @@
+{
+  "scope": "Post-source-freeze independent review/manifest/report handoff; source343 and CPU97 maps remain unchanged",
+  "sha256": {
+    "experiments/FOUNDATION-BF16-001/EXECUTION_MANIFEST.json": "b1957afb0536fc9857bc46b7bd3226f6a5bbf25011d0efcf9151aeb5fe7aa5e0",
+    "experiments/FOUNDATION-BF16-001/EXECUTION_MANIFEST.sha256": "cf5fd1fcfc66647810210186bf7d1162bfa8852ff5f56862e3ba057f9c0365bc",
+    "experiments/FOUNDATION-BF16-001/PRE_RUN_REVIEW.json": "e9fdd75b304b98986411845d90dde8d039f82766b3843d579b4155106f550a6e",
+    "research/FOUNDATION_BF16_001_PREPARATION.md": "fea4094da5ce701661359dd527cf4237b034c09f001a39a75b11559e49b523da",
+    "research/FOUNDATION_BF16_NEXT_STEPS_001.md": "cda6aff822b1591f35ad8ae89cd0c5ccd12aa77408a1b8266af1bcd4aa591548",
+    "results/foundation_bf16_001/preparation/FINAL_HANDOFF_REVIEW.json": "a6107ed3081df1ff14b51a231aaae7cecde532df799b0b893904d008f5e488ac"
+  }
+}
