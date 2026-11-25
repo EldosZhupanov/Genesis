@@ -1,0 +1,31 @@
+{
+  "status": "CPU_AUDIT_PASS",
+  "scope": "Preparation references",
+  "checks": 64,
+  "fixtures": [
+    {
+      "case": "unit",
+      "inputs": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.float32",
+        "torch.float32"
+      ]
+    },
+    {
+      "case": "negative",
+      "inputs": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.float32",
+        "torch.float32"
+      ]
+    }
+  ],
+  "cuda_initialized": false,
+  "GPU_BF16": "NOT_TESTED"
+}

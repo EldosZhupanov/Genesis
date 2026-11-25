@@ -1,0 +1,202 @@
+{
+  "cuda_initialized": false,
+  "error_decomposition": [
+    {
+      "input_quantization": {
+        "max_abs": 0.001143622131277805,
+        "relative_l2": 0.002879240987182772
+      },
+      "interface_rounding": {
+        "max_abs": 0.0009429042829930401,
+        "relative_l2": 0.0016575030104405378
+      },
+      "regime": "unit",
+      "tensor": "output"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 0.0009939879781016014,
+        "relative_l2": 0.0024601701096875796
+      },
+      "interface_rounding": {
+        "max_abs": 1.4842426343530946e-08,
+        "relative_l2": 2.5060514796657856e-08
+      },
+      "regime": "unit",
+      "tensor": "state"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 8.586004293124547e-07,
+        "relative_l2": 0.003129147727080468
+      },
+      "interface_rounding": {
+        "max_abs": 4.500514128236892e-07,
+        "relative_l2": 0.0016367826611226124
+      },
+      "regime": "unit",
+      "tensor": "q"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 1.8918356549988248e-06,
+        "relative_l2": 0.0029348419137243923
+      },
+      "interface_rounding": {
+        "max_abs": 1.0669446345756188e-06,
+        "relative_l2": 0.00166339936310765
+      },
+      "regime": "unit",
+      "tensor": "k"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 1.5466305202888682e-06,
+        "relative_l2": 0.0024255275919793876
+      },
+      "interface_rounding": {
+        "max_abs": 9.442329566878042e-07,
+        "relative_l2": 0.0016243841280760894
+      },
+      "regime": "unit",
+      "tensor": "v"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 5.322743567284446e-06,
+        "relative_l2": 0.0004136497668898667
+      },
+      "interface_rounding": {
+        "max_abs": 4.5749804292172236e-10,
+        "relative_l2": 2.9217625565915633e-08
+      },
+      "regime": "unit",
+      "tensor": "log_alpha"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 3.884543592520178e-06,
+        "relative_l2": 0.001852066695818809
+      },
+      "interface_rounding": {
+        "max_abs": 5.451537355219416e-11,
+        "relative_l2": 2.7860335313696832e-08
+      },
+      "regime": "unit",
+      "tensor": "beta"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 2.8802913228471725e-07,
+        "relative_l2": 0.0029489614991007186
+      },
+      "interface_rounding": {
+        "max_abs": 4.6119821286647045e-12,
+        "relative_l2": 2.5024034346088752e-08
+      },
+      "regime": "unit",
+      "tensor": "initial_state"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 0.0027108580219315295,
+        "relative_l2": 0.003518872624758972
+      },
+      "interface_rounding": {
+        "max_abs": 0.0019306810146758613,
+        "relative_l2": 0.001667776389844781
+      },
+      "regime": "negative",
+      "tensor": "output"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 0.0025807317380886624,
+        "relative_l2": 0.003095432549504096
+      },
+      "interface_rounding": {
+        "max_abs": 2.8764458814833915e-08,
+        "relative_l2": 2.4529176160383257e-08
+      },
+      "regime": "negative",
+      "tensor": "state"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 3.0762924578135774e-06,
+        "relative_l2": 0.0037619345366626095
+      },
+      "interface_rounding": {
+        "max_abs": 1.8310922251688977e-06,
+        "relative_l2": 0.0016535326214356441
+      },
+      "regime": "negative",
+      "tensor": "q"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 1.0042196463330016e-05,
+        "relative_l2": 0.003490768736852276
+      },
+      "interface_rounding": {
+        "max_abs": 7.152522753507001e-06,
+        "relative_l2": 0.001698837434862456
+      },
+      "regime": "negative",
+      "tensor": "k"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 4.611196149798295e-06,
+        "relative_l2": 0.0028514922248353727
+      },
+      "interface_rounding": {
+        "max_abs": 3.0949025732395982e-06,
+        "relative_l2": 0.0015632955224746787
+      },
+      "regime": "negative",
+      "tensor": "v"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 2.630562857517532e-05,
+        "relative_l2": 0.000497784931960286
+      },
+      "interface_rounding": {
+        "max_abs": 1.438452024160597e-09,
+        "relative_l2": 2.6462545239740474e-08
+      },
+      "regime": "negative",
+      "tensor": "log_alpha"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 1.046649829815078e-05,
+        "relative_l2": 0.0019452322233692802
+      },
+      "interface_rounding": {
+        "max_abs": 1.904369778191195e-10,
+        "relative_l2": 2.9711307743206453e-08
+      },
+      "regime": "negative",
+      "tensor": "beta"
+    },
+    {
+      "input_quantization": {
+        "max_abs": 9.219789464248288e-07,
+        "relative_l2": 0.004527068983129181
+      },
+      "interface_rounding": {
+        "max_abs": 7.225896394907547e-12,
+        "relative_l2": 2.481909072755979e-08
+      },
+      "regime": "negative",
+      "tensor": "initial_state"
+    }
+  ],
+  "fixture_sha256": {
+    "negative": "979122f7a38f2a8261b22ce3ce35ad241b712078d2b90d0e1a5c2651295befb2",
+    "unit": "1488a2c9db270618c4ee53f51983af05eda1e8c6989065477b78587bab5470ad"
+  },
+  "status": "CPU_REFERENCE_PASS"
+}

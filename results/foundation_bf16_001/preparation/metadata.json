@@ -1,0 +1,28 @@
+{
+  "experiment_id": "FOUNDATION-BF16-001",
+  "scope": "CPU_ONLY_PREPARATION",
+  "git_commit": "afdbb7ebd4866463f6106419e91e9199b247c4b6",
+  "git_dirty": true,
+  "environment": {
+    "os": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu": "AMD Ryzen 7 170 with Radeon Graphics",
+    "ram_bytes": 9373351936,
+    "python": "3.12.13",
+    "rust_version": "NOT_APPLICABLE",
+    "GPU": "NOT_QUERIED; RTX4050SM89 inherited from accepted FP32005 only",
+    "env_vars": {
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  "execution": {
+    "start_time_iso": "2026-11-25T09:21:35.125654+00:00",
+    "command_line": "CPU mock/tests/read-only cache audit; exact commands in README/logs",
+    "seeds": [],
+    "timeout_seconds": "GPU not authorized; new1200s proposed only"
+  },
+  "GPU_BF16": "NOT_TESTED",
+  "training": false,
+  "optimizer_steps": 0,
+  "cloud": false,
+  "push": false
+}

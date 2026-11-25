@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "base_commit": "afdbb7ebd4866463f6106419e91e9199b247c4b6",
+  "counts": {
+    "results/foundation_fp32_backward_005/run001/RAW_SHA256.json": 36,
+    "results/foundation_fp32_backward_005/POST_RUN_SHA256.json": 20,
+    "experiments/FOUNDATION-FP32-BACKWARD-005/SOURCE_SHA256.json": 325,
+    "experiments/FOUNDATION-FP32-BACKWARD-005/PRESERVED_FILES.json": 1356
+  },
+  "fp32_cache_files": 596,
+  "GPU_NOT_QUERIED": true
+}

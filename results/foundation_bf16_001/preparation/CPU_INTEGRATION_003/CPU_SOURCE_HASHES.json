@@ -1,0 +1,6 @@
+{
+  "tools/foundation_bf16_cpu_integration001.py": "a43c650b43363a2c7e15523d61cc74022a033759c014a0b498ae7c01397e0e3d",
+  "tools/foundation_bf16_001.py": "a07a16fb6c53aba38240940181c599f610ce7f0d055efbd8e9bfa65ae9ed6bfa",
+  "tools/foundation_bf16_mock001.py": "94f43c849d5e6d1f4c0430832d6e28916b9676a0544abee863b591bdf1e7afef",
+  "experiments/FOUNDATION-BF16-001/CONFIG.json": "4fb63499e30516114a13f2f9e84b7fa9532f7f2b1aec9979d00e0d1362c5d1d4"
+}

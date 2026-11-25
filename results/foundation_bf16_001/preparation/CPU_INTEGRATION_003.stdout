@@ -1,0 +1,22 @@
+{
+  "BF16_GATE": "GO",
+  "CHUNK_BACKWARD": "PASS",
+  "CHUNK_FORWARD": "PASS",
+  "CUDA_INTAKE": "PASS",
+  "FP32": "INHERITED_VALIDATED_005",
+  "GPU_BF16": "NOT_TESTED",
+  "GRADIENTS": "PASS",
+  "LOGGER_INTEGRATION": "PASS",
+  "MEMORY": "PASS",
+  "OVERALL_PRIMITIVE_GATE": "NOT_TESTED_CPU_MOCK",
+  "RECURRENT_FORWARD": "PASS",
+  "STATE_CONTINUATION": "PASS",
+  "STEADY_TIMING": "PASS",
+  "SUPERVISOR": "PASS",
+  "execution_scope": "CPU_MOCK_NOT_GPU",
+  "parent_first_error": null,
+  "whole_elapsed_s": 6.546905004000109,
+  "cleanup_errors": [],
+  "TELEMETRY_COMPLETENESS": "UNAVAILABLE",
+  "telemetry_results": []
+}

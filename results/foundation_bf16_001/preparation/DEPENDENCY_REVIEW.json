@@ -1,0 +1,40 @@
+{
+  "installed_RECORD_checked": [
+    "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/triton/runtime/autotuner.py",
+    "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/triton/runtime/cache.py",
+    "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/triton/compiler/compiler.py",
+    "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/torch/version.py"
+  ],
+  "official_revision_inherited": "413ad2c655ece57b94bc9ddc51fdbd43cf09d984",
+  "packages": [
+    {
+      "directory": "fla-core",
+      "record_entries": 405,
+      "wheel_sha256": "b0708b70e0b119cd58a0a5146ea56cb175cef6ed969d8ac60267e3e077ce3ebd"
+    },
+    {
+      "directory": "einops",
+      "record_entries": 31,
+      "wheel_sha256": "54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193"
+    }
+  ],
+  "static_source_sha256": {
+    "/home/eldos/.cache/genesis/foundation_kernel_003_deps/fla-core/fla/ops/gated_delta_rule/chunk.py": "d5334e3c70ad775b349fd0abd8f01703dfc82373521ac927b3bbd5ec76d961a6",
+    "/home/eldos/.cache/genesis/foundation_kernel_003_deps/fla-core/fla/ops/gated_delta_rule/wy_fast.py": "3689cf7aa45c6a21e66074edea280febd5ed893dc1ae5da9ee23aa9a57a672ae",
+    "/home/eldos/.cache/genesis/foundation_kernel_003_deps/fla-core/fla/ops/utils/cache.py": "a8ffda1ca609efaf366207a87ad5002253d39fd4b5e1fd9446345245d110e6f9",
+    "/home/eldos/.cache/genesis/foundation_kernel_003_deps/fla-core/fla/ops/utils/cumsum.py": "4929c2f22adcb2b6cb57179a4aaee0ee75b970e6dd931c67ab6deeae68a2f324",
+    "/home/eldos/.cache/genesis/foundation_kernel_003_deps/fla-core/fla/utils/env.py": "2c965b41300b94aa5c4b6770b7b241bff01d959f1887b2c2eed0830c9b340f63",
+    "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/triton/compiler/compiler.py": "021a45ca590052ab6ca6d850eb0a102abf542165836ad92bfb3bb573218fc5d3",
+    "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/triton/runtime/autotuner.py": "40f5e142806219942585a16742e9f3721d5bfef88145b571cf389f9aec6460bb",
+    "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/triton/runtime/cache.py": "4e130852ee5ed85350fa6298ba14e24faf97ee6e8c61045e4206f1fc7c124149",
+    "/home/eldos/genesis_lab/tools/foundation_fp32_backward001.py": "b3654074c094a44480cdcea305de43fe832cea8db5d2bc53248e06a89a8f6886",
+    "/home/eldos/genesis_lab/tools/foundation_fp32_backward003.py": "64c11126a623a8d904cc7749148954b3054431a9495c4389d2dd314f2a7bb61f"
+  },
+  "torch_build_text": "2.13.0+cu130",
+  "upstream_focused_source_verification": 5,
+  "versions_from_dist_info": {
+    "numpy": "2.5.4",
+    "torch": "2.13.0",
+    "triton": "3.7.1"
+  }
+}

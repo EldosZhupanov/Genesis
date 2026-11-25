@@ -1,0 +1,72 @@
+{
+  "environment": {
+    "FLA_DISABLE_BACKEND_DISPATCH": "1",
+    "FLA_TILELANG": "0",
+    "FLA_GLUON": "0",
+    "FLA_USE_TMA": "0",
+    "FLA_USE_FAST_OPS": "0",
+    "TRITON_F32_DEFAULT": "ieee",
+    "FLA_CACHE_MODE": "disabled"
+  },
+  "expected_versions": {
+    "torch": "2.13.0",
+    "triton": "3.7.1",
+    "numpy": "2.5.4"
+  },
+  "expected_runtime_torch": "2.13.0+cu130",
+  "max_additional_allocated_bytes": 536870912,
+  "min_cuda_free_bytes": 1073741824,
+  "expected_gpu_uuid": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33",
+  "experiment": "FOUNDATION-BF16-001",
+  "execution_authorized": false,
+  "max_campaigns": 1,
+  "budget_s": 1200,
+  "work_s": 1170,
+  "cleanup_s": 1190,
+  "cooperative_s": 1160,
+  "external_query_timeout_s": 3,
+  "shapes": {
+    "B": 1,
+    "T": 64,
+    "H": 2,
+    "K": 32,
+    "V": 32,
+    "chunk_size": 64
+  },
+  "cases": [
+    "unit",
+    "negative"
+  ],
+  "repeats": 2,
+  "warmup": 2,
+  "timing_repeats": 5,
+  "dtype_contract": [
+    "bfloat16",
+    "bfloat16",
+    "bfloat16",
+    "float32",
+    "float32",
+    "float32"
+  ],
+  "tolerances": {
+    "recurrent": {
+      "atol": 0.004,
+      "rtol": 0.03
+    },
+    "chunk": {
+      "atol": 0.015,
+      "rtol": 0.05
+    },
+    "state": {
+      "atol": 0.015,
+      "rtol": 0.05
+    },
+    "gradient": {
+      "atol": 2e-05,
+      "rtol": 0.08
+    }
+  },
+  "gradient_relative_l2_limit": 0.08,
+  "continuation_split": 32,
+  "memory_estimate_bytes": 410027008
+}

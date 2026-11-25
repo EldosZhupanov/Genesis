@@ -1,0 +1,16 @@
+{
+  "preservation": {
+    "current_frozen_tracked": 1323,
+    "history003": 1186,
+    "original_cache": 462,
+    "post_cache003": 549,
+    "private001": 456,
+    "private002": 457,
+    "raw003": 19,
+    "rawA002": 482,
+    "source003": 194
+  },
+  "reference": "results/foundation_fp32_jit_cache_audit_004/run002/AUDIT.json",
+  "reference_sha256": "3c9b9ebadbbf5b34c96f5929039e1f6ba3cdcd5e32c8c7212817b8cb9966f379",
+  "status": "PASS"
+}

@@ -1,0 +1,161 @@
+{
+  "cache_summary": {
+    "original_autotunes": 11,
+    "original_complete_groups": 73,
+    "original_files": 596,
+    "potential_FP32_gate_cumsum_groups": 8,
+    "private_seed_files": 595,
+    "remaining_FP32_groups_not_automatically_BF16": 65
+  },
+  "cleanup_s": 1190,
+  "cooperative_s": 1160,
+  "execution_authorized": false,
+  "expected_shared_candidates": [
+    "08a8c512c22ecf04b8cb81cdf9aaba520ae550276086e54e5da62970487249e9",
+    "56ad9495ccf9341e7b112a2f839be258e9ed590723f9eb0d95ca1048a4096dee",
+    "59ec1fe9ebe5d08850649934aa53826314c74a947d45af64ab071cd742ed72b5",
+    "5da4ace14af2be083ba60052d22b051b7f724541f476344408ef9ab5b76c97f7",
+    "74a6ed98e210f9d1a4102130a349a00f54c41d5149ea662b2d6dd04ac3708d46",
+    "95467c8b13937e0da009712db8624ad80b5a02e63aef83b9be9ebc9510aa0223",
+    "a9f4ae69b42fdc47ce81c795f91346ec5b6179488f5368763fe1191c2e6c0817",
+    "b7b493e5410c6dc771301a352d28eb0922b20533dd7a80ee266733f39eeabc13"
+  ],
+  "formula": "6*cWY + nOther*cOther + tuning + correctness/memory/timing + supervisor + unknownAllowance",
+  "measured_A002_all_completed_compile_s": 243.61920519799878,
+  "measured_FP32003_compile_s": 254.93971487499925,
+  "measured_FP32005_compile_s": 50.080232671000886,
+  "measured_FP32_WY": [
+    58.41462325600014,
+    63.35215937399994,
+    64.44910925799991,
+    24.66802404500004,
+    20.857586054999956,
+    28.56308970899954
+  ],
+  "memory": {
+    "L2_flush_bytes": 268435456,
+    "additional_safety_bytes": 0,
+    "allocator_reserve_bytes": 134217728,
+    "estimated_allocated_bytes": 410027008,
+    "expected_not_measured": true,
+    "fp32_gates_state_bytes": 9216,
+    "max_additional_allocated_bytes": 536870912,
+    "min_native_free_bytes": 1073741824,
+    "qkv_payload_bytes": 24576,
+    "retained_live_tensors_and_adjoints_allowance_bytes": 2097152,
+    "workspace_allowance_bytes": 5242880
+  },
+  "proposal_only": true,
+  "proposed_whole_s": 1200,
+  "rationale": "Attempt ceiling above conditional central model; conservative scenario exceeds. Safe timeout/PARTIAL is expected possibility; no guarantee or automatic extension.",
+  "remaining_family_map": [
+    {
+      "family": "chunk_bwd_kernel_dqkwg",
+      "known_count_upper_bound": false,
+      "status": "BF16_POINTERS_NEW_OR_UNKNOWN"
+    },
+    {
+      "family": "chunk_bwd_kernel_dv_local",
+      "known_count_upper_bound": false,
+      "status": "BF16_POINTERS_NEW_OR_UNKNOWN"
+    },
+    {
+      "family": "chunk_fwd_kernel_o",
+      "known_count_upper_bound": false,
+      "status": "BF16_POINTERS_NEW_OR_UNKNOWN"
+    },
+    {
+      "family": "chunk_gated_delta_rule_bwd_kernel_dhu_blockdim64",
+      "known_count_upper_bound": false,
+      "status": "BF16_POINTERS_NEW_OR_UNKNOWN"
+    },
+    {
+      "family": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "known_count_upper_bound": false,
+      "status": "BF16_POINTERS_NEW_OR_UNKNOWN"
+    },
+    {
+      "family": "chunk_gated_delta_rule_fwd_kkt_solve_kernel",
+      "known_count_upper_bound": false,
+      "status": "BF16_POINTERS_NEW_OR_UNKNOWN"
+    },
+    {
+      "family": "chunk_local_cumsum_scalar_kernel",
+      "known_count_upper_bound": false,
+      "status": "EXACT_KEY_ONLY_SHARED"
+    },
+    {
+      "family": "fused_recurrent_gated_delta_rule_fwd_kernel",
+      "known_count_upper_bound": false,
+      "status": "BF16_POINTERS_NEW_OR_UNKNOWN"
+    },
+    {
+      "family": "prepare_wy_repr_bwd_kernel",
+      "known_count_upper_bound": false,
+      "status": "BF16_POINTERS_NEW_OR_UNKNOWN"
+    },
+    {
+      "family": "recompute_w_u_fwd_kernel",
+      "known_count_upper_bound": false,
+      "status": "BF16_POINTERS_NEW_OR_UNKNOWN"
+    }
+  ],
+  "scenarios": {
+    "conservative_not_upper_bound": {
+      "assumptions": {
+        "WY_cost": 128.89821851599982,
+        "WY_count": 6,
+        "other_cost": 15.450021418000006,
+        "other_count": 40
+      },
+      "components_s": {
+        "correctness_memory_timing": 60,
+        "other_JIT": 618.0008567200002,
+        "potential_autotuning": 180,
+        "six_WY": 773.3893110959989,
+        "supervisor": 60,
+        "unknown_allowance": 240
+      },
+      "fits_proposed_work": false,
+      "total_s": 1931.3901678159991
+    },
+    "evidence_based_conditional": {
+      "assumptions": {
+        "WY_cost": 64.44910925799991,
+        "WY_count": 6,
+        "other_cost": 6.945302097,
+        "other_count": 30
+      },
+      "components_s": {
+        "correctness_memory_timing": 40,
+        "other_JIT": 208.35906291,
+        "potential_autotuning": 120,
+        "six_WY": 386.69465554799945,
+        "supervisor": 40,
+        "unknown_allowance": 180
+      },
+      "fits_proposed_work": true,
+      "total_s": 975.0537184579995
+    },
+    "optimistic": {
+      "assumptions": {
+        "WY_cost": 28.563089709,
+        "WY_count": 6,
+        "other_cost": 3.940252858,
+        "other_count": 18
+      },
+      "components_s": {
+        "correctness_memory_timing": 25,
+        "other_JIT": 70.924551444,
+        "potential_autotuning": 60,
+        "six_WY": 171.378538254,
+        "supervisor": 20,
+        "unknown_allowance": 60
+      },
+      "fits_proposed_work": true,
+      "total_s": 407.303089698
+    }
+  },
+  "uncertainty": "No BF16 JIT measured. Candidate counts are conditional modelling assumptions, not known upper bounds. 73FP32groups are not 73required BF16groups. T32recurrent continuation and BF16 autotune keys may add specializations. Compiler wall includes cache handling, not pure JIT; separate autotune allowance can overlap compiler wall and deliberately conservatively double-count.",
+  "work_s": 1170
+}
