@@ -1,0 +1,25 @@
+{
+  "analysis_source_sha256": "b2b480a899fe253ea915e771f9a088c8a1157078a478d397485928cb59ebb4c1",
+  "analysis_tests_sha256": "fc622f6231975c5b0e538a16ec70ed42c4e6db049896356bd4967abdae2c44b0",
+  "checks": {
+    "CPU_EVIDENCE_SHA256.json": 97,
+    "PRESERVED_FILES.json": 1552,
+    "SOURCE_SHA256.json": 343,
+    "original_cache": 596,
+    "private_seed": 595,
+    "raw": 39
+  },
+  "historical_negative_evidence_preserved": true,
+  "live_old_bytes_retained": true,
+  "numerical_analysis": "CPU_RECOMPUTATION_004.json",
+  "raw_commit": "73c64024be4d36aae0fa57d217b22f9276e372a7",
+  "report_links_exist": true,
+  "scope": "Final CPU-only preservation and handoff verification; no GPU replay",
+  "status": "PASS",
+  "tests": {
+    "fresh_hermetic_supervisor": "19 passed, 6.95s",
+    "new_result_validator": "8 passed, 1.94s",
+    "phase_scoped_cpu_regression": "243 passed, 5 skipped, 7 deselected, 40 historical warnings, 77.85s"
+  },
+  "unqualified_default_suite_pass": false
+}

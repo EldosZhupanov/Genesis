@@ -1,0 +1,31 @@
+{
+  "status": "CPU_AUDIT_PASS",
+  "scope": "Saved result numerical subset; not full GPU gate classification",
+  "checks": 144,
+  "fixtures": [
+    {
+      "case": "unit",
+      "inputs": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.float32",
+        "torch.float32"
+      ]
+    },
+    {
+      "case": "negative",
+      "inputs": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.float32",
+        "torch.float32"
+      ]
+    }
+  ],
+  "cuda_initialized": false,
+  "GPU_BF16": "SAVED_EVIDENCE_ONLY"
+}

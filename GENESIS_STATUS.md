@@ -1,3 +1,32 @@
+# FOUNDATION-BF16-001 — authorized run001 accepted 2026-11-26
+
+BF16 PASS; OVERALL_PRIMITIVE_GATE GO within the frozen small configuration.
+Independent read-only numerical/provenance/handoff audits PASS. One authorized
+run001 consumed; no retry/resume. Read research/FOUNDATION_BF16_001_RESULT.md and
+research/FOUNDATION_BF16_NEXT_STEPS_001_RESULT.md. Immutable raw commit73c6402;
+launchHEAD0a178d9, source2a752c8; exact approved manifestSHA
+b1957afb0536fc9857bc46b7bd3226f6a5bbf25011d0efcf9151aeb5fe7aa5e0.
+Actual RTX4050SM89/FLA0.6.0 generic Triton: mixed qkvBF16/gates+h0FP32,
+B1T64H2K32V32/chunk64, two beta regimes/two repeats/six gradients/two FP64 oracles.
+Recurrent/chunk/32+32 continuation/backward/finite/dtype/repeatability PASS.
+All104 comparisons pass original tolerances; gradient repeats bitwise identical.
+Worst gradient relativeL2 .007857744633705, allowance ratio .552995520888832.
+Whole118.134s; compiler-call wall83.894s,63cold/2exacthits; no first blocker.
+Peak additionalallocated268652544B/reserved270532608B, min/final nativefree
+5020581888B. Finalallocated124928B retained; sampled free is not continuous proof.
+Six warm timing cells recorded; telemetry PARTIAL and sample variability explicit.
+343source/1552history/97CPUevidence/39raw/596oldcache/595private seed unchanged.
+New result validator8PASS; scoped CPU regression243PASS5SKIP7DESELECT with40old
+warnings, fresh hermetic supervisor19PASS. Old phase failures preserved; no
+unqualified whole-suite green claim. FP32005 evidence inherited, never replayed.
+NEXT: proposed CPU-only full-model Gate004 design/integration preparation, new
+model-specific budgets/protocol/review and separate GPU approval. Full A/B/Gate004
+remain NOT_TESTED. No training/optimizer/extra seeds/cloud/push.
+
+---
+
+Previous live status retained verbatim below.
+
 # FOUNDATION-BF16-001 — CPU preparation accepted 2026-11-25
 
 PASS_PRE_RUN, independent read-only source-bound review; no BF16 GPU execution.

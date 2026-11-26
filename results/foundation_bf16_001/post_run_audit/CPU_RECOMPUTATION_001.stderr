@@ -1,0 +1,3 @@
+/home/eldos/genesis_lab/tools/analyze_foundation_bf16_001_result.py:53: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+  oracle_checks.append(dict(case=case,prefix=prefix,oracle=label,tensor=name,max_abs=float((a-b).abs().max())))

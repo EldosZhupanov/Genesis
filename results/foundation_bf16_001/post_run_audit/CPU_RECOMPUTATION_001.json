@@ -1,0 +1,3040 @@
+{
+  "audit": "PASS",
+  "scope": "CPU-only full raw evidence recomputation, no GPU replay",
+  "ledger": [
+    {
+      "label": "unit/repeat0/continuation/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "unit/repeat0/continuation/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "unit/repeat0/scan/recurrent/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0009429042829930401,
+      "relative_l2": 0.0016575030721570536,
+      "max_tolerance_ratio": 0.07550296019873017,
+      "interface_rounding_max_abs": 0.0009429042829930401,
+      "residual_to_rounded_reference_max_abs": 0.0001220703125,
+      "input_quantization_max_abs": 0.001143622131277805,
+      "input_quantization_relative_l2": 0.002879240987182772,
+      "total_error_vs_original_max_abs": 0.0016260529706428328,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/scan/recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.3914713367646492e-07,
+      "relative_l2": 3.6034996667825735e-07,
+      "max_tolerance_ratio": 7.1339879988199055e-06,
+      "interface_rounding_max_abs": 1.4842426343530946e-08,
+      "residual_to_rounded_reference_max_abs": 1.341104507446289e-07,
+      "input_quantization_max_abs": 0.0009939879781016014,
+      "input_quantization_relative_l2": 0.0024601701096875796,
+      "total_error_vs_original_max_abs": 0.0009939901832188847,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/scan/chunk/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0018770295290288022,
+      "relative_l2": 0.004213197826646985,
+      "max_tolerance_ratio": 0.10519145316490525,
+      "interface_rounding_max_abs": 0.0009429042829930401,
+      "residual_to_rounded_reference_max_abs": 0.001953125,
+      "input_quantization_max_abs": 0.001143622131277805,
+      "input_quantization_relative_l2": 0.002879240987182772,
+      "total_error_vs_original_max_abs": 0.002199112163482675,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/scan/chunk/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0026823091642998453,
+      "relative_l2": 0.003373483515446101,
+      "max_tolerance_ratio": 0.10455137758200184,
+      "interface_rounding_max_abs": 1.4842426343530946e-08,
+      "residual_to_rounded_reference_max_abs": 0.002682313323020935,
+      "input_quantization_max_abs": 0.0009939879781016014,
+      "input_quantization_relative_l2": 0.0024601701096875796,
+      "total_error_vs_original_max_abs": 0.0027804115679714303,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/triangular/recurrent/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0009429042829929846,
+      "relative_l2": 0.001657503072157038,
+      "max_tolerance_ratio": 0.07550296019873017,
+      "interface_rounding_max_abs": 0.0009429042829929846,
+      "residual_to_rounded_reference_max_abs": 0.0001220703125,
+      "input_quantization_max_abs": 0.0011436221312777772,
+      "input_quantization_relative_l2": 0.002879240987182784,
+      "total_error_vs_original_max_abs": 0.0016260529706427773,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/triangular/recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.3914713362095377e-07,
+      "relative_l2": 3.6034996664705567e-07,
+      "max_tolerance_ratio": 7.1339879972197705e-06,
+      "interface_rounding_max_abs": 1.4842426288019794e-08,
+      "residual_to_rounded_reference_max_abs": 1.341104507446289e-07,
+      "input_quantization_max_abs": 0.0009939879781016847,
+      "input_quantization_relative_l2": 0.002460170109687589,
+      "total_error_vs_original_max_abs": 0.0009939901832189402,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/triangular/chunk/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0018770295290287398,
+      "relative_l2": 0.004213197826646974,
+      "max_tolerance_ratio": 0.10519145316490776,
+      "interface_rounding_max_abs": 0.0009429042829929846,
+      "residual_to_rounded_reference_max_abs": 0.001953125,
+      "input_quantization_max_abs": 0.0011436221312777772,
+      "input_quantization_relative_l2": 0.002879240987182784,
+      "total_error_vs_original_max_abs": 0.0021991121634826055,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/triangular/chunk/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.002682309164299873,
+      "relative_l2": 0.0033734835154461094,
+      "max_tolerance_ratio": 0.10455137758200292,
+      "interface_rounding_max_abs": 1.4842426288019794e-08,
+      "residual_to_rounded_reference_max_abs": 0.002682313323020935,
+      "input_quantization_max_abs": 0.0009939879781016847,
+      "input_quantization_relative_l2": 0.002460170109687589,
+      "total_error_vs_original_max_abs": 0.002780411567971458,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/chunk-vs-recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0026823431253433228,
+      "relative_l2": 0.0033734742386531858,
+      "max_tolerance_ratio": 0.10455270823976334,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0026823431253433228
+    },
+    {
+      "label": "unit/repeat0/scan/q",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.261848791600473e-07,
+      "relative_l2": 0.004201644632891469,
+      "max_tolerance_ratio": 0.030652254661771506,
+      "interface_rounding_max_abs": 4.500514128236892e-07,
+      "residual_to_rounded_reference_max_abs": 9.5367431640625e-07,
+      "input_quantization_max_abs": 8.586004293124547e-07,
+      "input_quantization_relative_l2": 0.003129147727080468,
+      "total_error_vs_original_max_abs": 1.2712693581387212e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/triangular/q",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.261848791600473e-07,
+      "relative_l2": 0.00420164463289147,
+      "max_tolerance_ratio": 0.030652254661771784,
+      "interface_rounding_max_abs": 4.5005141282377053e-07,
+      "residual_to_rounded_reference_max_abs": 9.5367431640625e-07,
+      "input_quantization_max_abs": 8.586004293124547e-07,
+      "input_quantization_relative_l2": 0.0031291477270804753,
+      "total_error_vs_original_max_abs": 1.2712693581387212e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/scan/k",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.899723367867993e-06,
+      "relative_l2": 0.005259948187484196,
+      "max_tolerance_ratio": 0.09208857945368132,
+      "interface_rounding_max_abs": 1.0669446345756188e-06,
+      "residual_to_rounded_reference_max_abs": 3.814697265625e-06,
+      "input_quantization_max_abs": 1.8918356549988248e-06,
+      "input_quantization_relative_l2": 0.0029348419137243923,
+      "total_error_vs_original_max_abs": 3.2455661374264084e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/triangular/k",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.8997233678682097e-06,
+      "relative_l2": 0.0052599481874842065,
+      "max_tolerance_ratio": 0.09208857945368179,
+      "interface_rounding_max_abs": 1.066944634575402e-06,
+      "residual_to_rounded_reference_max_abs": 3.814697265625e-06,
+      "input_quantization_max_abs": 1.8918356549988248e-06,
+      "input_quantization_relative_l2": 0.0029348419137244304,
+      "total_error_vs_original_max_abs": 3.245566137426327e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/scan/v",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.220259583219546e-06,
+      "relative_l2": 0.004703598287215692,
+      "max_tolerance_ratio": 0.061223972346739486,
+      "interface_rounding_max_abs": 9.442329566878042e-07,
+      "residual_to_rounded_reference_max_abs": 1.9073486328125e-06,
+      "input_quantization_max_abs": 1.5466305202888682e-06,
+      "input_quantization_relative_l2": 0.0024255275919793876,
+      "total_error_vs_original_max_abs": 2.1635736790961567e-06,
+      "decomposition_identity_residual": 1.3234889800848443e-23
+    },
+    {
+      "label": "unit/repeat0/triangular/v",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.220259583219492e-06,
+      "relative_l2": 0.004703598287215693,
+      "max_tolerance_ratio": 0.061223972346738605,
+      "interface_rounding_max_abs": 9.442329566876958e-07,
+      "residual_to_rounded_reference_max_abs": 1.9073486328125e-06,
+      "input_quantization_max_abs": 1.5466305202887598e-06,
+      "input_quantization_relative_l2": 0.002425527591979367,
+      "total_error_vs_original_max_abs": 2.1635736790961296e-06,
+      "decomposition_identity_residual": 6.617444900424222e-24
+    },
+    {
+      "label": "unit/repeat0/scan/log_alpha",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.309756027231487e-06,
+      "relative_l2": 0.0005250230623335724,
+      "max_tolerance_ratio": 0.022891305898143827,
+      "interface_rounding_max_abs": 4.5749804292172236e-10,
+      "residual_to_rounded_reference_max_abs": 5.309935659170151e-06,
+      "input_quantization_max_abs": 5.322743567284446e-06,
+      "input_quantization_relative_l2": 0.0004136497668898667,
+      "total_error_vs_original_max_abs": 8.077266899018942e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/triangular/log_alpha",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.309756027231487e-06,
+      "relative_l2": 0.000525023062333584,
+      "max_tolerance_ratio": 0.022891305898140365,
+      "interface_rounding_max_abs": 4.574980463911693e-10,
+      "residual_to_rounded_reference_max_abs": 5.309935659170151e-06,
+      "input_quantization_max_abs": 5.322743567284446e-06,
+      "input_quantization_relative_l2": 0.0004136497668897359,
+      "total_error_vs_original_max_abs": 8.077266899017208e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/scan/beta",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 3.040375605613396e-06,
+      "relative_l2": 0.00162224195435075,
+      "max_tolerance_ratio": 0.049463397692565116,
+      "interface_rounding_max_abs": 5.451537355219416e-11,
+      "residual_to_rounded_reference_max_abs": 3.040360752493143e-06,
+      "input_quantization_max_abs": 3.884543592520178e-06,
+      "input_quantization_relative_l2": 0.001852066695818809,
+      "total_error_vs_original_max_abs": 4.655401111037941e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/triangular/beta",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 3.0403756056130707e-06,
+      "relative_l2": 0.0016222419543507804,
+      "max_tolerance_ratio": 0.04946339769255984,
+      "interface_rounding_max_abs": 5.451537333535372e-11,
+      "residual_to_rounded_reference_max_abs": 3.040360752493143e-06,
+      "input_quantization_max_abs": 3.884543592519961e-06,
+      "input_quantization_relative_l2": 0.0018520666958187707,
+      "total_error_vs_original_max_abs": 4.655401111037724e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat0/scan/initial_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.591752112125829e-07,
+      "relative_l2": 0.0044314396497652795,
+      "max_tolerance_ratio": 0.021015796018735773,
+      "interface_rounding_max_abs": 4.6119821286647045e-12,
+      "residual_to_rounded_reference_max_abs": 5.591718945652246e-07,
+      "input_quantization_max_abs": 2.8802913228471725e-07,
+      "input_quantization_relative_l2": 0.0029489614991007186,
+      "total_error_vs_original_max_abs": 6.596489288123902e-07,
+      "decomposition_identity_residual": 2.6469779601696886e-23
+    },
+    {
+      "label": "unit/repeat0/triangular/initial_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.591752112126235e-07,
+      "relative_l2": 0.004431439649765242,
+      "max_tolerance_ratio": 0.021015796018737303,
+      "interface_rounding_max_abs": 4.6119821286647045e-12,
+      "residual_to_rounded_reference_max_abs": 5.591718945652246e-07,
+      "input_quantization_max_abs": 2.880291322847545e-07,
+      "input_quantization_relative_l2": 0.002948961499100737,
+      "total_error_vs_original_max_abs": 6.59648928812441e-07,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/continuation/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "unit/repeat1/continuation/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "unit/repeat1/scan/recurrent/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0009429042829930401,
+      "relative_l2": 0.0016575030721570536,
+      "max_tolerance_ratio": 0.07550296019873017,
+      "interface_rounding_max_abs": 0.0009429042829930401,
+      "residual_to_rounded_reference_max_abs": 0.0001220703125,
+      "input_quantization_max_abs": 0.001143622131277805,
+      "input_quantization_relative_l2": 0.002879240987182772,
+      "total_error_vs_original_max_abs": 0.0016260529706428328,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/scan/recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.3914713367646492e-07,
+      "relative_l2": 3.6034996667825735e-07,
+      "max_tolerance_ratio": 7.1339879988199055e-06,
+      "interface_rounding_max_abs": 1.4842426343530946e-08,
+      "residual_to_rounded_reference_max_abs": 1.341104507446289e-07,
+      "input_quantization_max_abs": 0.0009939879781016014,
+      "input_quantization_relative_l2": 0.0024601701096875796,
+      "total_error_vs_original_max_abs": 0.0009939901832188847,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/scan/chunk/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0018770295290288022,
+      "relative_l2": 0.004213197826646985,
+      "max_tolerance_ratio": 0.10519145316490525,
+      "interface_rounding_max_abs": 0.0009429042829930401,
+      "residual_to_rounded_reference_max_abs": 0.001953125,
+      "input_quantization_max_abs": 0.001143622131277805,
+      "input_quantization_relative_l2": 0.002879240987182772,
+      "total_error_vs_original_max_abs": 0.002199112163482675,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/scan/chunk/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0026823091642998453,
+      "relative_l2": 0.003373483515446101,
+      "max_tolerance_ratio": 0.10455137758200184,
+      "interface_rounding_max_abs": 1.4842426343530946e-08,
+      "residual_to_rounded_reference_max_abs": 0.002682313323020935,
+      "input_quantization_max_abs": 0.0009939879781016014,
+      "input_quantization_relative_l2": 0.0024601701096875796,
+      "total_error_vs_original_max_abs": 0.0027804115679714303,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/triangular/recurrent/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0009429042829929846,
+      "relative_l2": 0.001657503072157038,
+      "max_tolerance_ratio": 0.07550296019873017,
+      "interface_rounding_max_abs": 0.0009429042829929846,
+      "residual_to_rounded_reference_max_abs": 0.0001220703125,
+      "input_quantization_max_abs": 0.0011436221312777772,
+      "input_quantization_relative_l2": 0.002879240987182784,
+      "total_error_vs_original_max_abs": 0.0016260529706427773,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/triangular/recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.3914713362095377e-07,
+      "relative_l2": 3.6034996664705567e-07,
+      "max_tolerance_ratio": 7.1339879972197705e-06,
+      "interface_rounding_max_abs": 1.4842426288019794e-08,
+      "residual_to_rounded_reference_max_abs": 1.341104507446289e-07,
+      "input_quantization_max_abs": 0.0009939879781016847,
+      "input_quantization_relative_l2": 0.002460170109687589,
+      "total_error_vs_original_max_abs": 0.0009939901832189402,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/triangular/chunk/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0018770295290287398,
+      "relative_l2": 0.004213197826646974,
+      "max_tolerance_ratio": 0.10519145316490776,
+      "interface_rounding_max_abs": 0.0009429042829929846,
+      "residual_to_rounded_reference_max_abs": 0.001953125,
+      "input_quantization_max_abs": 0.0011436221312777772,
+      "input_quantization_relative_l2": 0.002879240987182784,
+      "total_error_vs_original_max_abs": 0.0021991121634826055,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/triangular/chunk/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.002682309164299873,
+      "relative_l2": 0.0033734835154461094,
+      "max_tolerance_ratio": 0.10455137758200292,
+      "interface_rounding_max_abs": 1.4842426288019794e-08,
+      "residual_to_rounded_reference_max_abs": 0.002682313323020935,
+      "input_quantization_max_abs": 0.0009939879781016847,
+      "input_quantization_relative_l2": 0.002460170109687589,
+      "total_error_vs_original_max_abs": 0.002780411567971458,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/chunk-vs-recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0026823431253433228,
+      "relative_l2": 0.0033734742386531858,
+      "max_tolerance_ratio": 0.10455270823976334,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0026823431253433228
+    },
+    {
+      "label": "unit/repeat1/scan/q",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.261848791600473e-07,
+      "relative_l2": 0.004201644632891469,
+      "max_tolerance_ratio": 0.030652254661771506,
+      "interface_rounding_max_abs": 4.500514128236892e-07,
+      "residual_to_rounded_reference_max_abs": 9.5367431640625e-07,
+      "input_quantization_max_abs": 8.586004293124547e-07,
+      "input_quantization_relative_l2": 0.003129147727080468,
+      "total_error_vs_original_max_abs": 1.2712693581387212e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/triangular/q",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 9.261848791600473e-07,
+      "relative_l2": 0.00420164463289147,
+      "max_tolerance_ratio": 0.030652254661771784,
+      "interface_rounding_max_abs": 4.5005141282377053e-07,
+      "residual_to_rounded_reference_max_abs": 9.5367431640625e-07,
+      "input_quantization_max_abs": 8.586004293124547e-07,
+      "input_quantization_relative_l2": 0.0031291477270804753,
+      "total_error_vs_original_max_abs": 1.2712693581387212e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/scan/k",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.899723367867993e-06,
+      "relative_l2": 0.005259948187484196,
+      "max_tolerance_ratio": 0.09208857945368132,
+      "interface_rounding_max_abs": 1.0669446345756188e-06,
+      "residual_to_rounded_reference_max_abs": 3.814697265625e-06,
+      "input_quantization_max_abs": 1.8918356549988248e-06,
+      "input_quantization_relative_l2": 0.0029348419137243923,
+      "total_error_vs_original_max_abs": 3.2455661374264084e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/triangular/k",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.8997233678682097e-06,
+      "relative_l2": 0.0052599481874842065,
+      "max_tolerance_ratio": 0.09208857945368179,
+      "interface_rounding_max_abs": 1.066944634575402e-06,
+      "residual_to_rounded_reference_max_abs": 3.814697265625e-06,
+      "input_quantization_max_abs": 1.8918356549988248e-06,
+      "input_quantization_relative_l2": 0.0029348419137244304,
+      "total_error_vs_original_max_abs": 3.245566137426327e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/scan/v",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.220259583219546e-06,
+      "relative_l2": 0.004703598287215692,
+      "max_tolerance_ratio": 0.061223972346739486,
+      "interface_rounding_max_abs": 9.442329566878042e-07,
+      "residual_to_rounded_reference_max_abs": 1.9073486328125e-06,
+      "input_quantization_max_abs": 1.5466305202888682e-06,
+      "input_quantization_relative_l2": 0.0024255275919793876,
+      "total_error_vs_original_max_abs": 2.1635736790961567e-06,
+      "decomposition_identity_residual": 1.3234889800848443e-23
+    },
+    {
+      "label": "unit/repeat1/triangular/v",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.220259583219492e-06,
+      "relative_l2": 0.004703598287215693,
+      "max_tolerance_ratio": 0.061223972346738605,
+      "interface_rounding_max_abs": 9.442329566876958e-07,
+      "residual_to_rounded_reference_max_abs": 1.9073486328125e-06,
+      "input_quantization_max_abs": 1.5466305202887598e-06,
+      "input_quantization_relative_l2": 0.002425527591979367,
+      "total_error_vs_original_max_abs": 2.1635736790961296e-06,
+      "decomposition_identity_residual": 6.617444900424222e-24
+    },
+    {
+      "label": "unit/repeat1/scan/log_alpha",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.309756027231487e-06,
+      "relative_l2": 0.0005250230623335724,
+      "max_tolerance_ratio": 0.022891305898143827,
+      "interface_rounding_max_abs": 4.5749804292172236e-10,
+      "residual_to_rounded_reference_max_abs": 5.309935659170151e-06,
+      "input_quantization_max_abs": 5.322743567284446e-06,
+      "input_quantization_relative_l2": 0.0004136497668898667,
+      "total_error_vs_original_max_abs": 8.077266899018942e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/triangular/log_alpha",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.309756027231487e-06,
+      "relative_l2": 0.000525023062333584,
+      "max_tolerance_ratio": 0.022891305898140365,
+      "interface_rounding_max_abs": 4.574980463911693e-10,
+      "residual_to_rounded_reference_max_abs": 5.309935659170151e-06,
+      "input_quantization_max_abs": 5.322743567284446e-06,
+      "input_quantization_relative_l2": 0.0004136497668897359,
+      "total_error_vs_original_max_abs": 8.077266899017208e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/scan/beta",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 3.040375605613396e-06,
+      "relative_l2": 0.00162224195435075,
+      "max_tolerance_ratio": 0.049463397692565116,
+      "interface_rounding_max_abs": 5.451537355219416e-11,
+      "residual_to_rounded_reference_max_abs": 3.040360752493143e-06,
+      "input_quantization_max_abs": 3.884543592520178e-06,
+      "input_quantization_relative_l2": 0.001852066695818809,
+      "total_error_vs_original_max_abs": 4.655401111037941e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/triangular/beta",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 3.0403756056130707e-06,
+      "relative_l2": 0.0016222419543507804,
+      "max_tolerance_ratio": 0.04946339769255984,
+      "interface_rounding_max_abs": 5.451537333535372e-11,
+      "residual_to_rounded_reference_max_abs": 3.040360752493143e-06,
+      "input_quantization_max_abs": 3.884543592519961e-06,
+      "input_quantization_relative_l2": 0.0018520666958187707,
+      "total_error_vs_original_max_abs": 4.655401111037724e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/scan/initial_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.591752112125829e-07,
+      "relative_l2": 0.0044314396497652795,
+      "max_tolerance_ratio": 0.021015796018735773,
+      "interface_rounding_max_abs": 4.6119821286647045e-12,
+      "residual_to_rounded_reference_max_abs": 5.591718945652246e-07,
+      "input_quantization_max_abs": 2.8802913228471725e-07,
+      "input_quantization_relative_l2": 0.0029489614991007186,
+      "total_error_vs_original_max_abs": 6.596489288123902e-07,
+      "decomposition_identity_residual": 2.6469779601696886e-23
+    },
+    {
+      "label": "unit/repeat1/triangular/initial_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.591752112126235e-07,
+      "relative_l2": 0.004431439649765242,
+      "max_tolerance_ratio": 0.021015796018737303,
+      "interface_rounding_max_abs": 4.6119821286647045e-12,
+      "residual_to_rounded_reference_max_abs": 5.591718945652246e-07,
+      "input_quantization_max_abs": 2.880291322847545e-07,
+      "input_quantization_relative_l2": 0.002948961499100737,
+      "total_error_vs_original_max_abs": 6.59648928812441e-07,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "unit/repeat1/repeat/q",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "unit/repeat1/repeat/k",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "unit/repeat1/repeat/v",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "unit/repeat1/repeat/log_alpha",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "unit/repeat1/repeat/beta",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "unit/repeat1/repeat/initial_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "negative/repeat0/continuation/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "negative/repeat0/continuation/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "negative/repeat0/scan/recurrent/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0019306810146758613,
+      "relative_l2": 0.001667776390165657,
+      "max_tolerance_ratio": 0.09770287079077127,
+      "interface_rounding_max_abs": 0.0019306810146758613,
+      "residual_to_rounded_reference_max_abs": 1.9073486328125e-06,
+      "input_quantization_max_abs": 0.0027108580219315295,
+      "input_quantization_relative_l2": 0.003518872624758972,
+      "total_error_vs_original_max_abs": 0.0035533666413998244,
+      "decomposition_identity_residual": 3.3881317890172014e-21
+    },
+    {
+      "label": "negative/repeat0/scan/recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.8327373291503477e-07,
+      "relative_l2": 3.563437070212829e-07,
+      "max_tolerance_ratio": 1.3413687938134688e-05,
+      "interface_rounding_max_abs": 2.8764458814833915e-08,
+      "residual_to_rounded_reference_max_abs": 2.980232238769531e-07,
+      "input_quantization_max_abs": 0.0025807317380886624,
+      "input_quantization_relative_l2": 0.003095432549504096,
+      "total_error_vs_original_max_abs": 0.002580612533406315,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/scan/chunk/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.005755231439699589,
+      "relative_l2": 0.004944923268677147,
+      "max_tolerance_ratio": 0.32133316594051076,
+      "interface_rounding_max_abs": 0.0019306810146758613,
+      "residual_to_rounded_reference_max_abs": 0.005859375,
+      "input_quantization_max_abs": 0.0027108580219315295,
+      "input_quantization_relative_l2": 0.003518872624758972,
+      "total_error_vs_original_max_abs": 0.006495612468247473,
+      "decomposition_identity_residual": 6.776263578034403e-21
+    },
+    {
+      "label": "negative/repeat0/scan/chunk/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0044228219108463085,
+      "relative_l2": 0.004335033260489836,
+      "max_tolerance_ratio": 0.16519666282205214,
+      "interface_rounding_max_abs": 2.8764458814833915e-08,
+      "residual_to_rounded_reference_max_abs": 0.004422813653945923,
+      "input_quantization_max_abs": 0.0025807317380886624,
+      "input_quantization_relative_l2": 0.003095432549504096,
+      "total_error_vs_original_max_abs": 0.004332713280825018,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/triangular/recurrent/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0019306810146757503,
+      "relative_l2": 0.0016677763901656575,
+      "max_tolerance_ratio": 0.09770287079077127,
+      "interface_rounding_max_abs": 0.0019306810146757503,
+      "residual_to_rounded_reference_max_abs": 1.9073486328125e-06,
+      "input_quantization_max_abs": 0.0027108580219314393,
+      "input_quantization_relative_l2": 0.003518872624758971,
+      "total_error_vs_original_max_abs": 0.0035533666413997134,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/triangular/recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.8327373302605707e-07,
+      "relative_l2": 3.5634370698022985e-07,
+      "max_tolerance_ratio": 1.3413687928851517e-05,
+      "interface_rounding_max_abs": 2.876445859278931e-08,
+      "residual_to_rounded_reference_max_abs": 2.980232238769531e-07,
+      "input_quantization_max_abs": 0.0025807317380886624,
+      "input_quantization_relative_l2": 0.0030954325495040915,
+      "total_error_vs_original_max_abs": 0.0025806125334063845,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/triangular/chunk/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.005755231439699582,
+      "relative_l2": 0.0049449232686771556,
+      "max_tolerance_ratio": 0.32133316594051037,
+      "interface_rounding_max_abs": 0.0019306810146757503,
+      "residual_to_rounded_reference_max_abs": 0.005859375,
+      "input_quantization_max_abs": 0.0027108580219314393,
+      "input_quantization_relative_l2": 0.003518872624758971,
+      "total_error_vs_original_max_abs": 0.0064956124682474595,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/triangular/chunk/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.004422821910845753,
+      "relative_l2": 0.004335033260489838,
+      "max_tolerance_ratio": 0.16519666282205459,
+      "interface_rounding_max_abs": 2.876445859278931e-08,
+      "residual_to_rounded_reference_max_abs": 0.004422813653945923,
+      "input_quantization_max_abs": 0.0025807317380886624,
+      "input_quantization_relative_l2": 0.0030954325495040915,
+      "total_error_vs_original_max_abs": 0.00433271328082499,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/chunk-vs-recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.004422634840011597,
+      "relative_l2": 0.004335022824254468,
+      "max_tolerance_ratio": 0.1652007827113277,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.004422634840011597
+    },
+    {
+      "label": "negative/repeat0/scan/q",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.098131721963128e-06,
+      "relative_l2": 0.0052135959313221805,
+      "max_tolerance_ratio": 0.1600811994962221,
+      "interface_rounding_max_abs": 1.8310922251688977e-06,
+      "residual_to_rounded_reference_max_abs": 3.814697265625e-06,
+      "input_quantization_max_abs": 3.0762924578135774e-06,
+      "input_quantization_relative_l2": 0.0037619345366626095,
+      "total_error_vs_original_max_abs": 6.025086392603138e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/triangular/q",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.098131721963128e-06,
+      "relative_l2": 0.00521359593132219,
+      "max_tolerance_ratio": 0.16008119949622154,
+      "interface_rounding_max_abs": 1.8310922251687893e-06,
+      "residual_to_rounded_reference_max_abs": 3.814697265625e-06,
+      "input_quantization_max_abs": 3.0762924578136316e-06,
+      "input_quantization_relative_l2": 0.003761934536662635,
+      "total_error_vs_original_max_abs": 6.025086392602813e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/scan/k",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.7138780164287974e-05,
+      "relative_l2": 0.006110465855541149,
+      "max_tolerance_ratio": 0.5529955208887957,
+      "interface_rounding_max_abs": 7.152522753507001e-06,
+      "residual_to_rounded_reference_max_abs": 1.52587890625e-05,
+      "input_quantization_max_abs": 1.0042196463330016e-05,
+      "input_quantization_relative_l2": 0.003490768736852276,
+      "total_error_vs_original_max_abs": 2.0550817251092143e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/triangular/k",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.7138780164287432e-05,
+      "relative_l2": 0.006110465855541134,
+      "max_tolerance_ratio": 0.5529955208888319,
+      "interface_rounding_max_abs": 7.152522753507435e-06,
+      "residual_to_rounded_reference_max_abs": 1.52587890625e-05,
+      "input_quantization_max_abs": 1.0042196463330667e-05,
+      "input_quantization_relative_l2": 0.003490768736852273,
+      "total_error_vs_original_max_abs": 2.0550817251091275e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/scan/v",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.3268467080042269e-05,
+      "relative_l2": 0.0050903864395154715,
+      "max_tolerance_ratio": 0.19466416394673153,
+      "interface_rounding_max_abs": 3.0949025732395982e-06,
+      "residual_to_rounded_reference_max_abs": 1.52587890625e-05,
+      "input_quantization_max_abs": 4.611196149798295e-06,
+      "input_quantization_relative_l2": 0.0028514922248353727,
+      "total_error_vs_original_max_abs": 1.4760656797473994e-05,
+      "decomposition_identity_residual": 4.235164736271502e-22
+    },
+    {
+      "label": "negative/repeat0/triangular/v",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.3268467080041401e-05,
+      "relative_l2": 0.005090386439515451,
+      "max_tolerance_ratio": 0.19466416394674022,
+      "interface_rounding_max_abs": 3.0949025732393814e-06,
+      "residual_to_rounded_reference_max_abs": 1.52587890625e-05,
+      "input_quantization_max_abs": 4.611196149799162e-06,
+      "input_quantization_relative_l2": 0.0028514922248353966,
+      "total_error_vs_original_max_abs": 1.4760656797473777e-05,
+      "decomposition_identity_residual": 4.235164736271502e-22
+    },
+    {
+      "label": "negative/repeat0/scan/log_alpha",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 3.15415905608081e-05,
+      "relative_l2": 0.000618142297645053,
+      "max_tolerance_ratio": 0.023343864221579254,
+      "interface_rounding_max_abs": 1.438452024160597e-09,
+      "residual_to_rounded_reference_max_abs": 3.1542032957077026e-05,
+      "input_quantization_max_abs": 2.630562857517532e-05,
+      "input_quantization_relative_l2": 0.000497784931960286,
+      "total_error_vs_original_max_abs": 4.868861114035866e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/triangular/log_alpha",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 3.154159056080463e-05,
+      "relative_l2": 0.0006181422976450125,
+      "max_tolerance_ratio": 0.023343864221575496,
+      "interface_rounding_max_abs": 1.438452024160597e-09,
+      "residual_to_rounded_reference_max_abs": 3.1542032957077026e-05,
+      "input_quantization_max_abs": 2.6305628575168383e-05,
+      "input_quantization_relative_l2": 0.0004977849319602143,
+      "total_error_vs_original_max_abs": 4.868861114035172e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/scan/beta",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 7.1543352830640006e-06,
+      "relative_l2": 0.0017213459004646143,
+      "max_tolerance_ratio": 0.07786968479911957,
+      "interface_rounding_max_abs": 1.904369778191195e-10,
+      "residual_to_rounded_reference_max_abs": 7.154420018196106e-06,
+      "input_quantization_max_abs": 1.046649829815078e-05,
+      "input_quantization_relative_l2": 0.0019452322233692802,
+      "total_error_vs_original_max_abs": 1.0713818986101895e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/triangular/beta",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 7.154335283063133e-06,
+      "relative_l2": 0.0017213459004645803,
+      "max_tolerance_ratio": 0.07786968479912053,
+      "interface_rounding_max_abs": 1.904369778191195e-10,
+      "residual_to_rounded_reference_max_abs": 7.154420018196106e-06,
+      "input_quantization_max_abs": 1.0466498298151213e-05,
+      "input_quantization_relative_l2": 0.0019452322233693392,
+      "total_error_vs_original_max_abs": 1.0713818986101461e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat0/scan/initial_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.602652711068038e-06,
+      "relative_l2": 0.007857744633704963,
+      "max_tolerance_ratio": 0.06631828107503843,
+      "interface_rounding_max_abs": 7.225896394907547e-12,
+      "residual_to_rounded_reference_max_abs": 1.6026533558033407e-06,
+      "input_quantization_max_abs": 9.219789464248288e-07,
+      "input_quantization_relative_l2": 0.004527068983129181,
+      "total_error_vs_original_max_abs": 1.6256008668146836e-06,
+      "decomposition_identity_residual": 2.117582368135751e-22
+    },
+    {
+      "label": "negative/repeat0/triangular/initial_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.6026527110680854e-06,
+      "relative_l2": 0.007857744633704948,
+      "max_tolerance_ratio": 0.06631828107504037,
+      "interface_rounding_max_abs": 7.225896367802492e-12,
+      "residual_to_rounded_reference_max_abs": 1.6026533558033407e-06,
+      "input_quantization_max_abs": 9.219789464248729e-07,
+      "input_quantization_relative_l2": 0.004527068983129161,
+      "total_error_vs_original_max_abs": 1.625600866814731e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/continuation/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "negative/repeat1/continuation/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "negative/repeat1/scan/recurrent/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0019306810146758613,
+      "relative_l2": 0.001667776390165657,
+      "max_tolerance_ratio": 0.09770287079077127,
+      "interface_rounding_max_abs": 0.0019306810146758613,
+      "residual_to_rounded_reference_max_abs": 1.9073486328125e-06,
+      "input_quantization_max_abs": 0.0027108580219315295,
+      "input_quantization_relative_l2": 0.003518872624758972,
+      "total_error_vs_original_max_abs": 0.0035533666413998244,
+      "decomposition_identity_residual": 3.3881317890172014e-21
+    },
+    {
+      "label": "negative/repeat1/scan/recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.8327373291503477e-07,
+      "relative_l2": 3.563437070212829e-07,
+      "max_tolerance_ratio": 1.3413687938134688e-05,
+      "interface_rounding_max_abs": 2.8764458814833915e-08,
+      "residual_to_rounded_reference_max_abs": 2.980232238769531e-07,
+      "input_quantization_max_abs": 0.0025807317380886624,
+      "input_quantization_relative_l2": 0.003095432549504096,
+      "total_error_vs_original_max_abs": 0.002580612533406315,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/scan/chunk/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.005755231439699589,
+      "relative_l2": 0.004944923268677147,
+      "max_tolerance_ratio": 0.32133316594051076,
+      "interface_rounding_max_abs": 0.0019306810146758613,
+      "residual_to_rounded_reference_max_abs": 0.005859375,
+      "input_quantization_max_abs": 0.0027108580219315295,
+      "input_quantization_relative_l2": 0.003518872624758972,
+      "total_error_vs_original_max_abs": 0.006495612468247473,
+      "decomposition_identity_residual": 6.776263578034403e-21
+    },
+    {
+      "label": "negative/repeat1/scan/chunk/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0044228219108463085,
+      "relative_l2": 0.004335033260489836,
+      "max_tolerance_ratio": 0.16519666282205214,
+      "interface_rounding_max_abs": 2.8764458814833915e-08,
+      "residual_to_rounded_reference_max_abs": 0.004422813653945923,
+      "input_quantization_max_abs": 0.0025807317380886624,
+      "input_quantization_relative_l2": 0.003095432549504096,
+      "total_error_vs_original_max_abs": 0.004332713280825018,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/triangular/recurrent/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0019306810146757503,
+      "relative_l2": 0.0016677763901656575,
+      "max_tolerance_ratio": 0.09770287079077127,
+      "interface_rounding_max_abs": 0.0019306810146757503,
+      "residual_to_rounded_reference_max_abs": 1.9073486328125e-06,
+      "input_quantization_max_abs": 0.0027108580219314393,
+      "input_quantization_relative_l2": 0.003518872624758971,
+      "total_error_vs_original_max_abs": 0.0035533666413997134,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/triangular/recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 2.8327373302605707e-07,
+      "relative_l2": 3.5634370698022985e-07,
+      "max_tolerance_ratio": 1.3413687928851517e-05,
+      "interface_rounding_max_abs": 2.876445859278931e-08,
+      "residual_to_rounded_reference_max_abs": 2.980232238769531e-07,
+      "input_quantization_max_abs": 0.0025807317380886624,
+      "input_quantization_relative_l2": 0.0030954325495040915,
+      "total_error_vs_original_max_abs": 0.0025806125334063845,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/triangular/chunk/output",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.005755231439699582,
+      "relative_l2": 0.0049449232686771556,
+      "max_tolerance_ratio": 0.32133316594051037,
+      "interface_rounding_max_abs": 0.0019306810146757503,
+      "residual_to_rounded_reference_max_abs": 0.005859375,
+      "input_quantization_max_abs": 0.0027108580219314393,
+      "input_quantization_relative_l2": 0.003518872624758971,
+      "total_error_vs_original_max_abs": 0.0064956124682474595,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/triangular/chunk/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.004422821910845753,
+      "relative_l2": 0.004335033260489838,
+      "max_tolerance_ratio": 0.16519666282205459,
+      "interface_rounding_max_abs": 2.876445859278931e-08,
+      "residual_to_rounded_reference_max_abs": 0.004422813653945923,
+      "input_quantization_max_abs": 0.0025807317380886624,
+      "input_quantization_relative_l2": 0.0030954325495040915,
+      "total_error_vs_original_max_abs": 0.00433271328082499,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/chunk-vs-recurrent/state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.004422634840011597,
+      "relative_l2": 0.004335022824254468,
+      "max_tolerance_ratio": 0.1652007827113277,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.004422634840011597
+    },
+    {
+      "label": "negative/repeat1/scan/q",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.098131721963128e-06,
+      "relative_l2": 0.0052135959313221805,
+      "max_tolerance_ratio": 0.1600811994962221,
+      "interface_rounding_max_abs": 1.8310922251688977e-06,
+      "residual_to_rounded_reference_max_abs": 3.814697265625e-06,
+      "input_quantization_max_abs": 3.0762924578135774e-06,
+      "input_quantization_relative_l2": 0.0037619345366626095,
+      "total_error_vs_original_max_abs": 6.025086392603138e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/triangular/q",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 5.098131721963128e-06,
+      "relative_l2": 0.00521359593132219,
+      "max_tolerance_ratio": 0.16008119949622154,
+      "interface_rounding_max_abs": 1.8310922251687893e-06,
+      "residual_to_rounded_reference_max_abs": 3.814697265625e-06,
+      "input_quantization_max_abs": 3.0762924578136316e-06,
+      "input_quantization_relative_l2": 0.003761934536662635,
+      "total_error_vs_original_max_abs": 6.025086392602813e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/scan/k",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.7138780164287974e-05,
+      "relative_l2": 0.006110465855541149,
+      "max_tolerance_ratio": 0.5529955208887957,
+      "interface_rounding_max_abs": 7.152522753507001e-06,
+      "residual_to_rounded_reference_max_abs": 1.52587890625e-05,
+      "input_quantization_max_abs": 1.0042196463330016e-05,
+      "input_quantization_relative_l2": 0.003490768736852276,
+      "total_error_vs_original_max_abs": 2.0550817251092143e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/triangular/k",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.7138780164287432e-05,
+      "relative_l2": 0.006110465855541134,
+      "max_tolerance_ratio": 0.5529955208888319,
+      "interface_rounding_max_abs": 7.152522753507435e-06,
+      "residual_to_rounded_reference_max_abs": 1.52587890625e-05,
+      "input_quantization_max_abs": 1.0042196463330667e-05,
+      "input_quantization_relative_l2": 0.003490768736852273,
+      "total_error_vs_original_max_abs": 2.0550817251091275e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/scan/v",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.3268467080042269e-05,
+      "relative_l2": 0.0050903864395154715,
+      "max_tolerance_ratio": 0.19466416394673153,
+      "interface_rounding_max_abs": 3.0949025732395982e-06,
+      "residual_to_rounded_reference_max_abs": 1.52587890625e-05,
+      "input_quantization_max_abs": 4.611196149798295e-06,
+      "input_quantization_relative_l2": 0.0028514922248353727,
+      "total_error_vs_original_max_abs": 1.4760656797473994e-05,
+      "decomposition_identity_residual": 4.235164736271502e-22
+    },
+    {
+      "label": "negative/repeat1/triangular/v",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.3268467080041401e-05,
+      "relative_l2": 0.005090386439515451,
+      "max_tolerance_ratio": 0.19466416394674022,
+      "interface_rounding_max_abs": 3.0949025732393814e-06,
+      "residual_to_rounded_reference_max_abs": 1.52587890625e-05,
+      "input_quantization_max_abs": 4.611196149799162e-06,
+      "input_quantization_relative_l2": 0.0028514922248353966,
+      "total_error_vs_original_max_abs": 1.4760656797473777e-05,
+      "decomposition_identity_residual": 4.235164736271502e-22
+    },
+    {
+      "label": "negative/repeat1/scan/log_alpha",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 3.15415905608081e-05,
+      "relative_l2": 0.000618142297645053,
+      "max_tolerance_ratio": 0.023343864221579254,
+      "interface_rounding_max_abs": 1.438452024160597e-09,
+      "residual_to_rounded_reference_max_abs": 3.1542032957077026e-05,
+      "input_quantization_max_abs": 2.630562857517532e-05,
+      "input_quantization_relative_l2": 0.000497784931960286,
+      "total_error_vs_original_max_abs": 4.868861114035866e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/triangular/log_alpha",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 3.154159056080463e-05,
+      "relative_l2": 0.0006181422976450125,
+      "max_tolerance_ratio": 0.023343864221575496,
+      "interface_rounding_max_abs": 1.438452024160597e-09,
+      "residual_to_rounded_reference_max_abs": 3.1542032957077026e-05,
+      "input_quantization_max_abs": 2.6305628575168383e-05,
+      "input_quantization_relative_l2": 0.0004977849319602143,
+      "total_error_vs_original_max_abs": 4.868861114035172e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/scan/beta",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 7.1543352830640006e-06,
+      "relative_l2": 0.0017213459004646143,
+      "max_tolerance_ratio": 0.07786968479911957,
+      "interface_rounding_max_abs": 1.904369778191195e-10,
+      "residual_to_rounded_reference_max_abs": 7.154420018196106e-06,
+      "input_quantization_max_abs": 1.046649829815078e-05,
+      "input_quantization_relative_l2": 0.0019452322233692802,
+      "total_error_vs_original_max_abs": 1.0713818986101895e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/triangular/beta",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 7.154335283063133e-06,
+      "relative_l2": 0.0017213459004645803,
+      "max_tolerance_ratio": 0.07786968479912053,
+      "interface_rounding_max_abs": 1.904369778191195e-10,
+      "residual_to_rounded_reference_max_abs": 7.154420018196106e-06,
+      "input_quantization_max_abs": 1.0466498298151213e-05,
+      "input_quantization_relative_l2": 0.0019452322233693392,
+      "total_error_vs_original_max_abs": 1.0713818986101461e-05,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/scan/initial_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.602652711068038e-06,
+      "relative_l2": 0.007857744633704963,
+      "max_tolerance_ratio": 0.06631828107503843,
+      "interface_rounding_max_abs": 7.225896394907547e-12,
+      "residual_to_rounded_reference_max_abs": 1.6026533558033407e-06,
+      "input_quantization_max_abs": 9.219789464248288e-07,
+      "input_quantization_relative_l2": 0.004527068983129181,
+      "total_error_vs_original_max_abs": 1.6256008668146836e-06,
+      "decomposition_identity_residual": 2.117582368135751e-22
+    },
+    {
+      "label": "negative/repeat1/triangular/initial_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 1.6026527110680854e-06,
+      "relative_l2": 0.007857744633704948,
+      "max_tolerance_ratio": 0.06631828107504037,
+      "interface_rounding_max_abs": 7.225896367802492e-12,
+      "residual_to_rounded_reference_max_abs": 1.6026533558033407e-06,
+      "input_quantization_max_abs": 9.219789464248729e-07,
+      "input_quantization_relative_l2": 0.004527068983129161,
+      "total_error_vs_original_max_abs": 1.625600866814731e-06,
+      "decomposition_identity_residual": 0.0
+    },
+    {
+      "label": "negative/repeat1/repeat/q",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "negative/repeat1/repeat/k",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "negative/repeat1/repeat/v",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "negative/repeat1/repeat/log_alpha",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "negative/repeat1/repeat/beta",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    },
+    {
+      "label": "negative/repeat1/repeat/initial_state",
+      "pass_": true,
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_tolerance_ratio": 0.0,
+      "interface_rounding_max_abs": 0.0,
+      "residual_to_rounded_reference_max_abs": 0.0
+    }
+  ],
+  "oracle_checks": [
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "output",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "q",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "k",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "v",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "log_alpha",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "beta",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "initial_state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "output",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "q",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "k",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "v",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "log_alpha",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "beta",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "initial_state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "output",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "q",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "k",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "v",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "log_alpha",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "beta",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "initial_state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "output",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "q",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "k",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "v",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "log_alpha",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "beta",
+      "max_abs": 0.0
+    },
+    {
+      "case": "unit",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "initial_state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "output",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "q",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "k",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "v",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "log_alpha",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "beta",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "scan",
+      "tensor": "initial_state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "output",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "q",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "k",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "v",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "log_alpha",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "beta",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "original",
+      "oracle": "triangular",
+      "tensor": "initial_state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "output",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "q",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "k",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "v",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "log_alpha",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "beta",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "scan",
+      "tensor": "initial_state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "output",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "state",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "q",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "k",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "v",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "log_alpha",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "beta",
+      "max_abs": 0.0
+    },
+    {
+      "case": "negative",
+      "prefix": "quantized",
+      "oracle": "triangular",
+      "tensor": "initial_state",
+      "max_abs": 0.0
+    }
+  ],
+  "norms": [
+    {
+      "case": "unit",
+      "repeat": 0,
+      "tensor": "q",
+      "dtype": "torch.bfloat16",
+      "norm": 0.00237692567784407
+    },
+    {
+      "case": "unit",
+      "repeat": 0,
+      "tensor": "k",
+      "dtype": "torch.bfloat16",
+      "norm": 0.004414568847082916
+    },
+    {
+      "case": "unit",
+      "repeat": 0,
+      "tensor": "v",
+      "dtype": "torch.bfloat16",
+      "norm": 0.002974600341154307
+    },
+    {
+      "case": "unit",
+      "repeat": 0,
+      "tensor": "log_alpha",
+      "dtype": "torch.float32",
+      "norm": 0.03839290943764045
+    },
+    {
+      "case": "unit",
+      "repeat": 0,
+      "tensor": "beta",
+      "dtype": "torch.float32",
+      "norm": 0.0052434202788525135
+    },
+    {
+      "case": "unit",
+      "repeat": 0,
+      "tensor": "initial_state",
+      "dtype": "torch.float32",
+      "norm": 0.0012244046894925307
+    },
+    {
+      "case": "unit",
+      "repeat": 1,
+      "tensor": "q",
+      "dtype": "torch.bfloat16",
+      "norm": 0.00237692567784407
+    },
+    {
+      "case": "unit",
+      "repeat": 1,
+      "tensor": "k",
+      "dtype": "torch.bfloat16",
+      "norm": 0.004414568847082916
+    },
+    {
+      "case": "unit",
+      "repeat": 1,
+      "tensor": "v",
+      "dtype": "torch.bfloat16",
+      "norm": 0.002974600341154307
+    },
+    {
+      "case": "unit",
+      "repeat": 1,
+      "tensor": "log_alpha",
+      "dtype": "torch.float32",
+      "norm": 0.03839290943764045
+    },
+    {
+      "case": "unit",
+      "repeat": 1,
+      "tensor": "beta",
+      "dtype": "torch.float32",
+      "norm": 0.0052434202788525135
+    },
+    {
+      "case": "unit",
+      "repeat": 1,
+      "tensor": "initial_state",
+      "dtype": "torch.float32",
+      "norm": 0.0012244046894925307
+    },
+    {
+      "case": "negative",
+      "repeat": 0,
+      "tensor": "q",
+      "dtype": "torch.bfloat16",
+      "norm": 0.010101572518242022
+    },
+    {
+      "case": "negative",
+      "repeat": 0,
+      "tensor": "k",
+      "dtype": "torch.bfloat16",
+      "norm": 0.02901950722937837
+    },
+    {
+      "case": "negative",
+      "repeat": 0,
+      "tensor": "v",
+      "dtype": "torch.bfloat16",
+      "norm": 0.01358902086786509
+    },
+    {
+      "case": "negative",
+      "repeat": 0,
+      "tensor": "log_alpha",
+      "dtype": "torch.float32",
+      "norm": 0.1657074492184238
+    },
+    {
+      "case": "negative",
+      "repeat": 0,
+      "tensor": "beta",
+      "dtype": "torch.float32",
+      "norm": 0.013154806826744669
+    },
+    {
+      "case": "negative",
+      "repeat": 0,
+      "tensor": "initial_state",
+      "dtype": "torch.float32",
+      "norm": 0.00243014888277248
+    },
+    {
+      "case": "negative",
+      "repeat": 1,
+      "tensor": "q",
+      "dtype": "torch.bfloat16",
+      "norm": 0.010101572518242022
+    },
+    {
+      "case": "negative",
+      "repeat": 1,
+      "tensor": "k",
+      "dtype": "torch.bfloat16",
+      "norm": 0.02901950722937837
+    },
+    {
+      "case": "negative",
+      "repeat": 1,
+      "tensor": "v",
+      "dtype": "torch.bfloat16",
+      "norm": 0.01358902086786509
+    },
+    {
+      "case": "negative",
+      "repeat": 1,
+      "tensor": "log_alpha",
+      "dtype": "torch.float32",
+      "norm": 0.1657074492184238
+    },
+    {
+      "case": "negative",
+      "repeat": 1,
+      "tensor": "beta",
+      "dtype": "torch.float32",
+      "norm": 0.013154806826744669
+    },
+    {
+      "case": "negative",
+      "repeat": 1,
+      "tensor": "initial_state",
+      "dtype": "torch.float32",
+      "norm": 0.00243014888277248
+    }
+  ],
+  "repeatability": [
+    {
+      "case": "unit",
+      "bitwise_equal": true
+    },
+    {
+      "case": "negative",
+      "bitwise_equal": true
+    }
+  ],
+  "whole_elapsed_s": 118.13594863100002,
+  "outer_wall_s": 118.2761385419999,
+  "work_done_s": 114.62778902700006,
+  "owned_cleanup_done_s": 118.10856615800003,
+  "peak_additional_allocated_bytes": 268652544,
+  "peak_reserved_bytes": 270532608,
+  "minimum_observed_cuda_free_bytes": 5020581888,
+  "native_intake": {
+    "cuda_build": "13.0",
+    "execution_scope": "GPU",
+    "monotonic_ns": 1746447625179,
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "native": {
+      "driver": {
+        "free_bytes": 5318377472,
+        "memory_status": 0,
+        "path": "/usr/lib/wsl/drivers/nvam.inf_amd64_86020dbcbcfc8efd/libcuda.so.1.1",
+        "total_bytes": 6438780928,
+        "version_api_integer": 13010,
+        "version_status": 0
+      },
+      "runtime": {
+        "free_bytes": 5318377472,
+        "memory_status": 0,
+        "path": "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/nvidia/cu13/lib/libcudart.so.13",
+        "total_bytes": 6438780928,
+        "version_api_integer": 13000,
+        "version_status": 0
+      }
+    },
+    "pid": 37371,
+    "sm": [
+      8,
+      9
+    ],
+    "source": "worker",
+    "stage": "intake",
+    "torch": "2.13.0+cu130",
+    "uuid": "462b4d1e-8acd-8721-7759-470ae5e4bc33"
+  },
+  "native_final": {
+    "execution_scope": "GPU",
+    "monotonic_ns": 1851678629274,
+    "pid": 37371,
+    "queries": {
+      "driver": {
+        "free_bytes": 5020581888,
+        "memory_status": 0,
+        "path": "/usr/lib/wsl/drivers/nvam.inf_amd64_86020dbcbcfc8efd/libcuda.so.1.1",
+        "total_bytes": 6438780928,
+        "version_api_integer": 13010,
+        "version_status": 0
+      },
+      "runtime": {
+        "free_bytes": 5020581888,
+        "memory_status": 0,
+        "path": "/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/nvidia/cu13/lib/libcudart.so.13",
+        "total_bytes": 6438780928,
+        "version_api_integer": 13000,
+        "version_status": 0
+      }
+    },
+    "source": "worker",
+    "stage": "native_final"
+  },
+  "final_allocator": {
+    "allocated": 124928,
+    "baseline": 0,
+    "execution_scope": "GPU",
+    "monotonic_ns": 1851686113297,
+    "peak_allocated": 268652544,
+    "peak_reserved": 270532608,
+    "pid": 37371,
+    "reserved": 270532608,
+    "source": "worker",
+    "stage": "allocator_bytes",
+    "where": "final_observation"
+  },
+  "timings": [
+    {
+      "case": "unit",
+      "operation": "recurrent_forward",
+      "samples": [
+        {
+          "gpu_ms": 1.9579520225524902,
+          "wall_s": 0.00209421099998508
+        },
+        {
+          "gpu_ms": 2.1786880493164062,
+          "wall_s": 0.002336390999971627
+        },
+        {
+          "gpu_ms": 1.899392008781433,
+          "wall_s": 0.0019975410000370175
+        },
+        {
+          "gpu_ms": 1.4200639724731445,
+          "wall_s": 0.001500535000104719
+        },
+        {
+          "gpu_ms": 1.3188159465789795,
+          "wall_s": 0.0016502809999110468
+        }
+      ],
+      "median_gpu_ms": 1.899392008781433,
+      "min_gpu_ms": 1.3188159465789795,
+      "max_gpu_ms": 2.1786880493164062,
+      "median_wall_ms": 1.9975410000370175
+    },
+    {
+      "case": "unit",
+      "operation": "chunk_forward",
+      "samples": [
+        {
+          "gpu_ms": 2.77238392829895,
+          "wall_s": 0.0028595320000022184
+        },
+        {
+          "gpu_ms": 3.415839910507202,
+          "wall_s": 0.0035130560002016864
+        },
+        {
+          "gpu_ms": 2.955199956893921,
+          "wall_s": 0.003041627999891716
+        },
+        {
+          "gpu_ms": 2.964576005935669,
+          "wall_s": 0.0030520580000938935
+        },
+        {
+          "gpu_ms": 2.970207929611206,
+          "wall_s": 0.003058173999988867
+        }
+      ],
+      "median_gpu_ms": 2.964576005935669,
+      "min_gpu_ms": 2.77238392829895,
+      "max_gpu_ms": 3.415839910507202,
+      "median_wall_ms": 3.0520580000938935
+    },
+    {
+      "case": "unit",
+      "operation": "chunk_backward",
+      "samples": [
+        {
+          "gpu_ms": 3.8359038829803467,
+          "wall_s": 0.003957751999905668
+        },
+        {
+          "gpu_ms": 6.455296039581299,
+          "wall_s": 0.006596923999950377
+        },
+        {
+          "gpu_ms": 3.799936056137085,
+          "wall_s": 0.0039432439998563495
+        },
+        {
+          "gpu_ms": 4.616191864013672,
+          "wall_s": 0.00478265099991404
+        },
+        {
+          "gpu_ms": 5.430272102355957,
+          "wall_s": 0.005570115000182341
+        }
+      ],
+      "median_gpu_ms": 4.616191864013672,
+      "min_gpu_ms": 3.799936056137085,
+      "max_gpu_ms": 6.455296039581299,
+      "median_wall_ms": 4.78265099991404
+    },
+    {
+      "case": "negative",
+      "operation": "recurrent_forward",
+      "samples": [
+        {
+          "gpu_ms": 1.8189120292663574,
+          "wall_s": 0.001947826000105124
+        },
+        {
+          "gpu_ms": 1.2996159791946411,
+          "wall_s": 0.0014013770000929071
+        },
+        {
+          "gpu_ms": 2.2565760612487793,
+          "wall_s": 0.002365277000080823
+        },
+        {
+          "gpu_ms": 1.9181760549545288,
+          "wall_s": 0.0020587330000125803
+        },
+        {
+          "gpu_ms": 1.681920051574707,
+          "wall_s": 0.0018948760000512266
+        }
+      ],
+      "median_gpu_ms": 1.8189120292663574,
+      "min_gpu_ms": 1.2996159791946411,
+      "max_gpu_ms": 2.2565760612487793,
+      "median_wall_ms": 1.947826000105124
+    },
+    {
+      "case": "negative",
+      "operation": "chunk_forward",
+      "samples": [
+        {
+          "gpu_ms": 2.3846399784088135,
+          "wall_s": 0.0024604220000128407
+        },
+        {
+          "gpu_ms": 2.889280080795288,
+          "wall_s": 0.0030065120001836476
+        },
+        {
+          "gpu_ms": 2.308095932006836,
+          "wall_s": 0.0023661180000544846
+        },
+        {
+          "gpu_ms": 4.532639980316162,
+          "wall_s": 0.004632235000144647
+        },
+        {
+          "gpu_ms": 3.953984022140503,
+          "wall_s": 0.004091066000000865
+        }
+      ],
+      "median_gpu_ms": 2.889280080795288,
+      "min_gpu_ms": 2.308095932006836,
+      "max_gpu_ms": 4.532639980316162,
+      "median_wall_ms": 3.0065120001836476
+    },
+    {
+      "case": "negative",
+      "operation": "chunk_backward",
+      "samples": [
+        {
+          "gpu_ms": 4.15231990814209,
+          "wall_s": 0.004324611000129153
+        },
+        {
+          "gpu_ms": 5.082111835479736,
+          "wall_s": 0.005293498999890289
+        },
+        {
+          "gpu_ms": 3.9966719150543213,
+          "wall_s": 0.0041280660000211356
+        },
+        {
+          "gpu_ms": 7.083903789520264,
+          "wall_s": 0.0071978280000166706
+        },
+        {
+          "gpu_ms": 6.995967864990234,
+          "wall_s": 0.007282484999905137
+        }
+      ],
+      "median_gpu_ms": 5.082111835479736,
+      "min_gpu_ms": 3.9966719150543213,
+      "max_gpu_ms": 7.083903789520264,
+      "median_wall_ms": 5.293498999890289
+    }
+  ],
+  "compiler_calls": [
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "1d5056a6c6aa37de954d26585affa1eda5494fbdbee8e4cbdce5adfa27899239",
+      "execution_scope": "GPU",
+      "hash": "fdba7d34ae9cd1d52dff8f9a5f33274d794a1c5d5de02c9ac1d3271a8df4685b",
+      "kernel": "fused_recurrent_gated_delta_rule_fwd_kernel",
+      "monotonic_ns": 1758895227660,
+      "pid": 37371,
+      "seconds": 1.7069608199999493,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "EXACT_INHERITED_HIT",
+      "cubin_sha256": "3631c96744487cb41855deeae855554a2df02304146f770e151c7ff9cac2db32",
+      "execution_scope": "GPU",
+      "hash": "74a6ed98e210f9d1a4102130a349a00f54c41d5149ea662b2d6dd04ac3708d46",
+      "kernel": "chunk_local_cumsum_scalar_kernel",
+      "monotonic_ns": 1759211452609,
+      "pid": 37371,
+      "seconds": 0.004621324000027016,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "a6ac34054c07b8beacb4d27d61d525efab51f424d679222cbdcfed924264ebe3",
+      "execution_scope": "GPU",
+      "hash": "8a2d1812d32f29c766bb72a62c1bb5685045743d96f7df27836ac92cbee5d2ff",
+      "kernel": "chunk_gated_delta_rule_fwd_kkt_solve_kernel",
+      "monotonic_ns": 1761324967803,
+      "pid": 37371,
+      "seconds": 2.060295277000023,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "0e1dd30fbc81a9d060eb163d1275c480ba9002195f8bed6ae171641900750128",
+      "execution_scope": "GPU",
+      "hash": "63361f1a166846f551f747d2ee4c3ee8f4bb0c767289d99c818f8432ebe4f2d2",
+      "kernel": "chunk_gated_delta_rule_fwd_kkt_solve_kernel",
+      "monotonic_ns": 1763380671802,
+      "pid": 37371,
+      "seconds": 1.7457850710000002,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "d49766d0d76b22c8052f02894036471ea29e494840dd49bcf7833da82d4ae667",
+      "execution_scope": "GPU",
+      "hash": "ca8cba90e3acfa2c662ff42268c8639d2032223a03c897cb1faae8f6521c0722",
+      "kernel": "chunk_gated_delta_rule_fwd_kkt_solve_kernel",
+      "monotonic_ns": 1765093355442,
+      "pid": 37371,
+      "seconds": 1.5988379890000033,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "5e8b2e1a633c7a633af77fef97320eab619dc8d825cb68435cbb275312e6017b",
+      "execution_scope": "GPU",
+      "hash": "0b31a2d96ca2a8919efd04eae9c75b4a603049291a6e86403d54f83f576f95f9",
+      "kernel": "chunk_gated_delta_rule_fwd_kkt_solve_kernel",
+      "monotonic_ns": 1767114782368,
+      "pid": 37371,
+      "seconds": 1.9085689189998902,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "a5b756f44a3580126bc2a74ecbaeb0a8b30867d4812b2c59dc80e445d37a58d7",
+      "execution_scope": "GPU",
+      "hash": "e7aee57239c8125b1bfab182c99357a63ab0bfc6eb457c0cefada9bb7016f416",
+      "kernel": "chunk_gated_delta_rule_fwd_kkt_solve_kernel",
+      "monotonic_ns": 1769172914674,
+      "pid": 37371,
+      "seconds": 1.93256777900001,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "e970d6af081b032d9127de8404ca333f46a270d2372af36587e264ac46f59459",
+      "execution_scope": "GPU",
+      "hash": "edcb1e33eb1339f0dbaff8c298f677d8dc27d05d3400b013584ce2c9e454e71b",
+      "kernel": "chunk_gated_delta_rule_fwd_kkt_solve_kernel",
+      "monotonic_ns": 1771159943331,
+      "pid": 37371,
+      "seconds": 1.8106851380000535,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "75877c1de1dfd6c4884f9f5e3f348bbf31bee8756999580e855b13decf8b5a7f",
+      "execution_scope": "GPU",
+      "hash": "9acd41a7648ec95bfc7572d6ee760d6cc21e7a4b143763c1a9d01dea0b07f827",
+      "kernel": "recompute_w_u_fwd_kernel",
+      "monotonic_ns": 1772533209156,
+      "pid": 37371,
+      "seconds": 1.094262494999839,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "75877c1de1dfd6c4884f9f5e3f348bbf31bee8756999580e855b13decf8b5a7f",
+      "execution_scope": "GPU",
+      "hash": "fac177f4a403a6ae59a9cca25ee7796e9753828aeaf769e3d958f9204342a323",
+      "kernel": "recompute_w_u_fwd_kernel",
+      "monotonic_ns": 1773576935206,
+      "pid": 37371,
+      "seconds": 0.9285552169999391,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "75877c1de1dfd6c4884f9f5e3f348bbf31bee8756999580e855b13decf8b5a7f",
+      "execution_scope": "GPU",
+      "hash": "6fa653174e8e499af5647ba7f6819683c768ed1f6adc08b6a17f19e90522af06",
+      "kernel": "recompute_w_u_fwd_kernel",
+      "monotonic_ns": 1774491656971,
+      "pid": 37371,
+      "seconds": 0.8008484370000133,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "097ce6c198e71f3113b5c7f7f3c569237210c72fe4ec096657abee62c86a77e1",
+      "execution_scope": "GPU",
+      "hash": "e404c6ffe321f17e51cb929a044a08758c54b3e89adb73d8bbf7fceeb084fe40",
+      "kernel": "recompute_w_u_fwd_kernel",
+      "monotonic_ns": 1775523501994,
+      "pid": 37371,
+      "seconds": 0.9191725650000535,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "097ce6c198e71f3113b5c7f7f3c569237210c72fe4ec096657abee62c86a77e1",
+      "execution_scope": "GPU",
+      "hash": "859e7268048267b21f95b68c905d6e59562750ed4855078f043adb8c03e0b604",
+      "kernel": "recompute_w_u_fwd_kernel",
+      "monotonic_ns": 1776494057589,
+      "pid": 37371,
+      "seconds": 0.8560112150000805,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "097ce6c198e71f3113b5c7f7f3c569237210c72fe4ec096657abee62c86a77e1",
+      "execution_scope": "GPU",
+      "hash": "92bc295b4a329f86781018edbfa72ce737a71fe5904b3ff93f9edc9eba51320c",
+      "kernel": "recompute_w_u_fwd_kernel",
+      "monotonic_ns": 1777405476783,
+      "pid": 37371,
+      "seconds": 0.794808066999849,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "0f9eb4065f7d666c04c1cf1468b5e5b6219ccf1513875a5a7199890394ba5e53",
+      "execution_scope": "GPU",
+      "hash": "36b7cbc67cbbdaf95782f593d1227926c60074cb5fcbf4c25132dd09b1dbdaed",
+      "kernel": "recompute_w_u_fwd_kernel",
+      "monotonic_ns": 1778258931304,
+      "pid": 37371,
+      "seconds": 0.7376909450001676,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "0f9eb4065f7d666c04c1cf1468b5e5b6219ccf1513875a5a7199890394ba5e53",
+      "execution_scope": "GPU",
+      "hash": "897f1bedb56bba837709a6f7c69333a0de28899ed5d18e2cd9445df1d3d432c2",
+      "kernel": "recompute_w_u_fwd_kernel",
+      "monotonic_ns": 1779018589282,
+      "pid": 37371,
+      "seconds": 0.6416384100000414,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "0f9eb4065f7d666c04c1cf1468b5e5b6219ccf1513875a5a7199890394ba5e53",
+      "execution_scope": "GPU",
+      "hash": "640f00d6b534873e411d50011da1edecb23d406950959d68e00ce8a2602f6dfc",
+      "kernel": "recompute_w_u_fwd_kernel",
+      "monotonic_ns": 1779735537104,
+      "pid": 37371,
+      "seconds": 0.6092886999999791,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "b36ae8c8dc49faae47a05f7d125d6523f5a753ae870cda1ddebe8e8e17422c95",
+      "execution_scope": "GPU",
+      "hash": "e71470f4fa0227267701f85bfd497f805cef8b4bfea7efd61a97d09f1cae294c",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1780785068573,
+      "pid": 37371,
+      "seconds": 0.9063247210001464,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "48e71028a6d3c760f6070447aee5cd52db37ae6a689942333bc59bb91bf07e56",
+      "execution_scope": "GPU",
+      "hash": "ca77ee591b932746d555bc590ecb1854e185dbbf9b3f2b9a0659ff637ad5ced0",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1782460262209,
+      "pid": 37371,
+      "seconds": 1.565152671000078,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "253a1eccfd3a24418f1e18d3df89a5f1e6b7c6327e3b4962f75508cc191948d5",
+      "execution_scope": "GPU",
+      "hash": "4be6fbd7601fcb58b69a4a4b48c7ca2147f6ddd7c5ed035f63476229b30b1451",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1783459282255,
+      "pid": 37371,
+      "seconds": 0.8821325180001622,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "25fc40023e89395770881b4d46e147fbd55aae953773bfa8b5d9b2ba49a672b7",
+      "execution_scope": "GPU",
+      "hash": "62cf47fa0014275d58c6e1478ab6e4cf122788761b3744d029b350a1ddd0e647",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1784822429410,
+      "pid": 37371,
+      "seconds": 1.2496219950000977,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "e1e008d87a0150f81337f20b04acb1b7c5031313817956b2c6da9b160ebdd932",
+      "execution_scope": "GPU",
+      "hash": "4b39ca9b574897d97a785ab3730ff15809fbb66b8f514cd93cdd82226a9c4cc3",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1785629634596,
+      "pid": 37371,
+      "seconds": 0.7014703620000091,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "bdaaf0c121300f52cd6c66da74d7cd4d43b16fa803c64975af8a92f3e7b23bcd",
+      "execution_scope": "GPU",
+      "hash": "380d171811c1d6b16992eb193f3a6b591c22cf80b0d87f981d30eb01fce27fab",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1786753775249,
+      "pid": 37371,
+      "seconds": 1.0106165309998687,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "c4fd8378ca3e866340c401743a10f8e54bc004380a1d4949c217a58570b84db5",
+      "execution_scope": "GPU",
+      "hash": "905993baa3d5dad9dc6f73d4032c2ad2d128c70d82a5d8d1640dd887a9f9123c",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1787582523005,
+      "pid": 37371,
+      "seconds": 0.7150657429999683,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "a4558872ffa8b9cef86118e6f608d163a8fae904401200e0286893fffcab63c6",
+      "execution_scope": "GPU",
+      "hash": "8a9e8b28ce8b48b70e9e51f1f8475161d84141ccaa12819bf2048ab63bdbb86e",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1788651424396,
+      "pid": 37371,
+      "seconds": 0.9538446320000276,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "219385d5b68b62573036888e53dc5a861c76aeb2db350bf7bb42926a08d5157d",
+      "execution_scope": "GPU",
+      "hash": "032f4f49ffb08eea6bdb215c371e01255b430a678220267bd482d6f9fa1a50b5",
+      "kernel": "chunk_fwd_kernel_o",
+      "monotonic_ns": 1789635229351,
+      "pid": 37371,
+      "seconds": 0.8596461579998049,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "51dfaf891f073f6e074638807317a4b75a2ce56282f38735c241d1747a12f25e",
+      "execution_scope": "GPU",
+      "hash": "2e140b9b3b34832492d3b37df74bf6815019b59e0573252c6b39b5fe39fe3def",
+      "kernel": "chunk_fwd_kernel_o",
+      "monotonic_ns": 1790446180045,
+      "pid": 37371,
+      "seconds": 0.6950691370000186,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "10b0edd710d3fb63abeace55c8e71e62d4d97ac593109aea8a3fe2d83240915a",
+      "execution_scope": "GPU",
+      "hash": "fb643ab3bdf0a6eb9e44e88438a561b1081778bd298553cdcd9dea0bcefcdb84",
+      "kernel": "chunk_fwd_kernel_o",
+      "monotonic_ns": 1791324536966,
+      "pid": 37371,
+      "seconds": 0.761999668000044,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "bf1a333729be22f8bec248e1758044dfc1ac4f8796f8456859661e02210679fa",
+      "execution_scope": "GPU",
+      "hash": "6cf68d3975ae42ca02fede50a184633c4db8a70bb18a351359d0541c3b11fed3",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1792596719135,
+      "pid": 37371,
+      "seconds": 0.8232607150000604,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "f38d711dd5e7f84c07171376cfc976a3096a4751b5e337335d039a98605a7601",
+      "execution_scope": "GPU",
+      "hash": "bb84d518a880726dca53529a45937118bfc767f094f08392b08373d74e452cd8",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1793726352479,
+      "pid": 37371,
+      "seconds": 1.0202960760000224,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "24d19db0bbff1ce858c63036b0b15a560e7fc8fff3f56b2164ed528b351158f4",
+      "execution_scope": "GPU",
+      "hash": "d837246b09dad6a2f304d00c7b674653006b6a99f6395bfe15d16868e878ca2f",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1794514474883,
+      "pid": 37371,
+      "seconds": 0.6712217409999539,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "62a407e10a8ba15d8a1bfdec071c1771c0c41c467da201ff5422ba9a5c298689",
+      "execution_scope": "GPU",
+      "hash": "3ec8c9d0f03a26d6536f414d0b8ecf5e9057f5852155c11263880bb174b2dcfb",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1795734977723,
+      "pid": 37371,
+      "seconds": 1.1058392049999384,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "b9cbc454a20cb75eed0f99c37d546eb7418c2cc40180395a3c27e2ada788c53c",
+      "execution_scope": "GPU",
+      "hash": "5948db31deed41ecc33e0f28b0eac9bf29ab2674b9e4601fa352dd175cd72c37",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1796459590951,
+      "pid": 37371,
+      "seconds": 0.6097959960000026,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "f8f680d09bd7c6fbdb663e96466d58c5ae6ac69534c24fedf97b2c6caf0fde3b",
+      "execution_scope": "GPU",
+      "hash": "a89b97d9523ea161297a907aa290e6fcf72a69d5b1971e62dedf84103a2a62c7",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1797271330357,
+      "pid": 37371,
+      "seconds": 0.6987585280000985,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "bc19bb07f9ac0add98fc8ddd896dab5fb5a12a84f0cc97862d462889da0ac4d2",
+      "execution_scope": "GPU",
+      "hash": "330f606d45d78858118d1e056d41f794550c906ed72d87576cdc6363c2b104e6",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1797975903703,
+      "pid": 37371,
+      "seconds": 0.5906655440001032,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "801a770c64292e8dc137aec1b48b177a52490521d9a47cc26ce87a81bcd961ed",
+      "execution_scope": "GPU",
+      "hash": "29a9686eab8929f8f8ad871953fa638ef5c9e4bf9cd6530a1f5bad58c965aea2",
+      "kernel": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "monotonic_ns": 1798695972026,
+      "pid": 37371,
+      "seconds": 0.6056606549998378,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "db8f9dd792a773d464e4c00be3f3c13e676dff0e0f01e16eebf474d81e2475ed",
+      "execution_scope": "GPU",
+      "hash": "54267c1339c630a86225005f68d19d884447f7474cebd8e533b1d2c2b506b595",
+      "kernel": "chunk_bwd_kernel_dv_local",
+      "monotonic_ns": 1799287450392,
+      "pid": 37371,
+      "seconds": 0.4729853789999652,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "db8f9dd792a773d464e4c00be3f3c13e676dff0e0f01e16eebf474d81e2475ed",
+      "execution_scope": "GPU",
+      "hash": "759e9afb7c0e604b4cfffa1ce2ee3121b1299d0f7dd626aab19d04cebf16be58",
+      "kernel": "chunk_bwd_kernel_dv_local",
+      "monotonic_ns": 1799877107753,
+      "pid": 37371,
+      "seconds": 0.47537171499993747,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "db8f9dd792a773d464e4c00be3f3c13e676dff0e0f01e16eebf474d81e2475ed",
+      "execution_scope": "GPU",
+      "hash": "5aba29baccb7e9d5d9127d8b6b54b44b50412e6eaae0e0a8b0965dcf6aa5bf85",
+      "kernel": "chunk_bwd_kernel_dv_local",
+      "monotonic_ns": 1800423164088,
+      "pid": 37371,
+      "seconds": 0.430582516999948,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "ffa09ef378145ccc7e9211a5ac253404eca7f345e65ee7d2fbf9ba97e5888c16",
+      "execution_scope": "GPU",
+      "hash": "0f7c9f5f0ddaf4e07809627ba76cb1898dc4cccaa02fdbff990c980ddb45c57b",
+      "kernel": "chunk_bwd_kernel_dv_local",
+      "monotonic_ns": 1800883954845,
+      "pid": 37371,
+      "seconds": 0.3475543030001518,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "ffa09ef378145ccc7e9211a5ac253404eca7f345e65ee7d2fbf9ba97e5888c16",
+      "execution_scope": "GPU",
+      "hash": "202189a95b5298ebaee9e79c6af445f255b5d2711a3b61414ecc84b5c379a2a7",
+      "kernel": "chunk_bwd_kernel_dv_local",
+      "monotonic_ns": 1801434532750,
+      "pid": 37371,
+      "seconds": 0.4369599730000573,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "ffa09ef378145ccc7e9211a5ac253404eca7f345e65ee7d2fbf9ba97e5888c16",
+      "execution_scope": "GPU",
+      "hash": "7c4f4073e23897547652c8b048a85d8f06faaf4cc5f9e83af49b93bf70f244b9",
+      "kernel": "chunk_bwd_kernel_dv_local",
+      "monotonic_ns": 1801952203848,
+      "pid": 37371,
+      "seconds": 0.3884658709998803,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "a5b54441c37c5816a4b660f4f157de69e7a94f01e03724a21729b40737f61b3d",
+      "execution_scope": "GPU",
+      "hash": "95cb729e7c5b893cc0bff7d57a9d34cf71c290b4231de35f6cae4fa79f7a3db7",
+      "kernel": "chunk_bwd_kernel_dv_local",
+      "monotonic_ns": 1802482231981,
+      "pid": 37371,
+      "seconds": 0.4156562519999625,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "a5b54441c37c5816a4b660f4f157de69e7a94f01e03724a21729b40737f61b3d",
+      "execution_scope": "GPU",
+      "hash": "277f69d56ccecab911100b8a4565e017b68a8f566eb9426b1823f6e46e5f1622",
+      "kernel": "chunk_bwd_kernel_dv_local",
+      "monotonic_ns": 1802995839112,
+      "pid": 37371,
+      "seconds": 0.4021864060000553,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "a5b54441c37c5816a4b660f4f157de69e7a94f01e03724a21729b40737f61b3d",
+      "execution_scope": "GPU",
+      "hash": "37afcfafaeb00398e629fe3fb709dcab5e989e46603ecc7374f2f029e151429c",
+      "kernel": "chunk_bwd_kernel_dv_local",
+      "monotonic_ns": 1803448411951,
+      "pid": 37371,
+      "seconds": 0.3399015509999117,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "17097f52ab619c9cdc557828efbac5b88109f63f98a023aebc3c5acad6f51037",
+      "execution_scope": "GPU",
+      "hash": "9e418b9904429ffd89d6036b572d71832af278f00f84c48dac8974c5ca2c863e",
+      "kernel": "chunk_gated_delta_rule_bwd_kernel_dhu_blockdim64",
+      "monotonic_ns": 1806649446711,
+      "pid": 37371,
+      "seconds": 3.0711091359999045,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "19411c1c5906cee608ee812e8281a0e1ce528f80ca7a3ac6158419130d9c0257",
+      "execution_scope": "GPU",
+      "hash": "05f751681d72c8c58ae51a1fd1856389491eb6bdf005295d96834f4036123085",
+      "kernel": "chunk_gated_delta_rule_bwd_kernel_dhu_blockdim64",
+      "monotonic_ns": 1813456278930,
+      "pid": 37371,
+      "seconds": 6.679160985999943,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "c252d8310493203144173ea006a4e720575e2d3af299e880930f7699972f3da1",
+      "execution_scope": "GPU",
+      "hash": "e4da89d862f5bf1ce24055859d39d2b56f44a36d19d82d0d4be463617e75d3f4",
+      "kernel": "chunk_gated_delta_rule_bwd_kernel_dhu_blockdim64",
+      "monotonic_ns": 1815905076020,
+      "pid": 37371,
+      "seconds": 2.245586782000146,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "6568abd371deada72d6f2b8a00f0f8564f83f6e582870a7bd215e6eee17e6449",
+      "execution_scope": "GPU",
+      "hash": "b38dd613dba78bdfc1c1c539e1ca3ced6b9f328fce66168543686aabd609a1cc",
+      "kernel": "chunk_gated_delta_rule_bwd_kernel_dhu_blockdim64",
+      "monotonic_ns": 1818891787135,
+      "pid": 37371,
+      "seconds": 2.8691687069999716,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "16a41cf29d08cf14671df60fd60be901621ff8d77d81bc7774362161b11931ee",
+      "execution_scope": "GPU",
+      "hash": "812f5fd0662acefbe2add5c730c2a45027b9a0def9a3e754984c8bcc5c896e12",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1820599287695,
+      "pid": 37371,
+      "seconds": 1.5106123820000903,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "16a41cf29d08cf14671df60fd60be901621ff8d77d81bc7774362161b11931ee",
+      "execution_scope": "GPU",
+      "hash": "609455d7db92d94af1c6793003c0d5a2af056cd0227d3bbb93d8a4c501024c85",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1822755946843,
+      "pid": 37371,
+      "seconds": 1.897545687000047,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "16a41cf29d08cf14671df60fd60be901621ff8d77d81bc7774362161b11931ee",
+      "execution_scope": "GPU",
+      "hash": "a314351d1255384772abe7d63965f1d5f33f81e4a44cfa27d64dc89be19971f7",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1824506298552,
+      "pid": 37371,
+      "seconds": 1.632548455999995,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "5fcd0e7299865528c2e84234d0f9cab6d4b473355e6056f745ab2e1a1283fcae",
+      "execution_scope": "GPU",
+      "hash": "d8fda8dd357a9f354fd51cd62617034e3f83a66696c0f1d9d577f49163065da9",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1825536809119,
+      "pid": 37371,
+      "seconds": 0.9025653080000211,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "5fcd0e7299865528c2e84234d0f9cab6d4b473355e6056f745ab2e1a1283fcae",
+      "execution_scope": "GPU",
+      "hash": "1e10c4fd9507c5029b19b498bd3182f59d8c533979b49b26bd80ac2015267114",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1826631467470,
+      "pid": 37371,
+      "seconds": 0.9774446789999729,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "5fcd0e7299865528c2e84234d0f9cab6d4b473355e6056f745ab2e1a1283fcae",
+      "execution_scope": "GPU",
+      "hash": "de4cd6a94ad30adf73ccbfbc1db7f25913dfda114c388e27cb8951fbefcbef0d",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1827812924827,
+      "pid": 37371,
+      "seconds": 1.062145510999926,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "8be16513b766d9554df4e0317c9e8dba5cd56961889c498007d6f2b0bcd81faa",
+      "execution_scope": "GPU",
+      "hash": "4208ca3234a88cd9acbae3fb9af84fa1787247e43edd74e67baa06d4fd59f3ff",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1828889403012,
+      "pid": 37371,
+      "seconds": 0.961075289000064,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "8be16513b766d9554df4e0317c9e8dba5cd56961889c498007d6f2b0bcd81faa",
+      "execution_scope": "GPU",
+      "hash": "129110a2f217abef5b4006ce59817d458aa2333a0a3b7bf317a16b3608bf7b9b",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1829851680522,
+      "pid": 37371,
+      "seconds": 0.8474863689998529,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "8be16513b766d9554df4e0317c9e8dba5cd56961889c498007d6f2b0bcd81faa",
+      "execution_scope": "GPU",
+      "hash": "b442eab19a02f2465a3a418ea87f749d411afee5f09fa18b4626c217ff4f6f6b",
+      "kernel": "chunk_bwd_kernel_dqkwg",
+      "monotonic_ns": 1830775345064,
+      "pid": 37371,
+      "seconds": 0.8091580939999403,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "27b085b75244cb3d11df515ac0ee5cfb80a87f88312b07d489efc2875e8bf715",
+      "execution_scope": "GPU",
+      "hash": "f38cd84420e445a46943a5f377f36c7f06b163e010931dd3dcf9466f55813b21",
+      "kernel": "prepare_wy_repr_bwd_kernel",
+      "monotonic_ns": 1833910622400,
+      "pid": 37371,
+      "seconds": 3.0053436240000337,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "27b085b75244cb3d11df515ac0ee5cfb80a87f88312b07d489efc2875e8bf715",
+      "execution_scope": "GPU",
+      "hash": "48e39939a06c377577d810d904966bee290ffdf023aa75b05819271ffaf51006",
+      "kernel": "prepare_wy_repr_bwd_kernel",
+      "monotonic_ns": 1837227290916,
+      "pid": 37371,
+      "seconds": 3.1924199299999145,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "27b085b75244cb3d11df515ac0ee5cfb80a87f88312b07d489efc2875e8bf715",
+      "execution_scope": "GPU",
+      "hash": "5980ae92c65db9952cc5e031ddc2ce2e8c992058671ada98730d03dd14c7c1da",
+      "kernel": "prepare_wy_repr_bwd_kernel",
+      "monotonic_ns": 1840666608979,
+      "pid": 37371,
+      "seconds": 3.262492132000034,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "6e60c6433859ee53eda71b98096869df8b966fa5a47bfcad928add8d48675cbc",
+      "execution_scope": "GPU",
+      "hash": "5d27d5019bdeb5139f83f7c55b86f0677245addefcba6efdb1667e54f4a60d70",
+      "kernel": "prepare_wy_repr_bwd_kernel",
+      "monotonic_ns": 1843686054145,
+      "pid": 37371,
+      "seconds": 2.831975860000057,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "6e60c6433859ee53eda71b98096869df8b966fa5a47bfcad928add8d48675cbc",
+      "execution_scope": "GPU",
+      "hash": "7b8df5d0b6411c05abd2e72e65f25b1d671942a2e7409d17fbc2afbc4f443633",
+      "kernel": "prepare_wy_repr_bwd_kernel",
+      "monotonic_ns": 1846795259671,
+      "pid": 37371,
+      "seconds": 2.934263489000159,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "COLD_MISS",
+      "cubin_sha256": "6e60c6433859ee53eda71b98096869df8b966fa5a47bfcad928add8d48675cbc",
+      "execution_scope": "GPU",
+      "hash": "823a04b545099b349521d97993bfaac8862cf162a0e1e58bf19b7a190c7447e4",
+      "kernel": "prepare_wy_repr_bwd_kernel",
+      "monotonic_ns": 1849956684628,
+      "pid": 37371,
+      "seconds": 2.9086948759997995,
+      "source": "worker",
+      "stage": "compiler_return"
+    },
+    {
+      "cache_status": "EXACT_INHERITED_HIT",
+      "cubin_sha256": "c9d8c6202827af5ce83587c71ca55340bf99e75a3b0823d8402fab7109d2692a",
+      "execution_scope": "GPU",
+      "hash": "a9f4ae69b42fdc47ce81c795f91346ec5b6179488f5368763fe1191c2e6c0817",
+      "kernel": "chunk_local_cumsum_scalar_kernel",
+      "monotonic_ns": 1850256701999,
+      "pid": 37371,
+      "seconds": 0.006218244000137929,
+      "source": "worker",
+      "stage": "compiler_return"
+    }
+  ],
+  "compiler_call_sum_s": 83.89372047200004,
+  "cuda_initialized": false
+}

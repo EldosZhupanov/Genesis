@@ -1,0 +1,5 @@
+{
+  "reference": "results/foundation_fp32_jit_cache_audit_004/run002/AUDIT.json",
+  "scope": "Exact unchanged old004audit result incl originalA002462/private001456/private002457/old003549cache files; no GPU or JIT",
+  "status": "PASS"
+}
