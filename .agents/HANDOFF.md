@@ -33,7 +33,8 @@ Every agent updates this file after completing any substantial task. Never drop 
   - Pre-change manifest & hash audit across historical manifests (`INITIAL_REPOSITORY_AUDIT.md` §6).
   - Secret and blob-size scan across working tree and all 74 Git commits (0 secrets; max blob 12.63 MiB).
   - Curated CPU suite (`python3 tools/run_cpu_ci.py`): 109 selected CPU tests passed (97 Group A + 5 isolated `test_supervisor004.py` + 7 isolated `test_entrypoint004.py`; 1 point-in-time/local-cache test `test_complete_saved_audit_fresh_process_without_ML` explicitly deselected), `py_compile`, imports, `tools/verify_project_context.py`, `tools/agent_context.py --check`, `git diff --check`.
-  - Cold-start verification and GitHub push / Actions CI inspection are recorded in `docs/audit/` once finalized.
+  - Cold-start verification (`12/12` via read-only subagent): [`docs/audit/COLD_START_AUDIT.md`](../docs/audit/COLD_START_AUDIT.md).
+  - GitHub push (`main` + 20 `research/*` branches verified matching), GitHub Actions CI run `45821556616` (`success` on `2711558`), GitHub Issues `#1`–`#4`, and final report: [`docs/audit/GENESIS_INFRASTRUCTURE_FINAL_REPORT.md`](../docs/audit/GENESIS_INFRASTRUCTURE_FINAL_REPORT.md).
 - **Intentionally NOT executed:**
   - Any GPU/CUDA/Triton-JIT kernels or Gate004 campaign (`execution_ready=false`, `execution_authorized=false`).
   - Any training, optimizer steps, or legacy CUDA/optimizer tests (`tests/test_lab.py`, `experiments/EXP-001/tests/test_memory.py`, `experiments/EXP-002/tests/test_baseline.py`, `experiments/EXP-003/tests/test_learning_pilot.py`).
