@@ -1,0 +1,9 @@
+{
+  "pid": 37359,
+  "wrapper_pid": 37354,
+  "command": [
+    "bash",
+    "experiments/FOUNDATION-BF16-001/EXECUTE_AFTER_APPROVAL.sh",
+    "/home/eldos/.cache/genesis/authorizations/foundation-bf16-001-run001.json"
+  ]
+}

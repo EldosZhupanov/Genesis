@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "time_utc": "2026-11-26T09:21:09.665879+00:00",
+  "git_head": "0a178d9b66eb408d74bf785b6a2464699e18afe4",
+  "git_dirty": false,
+  "manifest_sha256": "b1957afb0536fc9857bc46b7bd3226f6a5bbf25011d0efcf9151aeb5fe7aa5e0",
+  "source_commit": "2a752c85d1f5d8cad63616142eea80c3208bb7bd",
+  "counts": {
+    "SOURCE_SHA256.json": 343,
+    "PRESERVED_FILES.json": 1552,
+    "CPU_EVIDENCE_SHA256.json": 97,
+    "private_cache": 595,
+    "original_cache": 596
+  },
+  "child_refs": 511,
+  "prior_claim_or_run": false,
+  "dev_dxg_exists": true,
+  "GPU_probed": false,
+  "independent_pre_run": "PASS_PRE_RUN exact hashes verified"
+}

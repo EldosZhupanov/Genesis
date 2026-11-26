@@ -1,0 +1,14 @@
+{"event": "start", "monotonic": 1737.1241904, "elapsed_s": 0.0009094710001136264, "budget": 1199.685049682, "work": 1169.935049682, "cleanup": 1189.935049682}
+{"event": "single_thread_verified", "monotonic": 1737.128519208, "elapsed_s": 0.005238268000084645, "tasks": ["37359"], "prefix_s": 0.06495031800000106, "campaign_started": 1737.05832427, "cleanup_all_owned_by": 2927.058330762}
+{"event": "spawn", "monotonic": 1738.562570535, "elapsed_s": 1.4392924109999967, "name": "worker", "pid": 37371, "argv": ["/home/eldos/genesis_lab/.venv/bin/python", "-B", "/home/eldos/genesis_lab/tools/foundation_bf16_001.py", "worker", "--output", "/home/eldos/genesis_lab/results/foundation_bf16_001/run001", "--started", "1737.05832427"]}
+{"event": "exit", "monotonic": 1854.541587985, "elapsed_s": 117.41830709600004, "name": "worker", "pid": 37371, "exit_code": 0, "elapsed_command_s": 115.97974757500015}
+{"event": "cleanup_settled", "monotonic": 1854.749621666, "elapsed_s": 117.62634067599993, "pid": 37371, "seconds": 0.20564245100013068, "zombie_members": []}
+{"event": "spawn", "monotonic": 1854.758040527, "elapsed_s": 117.63476521799998, "name": "telemetry_device", "pid": 39567, "argv": ["/usr/lib/wsl/lib/nvidia-smi", "--query-gpu=uuid,name,driver_version,memory.total,memory.free", "--format=csv,noheader,nounits"]}
+{"event": "exit", "monotonic": 1854.958323332, "elapsed_s": 117.83504238299997, "name": "telemetry_device", "pid": 39567, "exit_code": 0, "elapsed_command_s": 0.20518112099989594}
+{"event": "cleanup_settled", "monotonic": 1854.968558681, "elapsed_s": 117.84527776100003, "pid": 39567, "seconds": 0.005501519999825177, "zombie_members": []}
+{"event": "telemetry_result", "monotonic": 1854.986386206, "elapsed_s": 117.86310529599996, "kind": "device", "status": "PASS", "seconds": 0.23354779300007067, "error": null, "stdout": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33, NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141, 5920\n", "stderr": ""}
+{"event": "spawn", "monotonic": 1854.991757998, "elapsed_s": 117.86848190699993, "name": "telemetry_thermal", "pid": 39572, "argv": ["/usr/lib/wsl/lib/nvidia-smi", "--query-gpu=temperature.gpu,clocks.sm,clocks.mem,power.draw", "--format=csv,noheader,nounits"]}
+{"event": "exit", "monotonic": 1855.157336933, "elapsed_s": 118.03405601400004, "name": "telemetry_thermal", "pid": 39572, "exit_code": 0, "elapsed_command_s": 0.16778148699995654}
+{"event": "cleanup_settled", "monotonic": 1855.166890428, "elapsed_s": 118.04360975899999, "pid": 39572, "seconds": 0.0069402569999965635, "zombie_members": []}
+{"event": "telemetry_result", "monotonic": 1855.170185564, "elapsed_s": 118.04690472400011, "kind": "thermal", "status": "PASS", "seconds": 0.18092785399994682, "error": null, "stdout": "57, 210, 810, 5.97\n", "stderr": ""}
+{"event": "finish", "monotonic": 1855.173854706, "elapsed_s": 118.05057382600012, "owned_remaining": [], "cleanup_errors": []}

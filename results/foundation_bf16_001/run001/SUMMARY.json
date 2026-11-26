@@ -1,0 +1,37 @@
+{
+  "BF16_GATE": "GO",
+  "CHUNK_BACKWARD": "PASS",
+  "CHUNK_FORWARD": "PASS",
+  "CUDA_INTAKE": "PASS",
+  "FP32": "INHERITED_VALIDATED_005",
+  "GRADIENTS": "PASS",
+  "LOGGER_INTEGRATION": "PASS",
+  "MEMORY": "PASS",
+  "OVERALL_PRIMITIVE_GATE": "GO",
+  "RECURRENT_FORWARD": "PASS",
+  "STATE_CONTINUATION": "PASS",
+  "STEADY_TIMING": "PASS",
+  "SUPERVISOR": "PASS",
+  "TELEMETRY_COMPLETENESS": "PARTIAL",
+  "cleanup_errors": [],
+  "parent_first_error": null,
+  "telemetry_results": [
+    {
+      "error": null,
+      "kind": "device",
+      "seconds": 0.23354779300007067,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "GPU-462b4d1e-8acd-8721-7759-470ae5e4bc33, NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141, 5920\n"
+    },
+    {
+      "error": null,
+      "kind": "thermal",
+      "seconds": 0.18092785399994682,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "57, 210, 810, 5.97\n"
+    }
+  ],
+  "whole_elapsed_s": 118.13354047300004
+}

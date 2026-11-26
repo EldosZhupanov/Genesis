@@ -1,0 +1,10 @@
+{
+  "command": [
+    "bash",
+    "experiments/FOUNDATION-BF16-001/EXECUTE_AFTER_APPROVAL.sh",
+    "/home/eldos/.cache/genesis/authorizations/foundation-bf16-001-run001.json"
+  ],
+  "started_monotonic": 1736.985371579,
+  "started_utc": "2026-11-26T09:22:01.914572+00:00",
+  "retry": false
+}

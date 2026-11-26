@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "outer_wall_s": 118.2761385419999,
+  "ended_utc": "2026-11-26T09:24:00.191122+00:00",
+  "retry": false,
+  "command": [
+    "bash",
+    "experiments/FOUNDATION-BF16-001/EXECUTE_AFTER_APPROVAL.sh",
+    "/home/eldos/.cache/genesis/authorizations/foundation-bf16-001-run001.json"
+  ]
+}
