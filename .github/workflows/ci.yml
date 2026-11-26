@@ -1,0 +1,61 @@
+name: GENESIS CPU Integrity & Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  integrity-and-context:
+    name: Context, Links, Manifests & Hygiene
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository with full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify project context, links, manifests, and secrets
+        run: python3 tools/verify_project_context.py
+
+      - name: Verify onboarding context digest
+        run: python3 tools/agent_context.py --check
+
+      - name: Check git diff whitespace cleanliness
+        run: git diff --check
+
+  cpu-tests:
+    name: Curated CPU-Only Tests
+    runs-on: ubuntu-latest
+    env:
+      CUDA_VISIBLE_DEVICES: ""
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - name: Checkout repository with full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install CPU-only dependencies (lockfile CUDA wheels not used on CPU runner)
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install --index-url https://download.pytorch.org/whl/cpu torch
+          python3 -m pip install numpy pytest networkx
+
+      - name: Run curated CPU verification suite
+        run: python3 tools/run_cpu_ci.py

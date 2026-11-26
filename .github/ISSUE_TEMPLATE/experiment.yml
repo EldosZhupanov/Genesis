@@ -1,0 +1,39 @@
+name: Experiment Protocol / Execution Request
+description: Propose or track a bounded, preregistered experiment
+title: "[EXP] "
+labels: ["research", "reproducibility"]
+body:
+  - type: input
+    id: exp_id
+    attributes:
+      label: Unique Experiment ID
+      placeholder: "FOUNDATION-..."
+    validations:
+      required: true
+  - type: dropdown
+    id: compute_type
+    attributes:
+      label: Compute Scope
+      options:
+        - CPU-only (no GPU/CUDA/JIT)
+        - GPU (requires source-bound PASS_PRE_RUN + explicit Owner authorization)
+    validations:
+      required: true
+  - type: textarea
+    id: budget
+    attributes:
+      label: Declared Time, Memory, Seed, and Step Budgets
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Preregistered Acceptance Criteria
+      description: Must be frozen before any execution.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Source Commit & Manifest SHA256
+      description: Leave blank only if drafting; required before GPU authorization.

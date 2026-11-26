@@ -1,0 +1,38 @@
+name: Scientific Hypothesis Proposal
+description: Propose a falsifiable hypothesis following RESEARCH_RULES.md
+title: "[HYP] "
+labels: ["research"]
+body:
+  - type: input
+    id: task_id
+    attributes:
+      label: Related Task / Experiment ID
+      placeholder: "GEN-008 / EXP-..."
+  - type: textarea
+    id: statement
+    attributes:
+      label: Falsifiable Hypothesis Statement
+      description: State the exact hypothesis and scope.
+    validations:
+      required: true
+  - type: textarea
+    id: falsification
+    attributes:
+      label: Explicit Falsification Criterion
+      description: What observable result disproves this hypothesis?
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Mandatory Baseline & Controls
+      description: Reference Model A or baseline against which comparison is made.
+    validations:
+      required: true
+  - type: textarea
+    id: prior_art
+    attributes:
+      label: Checked Against Falsified Claims & Prior Art
+      description: Confirm this does not repeat an already falsified hypothesis in research/SCIENTIFIC_CLAIMS_REGISTRY.md.
+    validations:
+      required: true

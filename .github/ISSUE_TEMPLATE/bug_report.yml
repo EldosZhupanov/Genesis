@@ -1,0 +1,24 @@
+name: Bug / Precision / Harness Report
+description: Report a numerical discrepancy, reproducibility issue, or test failure
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Observed Issue & Violated Invariant
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Exact CPU-Safe Reproduction Steps & Commit SHA
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Exact Error Output / Witness Paths
+      description: Preserve failed runs; do not delete or mask failures.
+    validations:
+      required: true
