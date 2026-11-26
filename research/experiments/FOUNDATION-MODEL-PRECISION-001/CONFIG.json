@@ -1,0 +1,79 @@
+{
+  "CPU_ONLY": true,
+  "CPU_budget": {
+    "cleanup_s": 10,
+    "confirmation_whole_s": 300,
+    "diagnostic_whole_s": 300,
+    "exploratory_whole_s": 1200,
+    "max_worker_s": 120,
+    "no_GPU_execution": true,
+    "threads": 2
+  },
+  "GPU_readiness": "NO-GO_PRE_RUN until actual executable runtime and CPU entry integration; old Gate004manifest unchanged",
+  "P8_rule": "Rank P1..P7 by ascending score then ID. Eligible if score<=0.8*P0score and logitsRel<=P0 and maxGradRel<=P0. Pick at most2 nonoverlapping island sets; union once. No search. If none,P8=P0.",
+  "additional_initialization_seeds": false,
+  "candidate_rule": "Choose lowest score P0..P8 then ID. Exploratory targets all<=1 and finite before confirmation. If fails, still confirm best diagnostically, never claim qualified.",
+  "confirmation_rule": "Lock selection JSON+SHA before reading confirmation fixtures in worker. Same quantized weights, no new initseed. Evaluate exactly both confirmation17,33 once; same thresholds, no retuning.",
+  "experiment": "FOUNDATION-MODEL-PRECISION-UPSTREAM-001",
+  "fixed_weight_sha_BF16": {
+    "A": "afb6d18e12c1dc05eda858b332ea278b90093c81dc037c7e400e8961bdc16d0f",
+    "B": "bdd940f45e1f09d1c01d889c528f606b8d7bdc9a1c310e5edde4e5aad810808f"
+  },
+  "fixtures": {
+    "confirmation_17": "1925750b42b3e0ab685e9ffa094c1313f4bd9930dbb2d3efad401070122f19c0",
+    "confirmation_33": "476a969893da7a6bedb37e5fb821f3ac39abe431264c452feb4b1831501bb9ae",
+    "exploratory": "44648f1843bd3fb2b9588bb70471f2c1b8f20c572ba44931867fb5139fa876d4"
+  },
+  "models": {
+    "A": 69744640,
+    "B": 68693584
+  },
+  "original_FP32_criterion": {
+    "atol": 2e-05,
+    "maxabs": 3.7550926208496094e-05,
+    "relative_l2": 1.4856091007979688e-05,
+    "rtol": 0.0002,
+    "violations": 36
+  },
+  "policies": {
+    "P0": [],
+    "P1": [
+      "b"
+    ],
+    "P2": [
+      "a"
+    ],
+    "P3": [
+      "a",
+      "b"
+    ],
+    "P4": [
+      "qk_core"
+    ],
+    "P5": [
+      "conv"
+    ],
+    "P6": [
+      "out_gate"
+    ],
+    "P7": [
+      "residual"
+    ]
+  },
+  "policy_semantics": {
+    "a": "FP32 linear using x.float and exact promoted quantized a.weight, retainFP32 through gate",
+    "b": "FP32 linear using x.float and exact promoted quantized b.weight, retainFP32 through beta",
+    "conv": "FP32 raw/history/convweight/conv+SiLU; cast qkv to modeldtype before normalization/core. FP32 history.",
+    "out_gate": "FP32 RMS norm and SiLU(output_gate) and product, cast BF16 only before output projection; gate projection unchanged",
+    "qk_core": "P0 already computes normalizationFP32; retain qkFP32 and promote v to FP32 to meet same-qkv dtype contract; FP32 core. Not normalization alone.",
+    "residual": "FP32 residual sums, cast normalized mixer/FFN inputs BF16 and normalized final head input BF16"
+  },
+  "score": {
+    "ce_absolute_deviation_target": 0.02,
+    "formula": "max(logit_rel/.05,max_selected_grad_rel/.15,absCE/.02)",
+    "logits_relative_l2_target": 0.05,
+    "max_selected_gradient_relative_l2_target": 0.15
+  },
+  "seed": 40004,
+  "upstream_code_policy": "Download/read only, never import official model or kernel sources; no dependency changes"
+}

@@ -1,0 +1,16 @@
+{
+  "phase": "CPU_DIAGNOSTIC_ONLY",
+  "sha256": {
+    "research/experiments/FOUNDATION-MODEL-PRECISION-001/AMENDMENT_001.md": "8b0f40b9e8106787009e82e2fa3d64e674d4c3646feaa35834bf0d7ee437f41e",
+    "research/experiments/FOUNDATION-MODEL-PRECISION-001/CONFIG.json": "eb83c6f05ad950e1e56ae5d7ebb9506ee04fc6321732368a001a10a70b276ab5",
+    "research/experiments/FOUNDATION-MODEL-PRECISION-001/PROTOCOL.md": "8090f9aa615b54c4da0fb620a7fa4772e866efcfe2ceacf1ec01595e00e4f00a",
+    "research/experiments/FOUNDATION-MODEL-PRECISION-001/confirmation_17.json": "1925750b42b3e0ab685e9ffa094c1313f4bd9930dbb2d3efad401070122f19c0",
+    "research/experiments/FOUNDATION-MODEL-PRECISION-001/confirmation_33.json": "476a969893da7a6bedb37e5fb821f3ac39abe431264c452feb4b1831501bb9ae",
+    "research/experiments/FOUNDATION-MODEL-PRECISION-001/exploratory.json": "44648f1843bd3fb2b9588bb70471f2c1b8f20c572ba44931867fb5139fa876d4",
+    "results/foundation_model_precision_audit_001/tests/test_precision001.py": "3410256c3d198fdc1007895b7271e03c07c448ac864aa19b8fe0eab2a5f02540",
+    "tools/model_precision001.py": "005a66c9a4a75873c4983a0a5c82c4b65e189813fe1957d9a59d883b23f33f35",
+    "tools/model_precision001_trace.py": "917c4dcfac1b4b496de10e6c478b2ca00f7d5300cba50c595002bcdc5844ef14",
+    "tools/precision_upstream_regressions001.py": "01677ad3cb01926f7507dab56bfa1c9ec73eae7cd4f1c7629b9246f9d104681b",
+    "tools/run_model_precision001.py": "4c462e7abf014e52658f67342acbf7f2c9409d1bdf61a4b8536a1c86ba1d8c90"
+  }
+}
