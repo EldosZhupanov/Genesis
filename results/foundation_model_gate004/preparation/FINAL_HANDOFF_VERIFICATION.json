@@ -1,0 +1,29 @@
+{
+  "claim_absent": true,
+  "cpu_evidence_files": 93,
+  "design_status": "GO_DESIGN_ONLY",
+  "execution_authorized": false,
+  "historical_files": 1744,
+  "independent_original_model_reproduction": {
+    "cuda_initialized": false,
+    "fla_imported": false,
+    "max_abs": 3.7550926208496094e-05,
+    "relative_l2": 1.4856091007979688e-05,
+    "triton_imported": false,
+    "violations": 36
+  },
+  "manifest_sha256": "6659ec1302ba3a303fcb176822792ea28ed95c29966e266118b17532d14e60e7",
+  "next_steps_sha256": "7734d9cfc52713565518bd5352ce1c7f8356a8fe70a82493cadbc1f640cfd7ce",
+  "old_cache_files": 1109,
+  "pre_run_status": "NO-GO_PRE_RUN",
+  "prior_live_bytes_preserved": true,
+  "private_files": 1108,
+  "relocated_child_paths": 952,
+  "report_sha256": "7443d68b4987a9762e16a6b68481442bb769481f464274adec3d941b62981d39",
+  "review_transcription": "Agent read-only final review, not a cryptographic signature",
+  "reviewer": "/root/model004_independent_review",
+  "source_commit": "c1937285a75376dab4ee8af8a3b3d920d7aa3f3e",
+  "source_hashes": 359,
+  "status": "PASS_FINAL_HANDOFF_BLOCKED_DESIGN",
+  "witnesses_verified": 16
+}

@@ -1,0 +1,124 @@
+{
+  "blockers": [
+    "Scale-S B FP32 full/token equivalence fails current CPU tolerance; original failure preserved, no tolerance relaxation",
+    "Unvisited H8/K64/V64/null-state/model-length compilation counts have no justified upper bound",
+    "GPU-capable full-model campaign runtime and all model-level witness reconciliation are not execution-qualified"
+  ],
+  "cache_seed_sha256": "e2ecc302545fcbfa4d5a5480d186ae615a85e9ea0913ab6b92e80c1d0290e4e0",
+  "claim_created": false,
+  "claim_path": "results/foundation_model_gate004/CAMPAIGN_CLAIM.json",
+  "config_sha256": "a8b753be6a535001e09097e1c2d8c5129a12e44983fe6f46505d64d65818b9eb",
+  "coverage_sha256": "83e0a51cc1b30b92c878137678f63e962f75384ae0766f5bb8f786f27450fae0",
+  "cpu_evidence_map_sha256": "dbfae72e358f4c6b8976b67875460ef9b3446e09fb5cbb50b514d025b13729f6",
+  "execution_authorized": false,
+  "execution_manifest_semantics": "Frozen blocked design record, NOT runnable authorization target; revise prospectively after numerical/resource blockers resolve",
+  "execution_ready": false,
+  "experiment": "FOUNDATION-MODEL-GATE004",
+  "fixtures_sha256": "8bdae0d9b90bf519242e58cb0b1b7f2a4670277940901eb47472d3b7cd9cc0bf",
+  "matrix": {
+    "cells": [
+      {
+        "batch": 1,
+        "context": 33
+      },
+      {
+        "batch": 1,
+        "context": 65
+      },
+      {
+        "batch": 1,
+        "context": 129
+      },
+      {
+        "batch": 1,
+        "context": 257
+      },
+      {
+        "batch": 1,
+        "context": 1025
+      },
+      {
+        "batch": 2,
+        "context": 257
+      }
+    ],
+    "compilation": "No compiler event inside steady samples; otherwise mark not warm and stop timing without retry",
+    "decode_tokens": 8,
+    "gradient_smoke": [
+      1,
+      65
+    ],
+    "measure": [
+      "prefill",
+      "decode",
+      "forward",
+      "backward"
+    ],
+    "repeats": 5,
+    "variability": {
+      "max_coefficient_of_variation": 0.15,
+      "max_p95_to_p50": 1.5,
+      "on_violation": "PERFORMANCE_INCONCLUSIVE; preserve all five samples, no extra repetitions"
+    },
+    "warmups": 2
+  },
+  "next_owner_decision": "CPU-only precision diagnosis/revised design; do not authorize GPU using this manifest",
+  "numerical_targets": {
+    "logits": {
+      "atol": 0.05,
+      "relative_l2": 0.05,
+      "rtol": 0.1
+    },
+    "rationale": "BF16 u=2^-8, 12-layer accumulation and norm amplification require calibration; these are engineering targets, not mathematical bounds or GPU-certified thresholds",
+    "selected_gradients": {
+      "atol": 0.002,
+      "relative_l2": 0.15,
+      "rtol": 0.2
+    },
+    "state": {
+      "atol": 0.05,
+      "relative_l2": 0.1,
+      "rtol": 0.1
+    },
+    "status": "DRAFT_NOT_ACCEPTED_FOR_EXECUTION"
+  },
+  "pre_run_review_sha256": "5dcd5d9b7edd10e273240b1be61b84717c84e20c8d30d3fd31361608124b24cf",
+  "pre_run_status": "NO-GO_PRE_RUN",
+  "precision": {
+    "a_b_projections": "BF16 linear output then FP32 gate nonlinearities",
+    "activations": "BF16",
+    "gates": "FP32",
+    "loss": "FP32 cross_entropy",
+    "parameters": "BF16 except A_log/dt_bias FP32",
+    "recurrent_state": "FP32",
+    "rope_angles_and_inv_freq": "FP32 angles then cos/sin cast activation dtype",
+    "tf32": false
+  },
+  "proposed_command": null,
+  "proposed_resources": {
+    "A_B": "separate sequential bounded workers, exactly one A then B",
+    "additional_allocated_bytes": 2147483648,
+    "allocator_slack_bytes": 268435456,
+    "cleanup_s": 2370,
+    "cooperative_s": 2280,
+    "intake_native_free_required_bytes": 3758096384,
+    "minimum_native_free_bytes": 1073741824,
+    "non_allocator_slack_bytes": 268435456,
+    "per_arm_work_s": 1100,
+    "reserved_is_not_allocated": true,
+    "status": "PROPOSAL_NOT_AUTHORIZED_OR_CERTIFIED",
+    "whole_s": 2400,
+    "work_s": 2300
+  },
+  "protocol_sha256": "85297d43c30e75a1f72ad1976b9e8f9ae66bee7da523910c77ef817540c26162",
+  "source_commit": "c1937285a75376dab4ee8af8a3b3d920d7aa3f3e",
+  "source_map_sha256": "482f9683d31892df65ba503ef138999db5ebde1c9e13656729d4d661103472c2",
+  "status": "GO_DESIGN_ONLY",
+  "weight_initialization": {
+    "mixed_weight_sha256": {
+      "A": "afb6d18e12c1dc05eda858b332ea278b90093c81dc037c7e400e8961bdc16d0f",
+      "B": "bdd940f45e1f09d1c01d889c528f606b8d7bdc9a1c310e5edde4e5aad810808f"
+    },
+    "seed": 40004
+  }
+}

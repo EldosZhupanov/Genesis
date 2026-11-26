@@ -1,0 +1,32 @@
+{
+  "GPU_authorization": false,
+  "config_sha256": "a8b753be6a535001e09097e1c2d8c5129a12e44983fe6f46505d64d65818b9eb",
+  "cpu_evidence_map_sha256": "dbfae72e358f4c6b8976b67875460ef9b3446e09fb5cbb50b514d025b13729f6",
+  "experiment": "FOUNDATION-MODEL-GATE004",
+  "findings": [
+    "Exact original FoundationLM scale-S B streaming mismatch reproduced; not new adapter regression.",
+    "36 logit elements fail initial CPU FP32 criterion; no tolerance relaxation.",
+    "CPU BF16 error budget is unresolved; no model-level numerical PASS inferred from primitive evidence.",
+    "Head64/H8/null-state/length-specialization count and costs unbounded; GPU runtime intentionally disabled.",
+    "Tiny A/B CPU entrypoints and owned lifecycle PASS; scaleS A short PASS/B FAIL preserved.",
+    "Triton Python lazy import via CPU meta is explicitly distinguished from JIT/CUDA execution."
+  ],
+  "pre_run_status": "NO-GO_PRE_RUN",
+  "record_type": "Independent read-only agent review transcription; not a cryptographic identity signature",
+  "reviewer": "/root/model004_independent_review",
+  "source_commit": "c1937285a75376dab4ee8af8a3b3d920d7aa3f3e",
+  "source_map_sha256": "482f9683d31892df65ba503ef138999db5ebde1c9e13656729d4d661103472c2",
+  "status": "GO_DESIGN_ONLY",
+  "verification": {
+    "autotune_records": 20,
+    "complete_groups": 136,
+    "cpu_evidence_files": 93,
+    "historical_tracked_files": 1744,
+    "independently_recomputed_failure_tensor": true,
+    "old_cache_files": 1109,
+    "original_frozen_model_independent_reproduction": true,
+    "private_cache_files": 1108,
+    "private_child_paths": 952,
+    "source_hashes": 359
+  }
+}

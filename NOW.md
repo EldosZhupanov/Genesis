@@ -1,3 +1,33 @@
+# FOUNDATION MODEL GATE004 — CPU design only, 2026-11-26
+
+GO_DESIGN_ONLY / NO-GO_PRE_RUN. No GPU execution or model campaign claim.
+Read research/FOUNDATION_MODEL_GATE004_PREPARATION.md and
+research/FOUNDATION_MODEL_GATE004_NEXT_STEPS.md. Source freeze c1937285;
+359 source hashes /93 CPU evidence files; independent read-only review verified
+1744 historical tracked files, old cache1109 and private seed1108 unchanged.
+A/B parameters confirmed69,744,640/68,693,584. Architecture intact; new explicit
+operator adapter, independent attention/triangular reference and ordered A->B
+supervisor prepared. Tiny actual-entrypoint A/B CPU integration PASS;31 regression
+and12 fresh entry/lifecycle tests PASS. Historical negative evidence preserved.
+Full scale-S A short CPU checks PASS. B full/token FAIL: maxabs3.75509262e-5,
+relativeL2 1.4856091e-5,36elements outside initial FP32 criterion. Independent
+review reproduced identical failure in original frozen FoundationLM. Mixed-gate
+FP64 tensor diagnostic improves error but does not establish exact root cause.
+Full-scale CPU BF16 calibration: A/B logit relativeL2 .010037/.087442;
+B selected b-gradient relativeL2 .344564. Connected/finite gradients are not
+numerical qualification. No threshold relaxation or optimized GPU claim.
+Proposed2GiB allocated/1GiB nativefree/2400s is not certified or authorized;
+new H8/K64/V64/h0None/length JIT counts remain unbounded. Design manifest
+6659ec1302ba3a303fcb176822792ea28ed95c29966e266118b17532d14e60e7
+has execution_ready=false, no command, no claim. No GPU permission requested.
+NEXT: separate CPU precision/source-of-error study and revised model error/resource
+contract before an execution-ready source-bound review. Accepted primitive GO
+is unchanged in old scope. No GPU/JIT/optimizer/training/cloud/push.
+
+---
+
+Previous live state retained verbatim below.
+
 # FOUNDATION-BF16-001 — authorized run001 accepted 2026-11-26
 
 BF16 PASS; OVERALL_PRIMITIVE_GATE GO within the frozen small configuration.
