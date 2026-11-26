@@ -1,0 +1,13 @@
+{
+  "CPU_CORRECTNESS": "FAIL",
+  "GPU_MODEL": "NOT_TESTED",
+  "family": "B",
+  "first_error": {
+    "message": "Missing/nonfinite gradient head.weight",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_model_gate004.py\", line 139, in cpu_worker\n    if p.grad is None or not torch.isfinite(p.grad).all():raise AssertionError('Missing/nonfinite gradient '+name)\n                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Missing/nonfinite gradient head.weight\n",
+    "type": "AssertionError"
+  },
+  "scale": "tiny",
+  "scope": "CPU_MOCK_NOT_GPU",
+  "wall_s": 3.22881547399993
+}

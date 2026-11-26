@@ -1,0 +1,29 @@
+{
+  "CPU_CORRECTNESS": "PASS",
+  "GPU_MODEL": "NOT_TESTED",
+  "config": {
+    "conv": 4,
+    "d": 32,
+    "family": "A",
+    "ffn": 64,
+    "head": 8,
+    "key_eps": 1e-06,
+    "kv_heads": 1,
+    "layers": 4,
+    "norm_eps": 1e-06,
+    "rope_theta": 10000.0,
+    "vocab": 64
+  },
+  "cuda_initialized": false,
+  "family": "A",
+  "first_error": null,
+  "global_gradient_norm": 1.1148867602706942,
+  "loss": 4.166782379150391,
+  "mixed_precision_gpu": "NOT_TESTED",
+  "operator_trace": [],
+  "parameters": 39264,
+  "scale": "tiny",
+  "scope": "CPU_MOCK_NOT_GPU",
+  "wall_s": 4.982945010999629,
+  "weight_sha256": "9c2d5942eebf605eceb83caf5dd40cca53244185128dc3ed05b4896fc6a1bd61"
+}

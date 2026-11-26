@@ -1,0 +1,16 @@
+{
+  "GPU_MODEL": "NOT_TESTED",
+  "arms": {
+    "A": "PASS"
+  },
+  "cleanup_errors": [],
+  "first_error": {
+    "message": "Single worker only",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_model_gate004.py\", line 192, in integration\n    supervisor.execute(cmd,'model_'+arm,env=env,worker=True)\n  File \"/home/eldos/genesis_lab/tools/foundation_fp32_backward005.py\", line 76, in execute\n    return super().execute(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 153, in execute\n    if self.worker_started:raise RuntimeError('Single worker only')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Single worker only\n",
+    "type": "RuntimeError"
+  },
+  "owned_remaining": [],
+  "scope": "CPU_ONLY",
+  "status": "FAIL",
+  "wall_s": 10.407973453999602
+}

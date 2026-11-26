@@ -1,0 +1,11 @@
+{"event": "start", "monotonic": 4246.950523774, "elapsed_s": 0.0013598270006696112, "budget": 180, "work": 165, "cleanup": 175}
+{"event": "single_thread_verified", "monotonic": 4246.957928244, "elapsed_s": 0.008764508000240312, "tasks": ["63739"], "prefix_s": 0, "campaign_started": null, "cleanup_all_owned_by": 4421.949164037}
+{"event": "model_admitted", "monotonic": 4246.960177254, "elapsed_s": 0.011013377000381297, "arm": "A", "attempts": ["A"]}
+{"event": "spawn", "monotonic": 4246.965358208, "elapsed_s": 0.01619466200008901, "name": "model_A", "pid": 63746, "argv": ["/home/eldos/genesis_lab/.venv/bin/python", "-B", "/home/eldos/genesis_lab/tools/foundation_model_gate004.py", "cpu-worker", "--output", "/home/eldos/genesis_lab/results/foundation_model_gate004/preparation/cpu_integration003/A", "--family", "A", "--scale", "tiny"]}
+{"event": "exit", "monotonic": 4255.152599431, "elapsed_s": 8.203435845000058, "name": "model_A", "pid": 63746, "exit_code": 0, "elapsed_command_s": 8.189585293999698}
+{"event": "cleanup_settled", "monotonic": 4255.163073896, "elapsed_s": 8.213910290000058, "pid": 63746, "seconds": 0.006758506000551279, "zombie_members": []}
+{"event": "model_admitted", "monotonic": 4255.170921704, "elapsed_s": 8.221757846999935, "arm": "B", "attempts": ["A", "B"]}
+{"event": "spawn", "monotonic": 4255.176736395, "elapsed_s": 8.227573279000353, "name": "model_B", "pid": 63788, "argv": ["/home/eldos/genesis_lab/.venv/bin/python", "-B", "/home/eldos/genesis_lab/tools/foundation_model_gate004.py", "cpu-worker", "--output", "/home/eldos/genesis_lab/results/foundation_model_gate004/preparation/cpu_integration003/B", "--family", "B", "--scale", "tiny"]}
+{"event": "exit", "monotonic": 4261.783256969, "elapsed_s": 14.834093072000542, "name": "model_B", "pid": 63788, "exit_code": 0, "elapsed_command_s": 6.60903403500015}
+{"event": "cleanup_settled", "monotonic": 4261.792838964, "elapsed_s": 14.843675177000478, "pid": 63788, "seconds": 0.0053183999998509535, "zombie_members": []}
+{"event": "finish", "monotonic": 4261.813528435, "elapsed_s": 14.864364588000171, "owned_remaining": [], "cleanup_errors": []}

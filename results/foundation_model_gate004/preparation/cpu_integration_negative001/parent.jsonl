@@ -1,0 +1,11 @@
+{"event": "start", "monotonic": 4055.476178998, "elapsed_s": 0.0014976399997976841, "budget": 180, "work": 165, "cleanup": 175}
+{"event": "single_thread_verified", "monotonic": 4055.481116604, "elapsed_s": 0.0064353660000051605, "tasks": ["59074"], "prefix_s": 0, "campaign_started": null, "cleanup_all_owned_by": 4230.474681438}
+{"event": "model_admitted", "monotonic": 4055.483498011, "elapsed_s": 0.00881666299983408, "arm": "A", "attempts": ["A"]}
+{"event": "spawn", "monotonic": 4055.488597936, "elapsed_s": 0.013916597999923397, "name": "model_A", "pid": 59081, "argv": ["/home/eldos/genesis_lab/.venv/bin/python", "-B", "/home/eldos/genesis_lab/tools/foundation_model_gate004.py", "cpu-worker", "--output", "/home/eldos/genesis_lab/results/foundation_model_gate004/preparation/cpu_integration_negative001/A", "--family", "A", "--scale", "tiny"]}
+{"event": "exit", "monotonic": 4065.083020078, "elapsed_s": 9.60833872000012, "name": "model_A", "pid": 59081, "exit_code": 0, "elapsed_command_s": 9.597039442000096}
+{"event": "cleanup_settled", "monotonic": 4065.09479255, "elapsed_s": 9.620111342999735, "pid": 59081, "seconds": 0.008827197999835334, "zombie_members": []}
+{"event": "model_admitted", "monotonic": 4065.098264036, "elapsed_s": 9.62358274899998, "arm": "B", "attempts": ["A", "B"]}
+{"event": "spawn", "monotonic": 4065.104404421, "elapsed_s": 9.62972337400015, "name": "model_B", "pid": 59124, "argv": ["/home/eldos/genesis_lab/.venv/bin/python", "-B", "/home/eldos/genesis_lab/tools/foundation_model_gate004.py", "cpu-worker", "--output", "/home/eldos/genesis_lab/results/foundation_model_gate004/preparation/cpu_integration_negative001/B", "--family", "B", "--scale", "tiny", "--fault", "missing_gradient"]}
+{"event": "exit", "monotonic": 4073.12078741, "elapsed_s": 17.64610618200004, "name": "model_B", "pid": 59124, "exit_code": 2, "elapsed_command_s": 8.019449905000329}
+{"event": "cleanup_settled", "monotonic": 4073.133751004, "elapsed_s": 17.65906966600005, "pid": 59124, "seconds": 0.007924741000351787, "zombie_members": []}
+{"event": "finish", "monotonic": 4073.13707819, "elapsed_s": 17.662396833000003, "owned_remaining": [], "cleanup_errors": []}

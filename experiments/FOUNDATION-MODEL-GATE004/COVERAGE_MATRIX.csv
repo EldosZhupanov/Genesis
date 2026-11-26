@@ -1,0 +1,16 @@
+component,previously_validated,model_requirement,coverage_status,required_specialization_or_limit
+GDN core,B1 T64 H2 K32 V32,B1/2 H8 K64 V64 T1/8/31/32/33/63/64/65/129/257/1025,NEW_SHAPE,New exact specialization; cannot reuse head32 binary by name
+Mixed precision,"BF16 qkv; FP32 gates,h0,state",Same interface; model a/b linear output BF16 then FP32 nonlinearities,INTERFACE_VALIDATED_ONLY,New projected distributions and accumulated arithmetic errors
+State initial mode,Nonzero contiguous h0,"None,zero,restored,reset; nonzero continuation",NEW_MODES,New USE_INITIAL_STATE and state-nullability keys may compile
+Model qkv strides,Contiguous primitive fixture,"Convolution-derived strided v, normalized qk; force contiguous at adapter boundary",NEW_SOURCE_STRIDES,Copies logged; new input/alignment specializations may differ
+State strides,Primitive contiguous key-by-value,"B,H,64,64 FP32,contiguous at operator boundary",LAYOUT_SAME_DIMS_NEW,K64 V64 specialization unqualified
+Chunk schedule,"chunk64, T64 and recurrent32+32",chunk64 plus multiple partial chunks and T>64,NEW_LENGTHS,T sometimes runtime but autotune keys may include T; enumerate exact runtime keys later
+Convolution,Absent primitive,3d depthwise conv4 SiLU; history3 tokens,NEW_COMPONENT,"cuDNN/native PyTorch path, not FLA conv kernel"
+Full attention,Primitive GDN none,"GQA8/2 head64 QK RMSNorm,RoPE10000,SDPA",NEW_MODEL_COMPONENT,Flash only unmaskedBF16; math for explicit masks
+Right padding,No primitive padding,"logalpha=beta=0 on padding, zero output, preserved conv history; GQA mask",CPU_SMALL_VALIDATED_GPU_NOT_TESTED,No general cu_seqlens packed API
+Packed variable length,FLA API static docs supports cu_seqlens,Adapter does not expose cu_seqlens; synchronous doc splits only,UNSUPPORTED_NOT_PASS,No general segment packing or per-token asynchronous reset
+Document resets,Primitive no documents,Per-row at call boundaries; synchronous splitting,CPU_SMALL_VALIDATED_GPU_NOT_TESTED,Old KV physically retained but masked; reset isolation not memory release
+Logits/reference,Primitive output/state only,Own weights and independent explicit attention+triangular GDN,CPU_PARTIAL,S-B full/token fails initialFP32criterion; BF16 rounding material
+Gradient smoke,Primitive six input grads,"All parameter connectivity, selected parameter numerical comparisons",NEW_CONTRACT,No optimizer; no complete parameter Jacobian claim
+Long context,"T<=256 FP32,T64 BF16 primitive",B1 T1025 plus8decode,NOT_TESTED,Memory/correctness/kernel compile unknown
+Cache reuse,136completegroups20autotunes1109files,"New1108file seed,indexpathsrelocatedonly",PROVENANCE_ONLY,Exact compiler key+CUBIN match required; runtime choice not implied

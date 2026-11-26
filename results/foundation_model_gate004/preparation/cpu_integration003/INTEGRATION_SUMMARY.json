@@ -1,0 +1,12 @@
+{
+  "GPU_MODEL": "NOT_TESTED",
+  "arms": {
+    "A": "PASS",
+    "B": "PASS"
+  },
+  "cleanup_errors": [],
+  "owned_remaining": [],
+  "scope": "CPU_ONLY",
+  "status": "PASS",
+  "wall_s": 14.867542224999852
+}

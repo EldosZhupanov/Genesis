@@ -1,0 +1,11 @@
+{"event": "start", "monotonic": 3913.022033484, "elapsed_s": 0.006265011999857961, "budget": 180, "work": 165, "cleanup": 175}
+{"event": "single_thread_verified", "monotonic": 3913.026471814, "elapsed_s": 0.010703612999805046, "tasks": ["58498"], "prefix_s": 0, "campaign_started": null, "cleanup_all_owned_by": 4088.015768532}
+{"event": "model_admitted", "monotonic": 3913.02909446, "elapsed_s": 0.013326068999958807, "arm": "A", "attempts": ["A"]}
+{"event": "spawn", "monotonic": 3913.033936189, "elapsed_s": 0.018167747000006784, "name": "model_A", "pid": 58505, "argv": ["/home/eldos/genesis_lab/.venv/bin/python", "-B", "/home/eldos/genesis_lab/tools/foundation_model_gate004.py", "cpu-worker", "--output", "/home/eldos/genesis_lab/results/foundation_model_gate004/preparation/cpu_scaleS001/A", "--family", "A", "--scale", "S"]}
+{"event": "exit", "monotonic": 3930.709920489, "elapsed_s": 17.694152056999883, "name": "model_A", "pid": 58505, "exit_code": 0, "elapsed_command_s": 17.67831294100006}
+{"event": "cleanup_settled", "monotonic": 3930.724369776, "elapsed_s": 17.708601463999912, "pid": 58505, "seconds": 0.009463567999773659, "zombie_members": []}
+{"event": "model_admitted", "monotonic": 3930.728542646, "elapsed_s": 17.712774284999796, "arm": "B", "attempts": ["A", "B"]}
+{"event": "spawn", "monotonic": 3930.734377821, "elapsed_s": 17.71860950900009, "name": "model_B", "pid": 58537, "argv": ["/home/eldos/genesis_lab/.venv/bin/python", "-B", "/home/eldos/genesis_lab/tools/foundation_model_gate004.py", "cpu-worker", "--output", "/home/eldos/genesis_lab/results/foundation_model_gate004/preparation/cpu_scaleS001/B", "--family", "B", "--scale", "S"]}
+{"event": "exit", "monotonic": 3940.347523219, "elapsed_s": 27.331754757, "name": "model_B", "pid": 58537, "exit_code": 2, "elapsed_command_s": 9.616283139000188}
+{"event": "cleanup_settled", "monotonic": 3940.357907209, "elapsed_s": 27.342138947999956, "pid": 58537, "seconds": 0.004398079000111466, "zombie_members": []}
+{"event": "finish", "monotonic": 3940.36064781, "elapsed_s": 27.344879337999828, "owned_remaining": [], "cleanup_errors": []}

@@ -1,0 +1,36 @@
+{
+  "GPU": "NOT_TESTED",
+  "JIT": "NOT_RUN",
+  "cache": {
+    "autotunes": 20,
+    "excluded": {
+      "MIH4X24CEAJDWYGXCZ4EKW6DTWSUG2ZBSBPV7NGI62HAUKJ7F7BQ/cuda_utils.cpython-312-x86_64-linux-gnu.so": "ab73402d2e557fcbf458f7aff4179c0f44d893331cf150629a874f174ceacd84"
+    },
+    "groups": 136,
+    "private_files": 1108,
+    "source_files": 1109
+  },
+  "history": {
+    "BF16_seed": 595,
+    "CPU_EVIDENCE_SHA256.json": 97,
+    "GPU_queries": "NONE",
+    "PRESERVED_FILES.json": 1552,
+    "SOURCE_SHA256.json": 343,
+    "consumed_claims": [
+      {
+        "path": "results/foundation_fp32_backward_005/CAMPAIGN_CLAIM.json",
+        "sha256": "364f20667a57896f51d5d2d66b74b65e5ed6b6c40ef3e6d970efb8838c671e9f"
+      },
+      {
+        "path": "results/foundation_bf16_001/CAMPAIGN_CLAIM.json",
+        "sha256": "2fcd7767e83e0592b172ae176c8cfb0b4d47140bc31bca7dad0ebb90e8c98377"
+      }
+    ],
+    "original_FP32_cache": 596,
+    "results/foundation_bf16_001/post_run_audit/POST_RUN_SHA256.json": 28,
+    "results/foundation_bf16_001/run001/RAW_SHA256.json": 39,
+    "results/foundation_fp32_backward_005/run001/RAW_SHA256.json": 36
+  },
+  "max_allocated_proxy": 1184002560,
+  "status": "CPU_PREFLIGHT_PASS"
+}

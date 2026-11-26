@@ -1,0 +1,13 @@
+{
+  "CPU_CORRECTNESS": "FAIL",
+  "GPU_MODEL": "NOT_TESTED",
+  "family": "B",
+  "first_error": {
+    "message": "Tensor-likes are not close!\n\nMismatched elements: 36 / 294912 (0.0%)\nGreatest absolute difference: 3.594160079956055e-05 at index (0, 4, 4660) (up to 2e-05 allowed)\nGreatest relative difference: 0.0385199673473835 at index (0, 4, 31956) (up to 0.0002 allowed)",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_model_gate004.py\", line 102, in cpu_worker\n    close(torch.cat(token,1),full,'full_vs_tokens')\n  File \"/home/eldos/genesis_lab/tools/foundation_model_gate004.py\", line 53, in close\n    torch.testing.assert_close(a, b, atol=atol, rtol=rtol)\n  File \"/home/eldos/genesis_lab/.venv/lib/python3.12/site-packages/torch/testing/_comparison.py\", line 1631, in assert_close\n    raise error_metas[0].to_error(msg)\nAssertionError: Tensor-likes are not close!\n\nMismatched elements: 36 / 294912 (0.0%)\nGreatest absolute difference: 3.594160079956055e-05 at index (0, 4, 4660) (up to 2e-05 allowed)\nGreatest relative difference: 0.0385199673473835 at index (0, 4, 31956) (up to 0.0002 allowed)\n",
+    "type": "AssertionError"
+  },
+  "scale": "S",
+  "scope": "CPU_REFERENCE_FULL_SCALE",
+  "wall_s": 5.82934982200004
+}

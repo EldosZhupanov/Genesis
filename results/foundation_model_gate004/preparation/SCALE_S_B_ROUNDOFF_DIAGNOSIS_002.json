@@ -1,0 +1,280 @@
+{
+  "scope": "CPU numerical diagnosis, not retrospective relaxation or GPU evidence",
+  "weight_sha256": "f850d2c92ab32ee67816d18bb5e458dee2ca10a890320d83f63c0adb11e2ea6d",
+  "FP32": {
+    "logits": {
+      "max_abs": 3.7550926208496094e-05,
+      "relative_l2": 1.4856091007979688e-05,
+      "failed_at_original_tolerance": 36
+    },
+    "layers": [
+      {
+        "layer": 0,
+        "max_abs": 9.834766387939453e-07,
+        "relative_l2": 1.2997683042811891e-06,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 1,
+        "max_abs": 3.2261013984680176e-06,
+        "relative_l2": 3.14300506883635e-06,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 2,
+        "max_abs": 4.649162292480469e-06,
+        "relative_l2": 4.851230201696852e-06,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 3,
+        "max_abs": 6.318092346191406e-06,
+        "relative_l2": 5.197293573088468e-06,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 4,
+        "max_abs": 9.26479697227478e-06,
+        "relative_l2": 6.986384847950452e-06,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 5,
+        "max_abs": 1.0132789611816406e-05,
+        "relative_l2": 8.283266070363182e-06,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 6,
+        "max_abs": 1.3574957847595215e-05,
+        "relative_l2": 9.624555453896225e-06,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 7,
+        "max_abs": 1.8030405044555664e-05,
+        "relative_l2": 1.0004847948566815e-05,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 8,
+        "max_abs": 1.7583370208740234e-05,
+        "relative_l2": 1.1568563155924119e-05,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 9,
+        "max_abs": 2.759695053100586e-05,
+        "relative_l2": 1.3223123188199381e-05,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 10,
+        "max_abs": 3.141164779663086e-05,
+        "relative_l2": 1.4590711160402091e-05,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 11,
+        "max_abs": 3.0159950256347656e-05,
+        "relative_l2": 1.456346454054605e-05,
+        "failed_at_original_tolerance": 0
+      }
+    ],
+    "state": [
+      {
+        "layer": 0,
+        "max_abs": 8.940696716308594e-08,
+        "relative_l2": 4.829720312074307e-07,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 1,
+        "max_abs": 3.203749656677246e-07,
+        "relative_l2": 2.2212605255434094e-06,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 2,
+        "max_abs": 7.301568984985352e-07,
+        "relative_l2": 5.092579232445917e-06,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 4,
+        "max_abs": 1.3969838619232178e-06,
+        "relative_l2": 8.169403785331478e-06,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 5,
+        "max_abs": 1.300126314163208e-06,
+        "relative_l2": 1.077967990371604e-05,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 6,
+        "max_abs": 1.8924474716186523e-06,
+        "relative_l2": 1.2990142071725208e-05,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 8,
+        "max_abs": 2.5331974029541016e-06,
+        "relative_l2": 1.5044660975288136e-05,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 9,
+        "max_abs": 3.2261013984680176e-06,
+        "relative_l2": 1.8016644122850582e-05,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 10,
+        "max_abs": 3.0724331736564636e-06,
+        "relative_l2": 2.002033240848789e-05,
+        "failed_at_original_tolerance": 0
+      }
+    ]
+  },
+  "FP64_tensor_path_mixed_FP32_gates_RoPE": {
+    "logits": {
+      "max_abs": 1.1013537887238911e-07,
+      "relative_l2": 4.47084300540479e-08,
+      "failed_at_original_tolerance": 0
+    },
+    "layers": [
+      {
+        "layer": 0,
+        "max_abs": 3.6298977990067982e-09,
+        "relative_l2": 3.667875298296327e-09,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 1,
+        "max_abs": 9.06013293555663e-09,
+        "relative_l2": 9.4262885670647e-09,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 2,
+        "max_abs": 1.484042724819723e-08,
+        "relative_l2": 1.458570037760822e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 3,
+        "max_abs": 2.438501389701031e-08,
+        "relative_l2": 1.652786836421732e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 4,
+        "max_abs": 3.1397904109997654e-08,
+        "relative_l2": 2.2503005557700056e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 5,
+        "max_abs": 3.745054544257442e-08,
+        "relative_l2": 2.6703577499223464e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 6,
+        "max_abs": 4.881031606673858e-08,
+        "relative_l2": 3.053841084016213e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 7,
+        "max_abs": 4.588590413190374e-08,
+        "relative_l2": 3.149259603840853e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 8,
+        "max_abs": 6.217893108728667e-08,
+        "relative_l2": 3.5393964760198796e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 9,
+        "max_abs": 7.313567934597032e-08,
+        "relative_l2": 3.942339921497591e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 10,
+        "max_abs": 7.819946731824068e-08,
+        "relative_l2": 4.358323865750777e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 11,
+        "max_abs": 8.2070725770933e-08,
+        "relative_l2": 4.37585271951808e-08,
+        "failed_at_original_tolerance": 0
+      }
+    ],
+    "state": [
+      {
+        "layer": 0,
+        "max_abs": 2.655223707570542e-09,
+        "relative_l2": 6.121445823428287e-09,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 1,
+        "max_abs": 3.4409148620684338e-09,
+        "relative_l2": 1.0479285102578665e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 2,
+        "max_abs": 6.160583515546492e-09,
+        "relative_l2": 1.901222557992683e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 4,
+        "max_abs": 8.940458720574362e-09,
+        "relative_l2": 3.668174158437987e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 5,
+        "max_abs": 5.649481847613824e-09,
+        "relative_l2": 3.780589081471461e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 6,
+        "max_abs": 8.067743766451696e-09,
+        "relative_l2": 4.750609017412972e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 8,
+        "max_abs": 7.717759556435944e-09,
+        "relative_l2": 5.1721909390287866e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 9,
+        "max_abs": 8.279466740673813e-09,
+        "relative_l2": 5.53320518421297e-08,
+        "failed_at_original_tolerance": 0
+      },
+      {
+        "layer": 10,
+        "max_abs": 9.954369488418546e-09,
+        "relative_l2": 6.164077819015571e-08,
+        "failed_at_original_tolerance": 0
+      }
+    ]
+  },
+  "interpretation": "FP64 tensor path still uses original FP32 gates/RoPE, not a full FP64 mathematical oracle; no changed acceptance threshold.",
+  "cuda_initialized": false
+}

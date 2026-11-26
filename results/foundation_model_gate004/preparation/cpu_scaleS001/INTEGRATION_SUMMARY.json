@@ -1,0 +1,17 @@
+{
+  "GPU_MODEL": "NOT_TESTED",
+  "arms": {
+    "A": "PASS",
+    "B": "FAIL"
+  },
+  "cleanup_errors": [],
+  "first_error": {
+    "message": "model_B exit 2",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 109, in limit\n    try:yield\n        ^^^^^\n  File \"/home/eldos/genesis_lab/tools/foundation_kernel003_a002.py\", line 209, in execute\n    if code:raise RuntimeError(f'{name} exit {code}')\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: model_B exit 2\n",
+    "type": "RuntimeError"
+  },
+  "owned_remaining": [],
+  "scope": "CPU_ONLY",
+  "status": "FAIL",
+  "wall_s": 27.347000238999954
+}

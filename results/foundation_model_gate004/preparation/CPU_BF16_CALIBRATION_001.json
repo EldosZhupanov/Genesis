@@ -1,0 +1,72 @@
+{
+  "records": [
+    {
+      "family": "A",
+      "scope": "CPU BF16 arithmetic vs FP32 independent attention/triangular, quantized identical weights",
+      "weight_sha256": "afb6d18e12c1dc05eda858b332ea278b90093c81dc037c7e400e8961bdc16d0f",
+      "parameter_bytes_by_dtype": {
+        "torch.bfloat16": 139489280
+      },
+      "logits_relative_l2": 0.010037157322537097,
+      "logits_max_abs": 0.020737409591674805,
+      "ce_loss": 10.470985412597656,
+      "reference_ce_loss": 10.474692344665527,
+      "all_parameter_connectivity_finite": true,
+      "selected_gradient_relative_l2": {
+        "embedding.weight": 0.0145069895101437,
+        "head.weight": 0.010343955140396741,
+        "norm.weight": 0.010203164511254302,
+        "blocks.0.ffn.down.weight": 0.014342180178346299,
+        "blocks.0.mixer.q.weight": 0.01728308000965926
+      },
+      "selected_gradient_nonzero": {
+        "embedding.weight": true,
+        "head.weight": true,
+        "norm.weight": true,
+        "blocks.0.ffn.down.weight": true,
+        "blocks.0.mixer.q.weight": true
+      },
+      "qualification": "DIAGNOSTIC_ONLY_NOT_GPU_PASS"
+    },
+    {
+      "family": "B",
+      "scope": "CPU BF16 arithmetic vs FP32 independent attention/triangular, quantized identical weights",
+      "weight_sha256": "bdd940f45e1f09d1c01d889c528f606b8d7bdc9a1c310e5edde4e5aad810808f",
+      "parameter_bytes_by_dtype": {
+        "torch.bfloat16": 137386880,
+        "torch.float32": 576
+      },
+      "logits_relative_l2": 0.08744245242484827,
+      "logits_max_abs": 0.23980110883712769,
+      "ce_loss": 10.266888618469238,
+      "reference_ce_loss": 10.28646183013916,
+      "all_parameter_connectivity_finite": true,
+      "selected_gradient_relative_l2": {
+        "embedding.weight": 0.18027390175867036,
+        "head.weight": 0.08776955939873783,
+        "norm.weight": 0.08599389258443177,
+        "blocks.0.ffn.down.weight": 0.30089143056202133,
+        "blocks.0.mixer.q.weight": 0.15472410423994226,
+        "blocks.0.mixer.a.weight": 0.21836400590853597,
+        "blocks.0.mixer.b.weight": 0.34456367717196884,
+        "blocks.0.mixer.A_log": 0.2056459946939402,
+        "blocks.0.mixer.dt_bias": 0.20756494838329634,
+        "blocks.3.mixer.k.weight": 0.19582471422680015
+      },
+      "selected_gradient_nonzero": {
+        "embedding.weight": true,
+        "head.weight": true,
+        "norm.weight": true,
+        "blocks.0.ffn.down.weight": true,
+        "blocks.0.mixer.q.weight": true,
+        "blocks.0.mixer.a.weight": true,
+        "blocks.0.mixer.b.weight": true,
+        "blocks.0.mixer.A_log": true,
+        "blocks.0.mixer.dt_bias": true,
+        "blocks.3.mixer.k.weight": true
+      },
+      "qualification": "DIAGNOSTIC_ONLY_NOT_GPU_PASS"
+    }
+  ],
+  "cuda_initialized": false
+}

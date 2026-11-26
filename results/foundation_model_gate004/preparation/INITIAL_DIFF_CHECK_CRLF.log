@@ -1,0 +1,62 @@
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:1: trailing whitespace.
++component,previously_validated,model_requirement,coverage_status,required_specialization_or_limit
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:2: trailing whitespace.
++GDN core,B1 T64 H2 K32 V32,B1/2 H8 K64 V64 T1/8/31/32/33/63/64/65/129/257/1025,NEW_SHAPE,New exact specialization; cannot reuse head32 binary by name
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:3: trailing whitespace.
++Mixed precision,"BF16 qkv; FP32 gates,h0,state",Same interface; model a/b linear output BF16 then FP32 nonlinearities,INTERFACE_VALIDATED_ONLY,New projected distributions and accumulated arithmetic errors
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:4: trailing whitespace.
++State initial mode,Nonzero contiguous h0,"None,zero,restored,reset; nonzero continuation",NEW_MODES,New USE_INITIAL_STATE and state-nullability keys may compile
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:5: trailing whitespace.
++Model qkv strides,Contiguous primitive fixture,"Convolution-derived strided v, normalized qk; force contiguous at adapter boundary",NEW_SOURCE_STRIDES,Copies logged; new input/alignment specializations may differ
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:6: trailing whitespace.
++State strides,Primitive contiguous key-by-value,"B,H,64,64 FP32,contiguous at operator boundary",LAYOUT_SAME_DIMS_NEW,K64 V64 specialization unqualified
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:7: trailing whitespace.
++Chunk schedule,"chunk64, T64 and recurrent32+32",chunk64 plus multiple partial chunks and T>64,NEW_LENGTHS,T sometimes runtime but autotune keys may include T; enumerate exact runtime keys later
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:8: trailing whitespace.
++Convolution,Absent primitive,3d depthwise conv4 SiLU; history3 tokens,NEW_COMPONENT,"cuDNN/native PyTorch path, not FLA conv kernel"
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:9: trailing whitespace.
++Full attention,Primitive GDN none,"GQA8/2 head64 QK RMSNorm,RoPE10000,SDPA",NEW_MODEL_COMPONENT,Flash only unmaskedBF16; math for explicit masks
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:10: trailing whitespace.
++Right padding,No primitive padding,"logalpha=beta=0 on padding, zero output, preserved conv history; GQA mask",CPU_SMALL_VALIDATED_GPU_NOT_TESTED,No general cu_seqlens packed API
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:11: trailing whitespace.
++Packed variable length,FLA API static docs supports cu_seqlens,Adapter does not expose cu_seqlens; synchronous doc splits only,UNSUPPORTED_NOT_PASS,No general segment packing or per-token asynchronous reset
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:12: trailing whitespace.
++Document resets,Primitive no documents,Per-row at call boundaries; synchronous splitting,CPU_SMALL_VALIDATED_GPU_NOT_TESTED,Old KV physically retained but masked; reset isolation not memory release
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:13: trailing whitespace.
++Logits/reference,Primitive output/state only,Own weights and independent explicit attention+triangular GDN,CPU_PARTIAL,S-B full/token fails initialFP32criterion; BF16 rounding material
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:14: trailing whitespace.
++Gradient smoke,Primitive six input grads,"All parameter connectivity, selected parameter numerical comparisons",NEW_CONTRACT,No optimizer; no complete parameter Jacobian claim
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:15: trailing whitespace.
++Long context,"T<=256 FP32,T64 BF16 primitive",B1 T1025 plus8decode,NOT_TESTED,Memory/correctness/kernel compile unknown
+experiments/FOUNDATION-MODEL-GATE004/COVERAGE_MATRIX.csv:16: trailing whitespace.
++Cache reuse,136completegroups20autotunes1109files,"New1108file seed,indexpathsrelocatedonly",PROVENANCE_ONLY,Exact compiler key+CUBIN match required; runtime choice not implied
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:1: trailing whitespace.
++family,batch,tokens,backward,parameter_bytes,gradient_bytes,activation_proxy,logits_loss_proxy,kv_payload,kv_growth_coexistence,recurrent_state,conv_state,attention_workspace_proxy,gdn_workspace_proxy,generic_workspace_proxy,autotuner_l2_flush,safety_headroom,allocated_planning_sum,allocated_cap_proposed,allocator_reserved_slack_proposed,non_allocator_cuda_context_slack_proposed,interpretation
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:2: trailing whitespace.
++A,1,65,True,139489280,139489280,76677120,12779520,448512,448512,0,0,341056,0,67108864,0,268435456,705217600,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:3: trailing whitespace.
++A,1,33,False,139489280,0,3244032,6488064,251904,251904,0,0,107584,0,67108864,0,268435456,485377088,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:4: trailing whitespace.
++A,1,65,False,139489280,0,6389760,12779520,448512,448512,0,0,341056,0,67108864,0,268435456,495440960,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:5: trailing whitespace.
++A,1,129,False,139489280,0,12681216,25362432,841728,841728,0,0,1201216,0,67108864,0,268435456,515961920,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:6: trailing whitespace.
++A,1,257,False,139489280,0,25264128,50528256,1628160,1628160,0,0,4494400,0,67108864,0,268435456,558576704,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:7: trailing whitespace.
++A,1,1025,False,139489280,0,100761600,201523200,6346752,6346752,0,0,68293696,0,67108864,0,268435456,858305600,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:8: trailing whitespace.
++A,2,257,False,139489280,0,50528256,101056512,3256320,3256320,0,0,8988800,0,67108864,0,268435456,642119808,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:9: trailing whitespace.
++B,1,65,True,137387456,137387456,67092480,12779520,112128,112128,1179648,82944,341056,9437184,67108864,268435456,268435456,969891776,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:10: trailing whitespace.
++B,1,33,False,137387456,0,2838528,6488064,62976,62976,1179648,82944,107584,4718592,67108864,268435456,268435456,756908544,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:11: trailing whitespace.
++B,1,65,False,137387456,0,5591040,12779520,112128,112128,1179648,82944,341056,9437184,67108864,268435456,268435456,771002880,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:12: trailing whitespace.
++B,1,129,False,137387456,0,11096064,25362432,210432,210432,1179648,82944,1201216,14155776,67108864,268435456,268435456,794866176,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:13: trailing whitespace.
++B,1,257,False,137387456,0,22106112,50528256,407040,407040,1179648,82944,4494400,23592960,67108864,268435456,268435456,844165632,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:14: trailing whitespace.
++B,1,1025,False,137387456,0,88166400,201523200,1586688,1586688,1179648,82944,68293696,80216064,67108864,268435456,268435456,1184002560,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"
+results/foundation_model_gate004/preparation/MEMORY_ESTIMATES.csv:15: trailing whitespace.
++B,2,257,False,137387456,0,44212224,101056512,814080,814080,2359296,165888,8988800,47185920,67108864,268435456,268435456,946964032,2147483648,268435456,268435456,"scenario, not measured peak or certified upper bound"

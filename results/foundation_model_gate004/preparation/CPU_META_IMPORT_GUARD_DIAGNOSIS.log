@@ -1,0 +1,2 @@
+after_import {'cuda_initialized': False, 'fla': False, 'triton': False}
+after_meta_parameter_count {'cuda_initialized': False, 'fla': False, 'triton': True}

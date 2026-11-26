@@ -1,0 +1,197 @@
+{
+  "experiment": "FOUNDATION-MODEL-GATE004",
+  "preparation_scope": "CPU_ONLY",
+  "execution_authorized": false,
+  "readiness": "GO_DESIGN_ONLY",
+  "seed": 40004,
+  "expected_parameters": {
+    "A": 69744640,
+    "B": 68693584
+  },
+  "architecture": {
+    "vocab": 32768,
+    "d_model": 512,
+    "layers": 12,
+    "query_heads": 8,
+    "kv_heads": 2,
+    "gdn_heads": 8,
+    "head_dim": 64,
+    "ffn": {
+      "A": 1536,
+      "B": 1152
+    },
+    "conv_width": 4,
+    "tying": false,
+    "norm_eps": 1e-06,
+    "key_eps": 1e-06,
+    "rope_theta": 10000.0,
+    "B_layout": [
+      "GDN",
+      "GDN",
+      "GDN",
+      "GLOBAL_GQA",
+      "GDN",
+      "GDN",
+      "GDN",
+      "GLOBAL_GQA",
+      "GDN",
+      "GDN",
+      "GDN",
+      "GLOBAL_GQA"
+    ]
+  },
+  "precision": {
+    "parameters": "BF16 except A_log/dt_bias FP32",
+    "activations": "BF16",
+    "a_b_projections": "BF16 linear output then FP32 gate nonlinearities",
+    "gates": "FP32",
+    "recurrent_state": "FP32",
+    "rope_angles_and_inv_freq": "FP32 angles then cos/sin cast activation dtype",
+    "loss": "FP32 cross_entropy",
+    "tf32": false
+  },
+  "backend": {
+    "torch": "2.13.0+cu130",
+    "triton": "3.7.1",
+    "fla": "0.6.0",
+    "revision": "413ad2c655ece57b94bc9ddc51fdbd43cf09d984",
+    "implementation": "official generic Triton",
+    "chunk_size": 64,
+    "scale": 1.0,
+    "state_v_first": false,
+    "use_qk_l2norm_in_kernel": false,
+    "use_beta_sigmoid_in_kernel": false,
+    "allow_neg_eigval": false
+  },
+  "cpu_checks": {
+    "full_scale_shape": [
+      1,
+      9
+    ],
+    "tiny_shape": [
+      2,
+      65
+    ],
+    "absolute_tolerance": 2e-05,
+    "relative_tolerance": 0.0002,
+    "gradient_atol": 2e-06,
+    "gradient_rtol": 0.002,
+    "reference": "own weights, explicit double attention accumulation and independent triangular core; mixed FP32 gates/RoPE, not FP64 full model"
+  },
+  "candidate_BF16_tolerances": {
+    "status": "DRAFT_NOT_ACCEPTED_FOR_EXECUTION",
+    "logits": {
+      "atol": 0.05,
+      "rtol": 0.1,
+      "relative_l2": 0.05
+    },
+    "state": {
+      "atol": 0.05,
+      "rtol": 0.1,
+      "relative_l2": 0.1
+    },
+    "selected_gradients": {
+      "atol": 0.002,
+      "rtol": 0.2,
+      "relative_l2": 0.15
+    },
+    "rationale": "BF16 u=2^-8, 12-layer accumulation and norm amplification require calibration; these are engineering targets, not mathematical bounds or GPU-certified thresholds"
+  },
+  "correctness_matrix": {
+    "batch1_lengths": [
+      33,
+      65,
+      129
+    ],
+    "splits": {
+      "65": [
+        31,
+        33,
+        1
+      ],
+      "129": [
+        63,
+        1,
+        64,
+        1
+      ]
+    },
+    "decode_tokens": 8,
+    "padding_lengths": [
+      65,
+      31
+    ],
+    "batch_isolation": 2,
+    "document_reset": "per-row at call boundary and synchronous packed boundaries",
+    "general_cu_seqlens": "NOT_EXPOSED_NOT_QUALIFIED",
+    "last_only_padded": "REJECTED"
+  },
+  "benchmark": {
+    "cells": [
+      {
+        "batch": 1,
+        "context": 33
+      },
+      {
+        "batch": 1,
+        "context": 65
+      },
+      {
+        "batch": 1,
+        "context": 129
+      },
+      {
+        "batch": 1,
+        "context": 257
+      },
+      {
+        "batch": 1,
+        "context": 1025
+      },
+      {
+        "batch": 2,
+        "context": 257
+      }
+    ],
+    "decode_tokens": 8,
+    "warmups": 2,
+    "repeats": 5,
+    "gradient_smoke": [
+      1,
+      65
+    ],
+    "measure": [
+      "prefill",
+      "decode",
+      "forward",
+      "backward"
+    ],
+    "variability": {
+      "max_p95_to_p50": 1.5,
+      "max_coefficient_of_variation": 0.15,
+      "on_violation": "PERFORMANCE_INCONCLUSIVE; preserve all five samples, no extra repetitions"
+    },
+    "compilation": "No compiler event inside steady samples; otherwise mark not warm and stop timing without retry"
+  },
+  "proposed_resources": {
+    "status": "PROPOSAL_NOT_AUTHORIZED_OR_CERTIFIED",
+    "additional_allocated_bytes": 2147483648,
+    "minimum_native_free_bytes": 1073741824,
+    "allocator_slack_bytes": 268435456,
+    "non_allocator_slack_bytes": 268435456,
+    "intake_native_free_required_bytes": 3758096384,
+    "whole_s": 2400,
+    "cooperative_s": 2280,
+    "work_s": 2300,
+    "cleanup_s": 2370,
+    "per_arm_work_s": 1100,
+    "A_B": "separate sequential bounded workers, exactly one A then B",
+    "reserved_is_not_allocated": true
+  },
+  "blockers": [
+    "Scale-S B FP32 full/token equivalence fails current CPU tolerance; original failure preserved, no tolerance relaxation",
+    "Unvisited H8/K64/V64/null-state/model-length compilation counts have no justified upper bound",
+    "GPU-capable full-model campaign runtime and all model-level witness reconciliation are not execution-qualified"
+  ],
+  "stop_rule": "No GPU before resolved blockers, new source-bound PASS_PRE_RUN and separate owner authorization; never use execute-phase CPU mocks as GPU evidence"
+}
